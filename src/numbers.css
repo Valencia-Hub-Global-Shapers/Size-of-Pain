@@ -1,0 +1,176 @@
+/* numbers.css - the "In numbers" page. Builds on landing.css tokens. */
+
+.site-header nav a[aria-current="page"] { color: var(--ink); }
+
+.num-hero { max-width: var(--max); margin: 0 auto; padding: 64px 20px 48px; }
+.num-hero h1 { margin: 0 0 20px; font-family: var(--font-display); font-weight: 500; font-size: clamp(34px, 4.6vw, 52px); line-height: 1.12; max-width: 16em; }
+.num-hero .lede { max-width: 40em; }
+
+.num-index { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.num-index a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  color: var(--ink-dim);
+  font-size: 14px;
+  text-decoration: none;
+}
+.num-index a:hover { color: var(--ink); border-color: var(--ink-muted); }
+.num-index span { color: var(--ink-muted); font-variant-numeric: tabular-nums; font-size: 12px; }
+
+.num-step { margin: 0 0 6px !important; color: var(--accent-hover) !important; font: 600 13px var(--font-ui); letter-spacing: 1px; }
+.num-section .section-head p:not(.num-step) { max-width: 44em; }
+
+.big-sentence { margin: 0 0 20px; font-family: var(--font-display); font-size: clamp(22px, 3vw, 30px); line-height: 1.3; max-width: 30em; }
+.big-sentence.small { font-size: clamp(19px, 2.4vw, 24px); margin-top: 24px; }
+.num-note { margin: 12px 0 0; font-size: 14px; color: var(--ink-dim); max-width: 46em; }
+.num-sources { margin: 20px 0 0; font-size: 13px; color: var(--ink-muted); max-width: 52em; }
+.num-sources a { color: var(--ink-dim); }
+.tiles-legend { margin: 10px 0 0; font-size: 13px; color: var(--ink-muted); }
+
+/* 01 City */
+.city-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; max-width: 860px; }
+.field { display: flex; flex-direction: column; gap: 6px; flex: 1 1 240px; min-width: 0; }
+.field:first-child { flex: 1 1 100%; max-width: 560px; }
+.field-grow { flex: 2 1 300px; }
+.field-pop { flex: 0 1 170px; }
+.field label { font-size: 13px; color: var(--ink-dim); }
+.input-row { display: flex; gap: 8px; }
+.city-form input, .city-form select {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 14px;
+  background: var(--raise);
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  color: var(--ink);
+  font: 16px var(--font-ui);
+}
+.city-form select { appearance: none; padding-right: 36px; background-image: linear-gradient(45deg, transparent 50%, var(--ink-dim) 50%), linear-gradient(135deg, var(--ink-dim) 50%, transparent 50%); background-position: calc(100% - 20px) 21px, calc(100% - 15px) 21px; background-size: 5px 5px; background-repeat: no-repeat; }
+.city-form select option, .city-form select optgroup { background: var(--bg-2); }
+.city-form input:focus, .city-form select:focus { border-color: var(--accent); outline: none; }
+
+.preset-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.preset {
+  min-height: 34px;
+  padding: 0 12px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--ink-dim);
+  font: 13px var(--font-ui);
+  cursor: pointer;
+}
+.preset:hover { color: var(--ink); border-color: var(--ink-muted); }
+.city-status { min-height: 1.6em; margin: 10px 0 0; font-size: 13px; color: var(--ink-muted); }
+
+.city-result { margin-top: 20px; padding: 24px; background: var(--raise); border: 1px solid var(--border); border-radius: 16px; }
+.tiles { display: flex; flex-wrap: wrap; gap: 4px; }
+.tile { width: 26px; height: 26px; border-radius: 3px; background: var(--accent); }
+.tiles.few .tile { width: 56px; height: 56px; border-radius: 4px; }
+.tile-part { background: linear-gradient(to top, var(--accent) var(--fill), rgba(236, 231, 221, 0.12) var(--fill)); }
+.tiles-grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; max-width: 260px; }
+.cell { aspect-ratio: 1; border-radius: 2px; background: rgba(236, 231, 221, 0.12); }
+.cell-on { background: var(--accent); }
+
+/* 02 Time and shared stat cards */
+.stat-pair, .poison-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.stat-card { padding: 24px; background: var(--raise); border: 1px solid var(--border); border-radius: 16px; min-width: 0; }
+.stat-big { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 5vw, 56px); line-height: 1.05; color: var(--ink); font-variant-numeric: tabular-nums; }
+.stat-text { margin: 8px 0 18px; color: var(--ink-dim); font-size: 15px; }
+.year-strip { display: flex; flex-wrap: wrap; gap: 2px; }
+.year-days { display: grid; grid-template-columns: repeat(53, 1fr); gap: 2px; }
+.day { aspect-ratio: 1; border-radius: 1px; background: rgba(236, 231, 221, 0.12); }
+.day.on { background: var(--accent); }
+.year { flex: 1 0 calc(100% / 12 - 4px); height: 34px; border-radius: 3px; background: rgba(236, 231, 221, 0.12); }
+.year.on { background: var(--accent); }
+.year.part { background: linear-gradient(to right, var(--accent) var(--fill), rgba(236, 231, 221, 0.12) var(--fill)); }
+
+/* 03 Poison */
+.tins-vs-people { display: flex; align-items: center; gap: 14px; }
+.tins { display: grid; grid-template-columns: repeat(2, 14px); gap: 4px; flex-shrink: 0; }
+.tin { width: 14px; height: 18px; border-radius: 2px 2px 3px 3px; background: var(--ink-dim); box-shadow: inset 0 3px 0 rgba(0, 0, 0, 0.25); }
+.tins-eq { margin: 0; color: var(--ink-muted); font-size: 20px; }
+.people { display: grid; grid-template-columns: repeat(60, 1fr); gap: 1px; flex: 1; min-width: 0; max-width: 340px; }
+.dot { aspect-ratio: 1; border-radius: 50%; background: var(--accent); }
+.lorry { display: block; width: 100%; max-width: 380px; height: auto; }
+.lorry-body { fill: none; stroke: var(--ink-muted); stroke-width: 2; }
+.lorry-load { fill: var(--accent); }
+.lorry-cab { fill: rgba(236, 231, 221, 0.18); stroke: var(--ink-muted); stroke-width: 2; }
+.lorry-window { fill: var(--bg); }
+.lorry-wheel { fill: var(--bg); stroke: var(--ink-muted); stroke-width: 3; }
+.lorry-label { fill: #fff; font: 600 15px var(--font-ui); }
+.lorry-cap { fill: var(--ink-muted); font: 12px var(--font-ui); }
+
+/* 04 Trains */
+.train-figures { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 20px; }
+.train-figures .stat-big { font-size: clamp(30px, 4vw, 44px); }
+.train-figures .stat-text { margin: 4px 0 0; font-size: 14px; }
+.day-strip { display: grid; grid-template-columns: repeat(56, 1fr); gap: 3px; }
+.daymark { height: 44px; border-radius: 2px; background: var(--accent); }
+.daymark:nth-child(7n) { margin-right: 3px; }
+
+/* 05 Camp chart */
+.bar-chart { display: flex; flex-direction: column; gap: 2px; max-width: 860px; }
+.bar-row {
+  display: grid;
+  grid-template-columns: 130px 1fr 80px;
+  gap: 12px;
+  align-items: center;
+  min-height: 34px;
+  padding: 2px 6px;
+  border-radius: 8px;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 14px;
+}
+a.bar-row:hover { background: var(--raise); color: var(--ink); }
+.bar-head { min-height: 24px; font-size: 12px; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+.bar-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar-track { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.bar { height: 14px; min-width: 2px; border-radius: 0 4px 4px 0; background: rgba(236, 231, 221, 0.4); }
+.is-killing .bar { background: var(--accent); }
+.bar-value { font-size: 13px; color: var(--ink-dim); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bar-area { text-align: right; font-size: 13px; color: var(--ink-dim); font-variant-numeric: tabular-nums; }
+.key { display: inline-block; width: 12px; height: 12px; margin-right: 4px; border-radius: 2px; vertical-align: -1px; background: rgba(236, 231, 221, 0.4); }
+.key-killing { background: var(--accent); }
+
+.num-cta { text-align: center; }
+.num-cta p { color: var(--ink-dim); margin: 0 0 20px; }
+
+/* Landing teaser (used on index.html) */
+.teaser-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.teaser {
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+  background: var(--raise);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.teaser:hover { border-color: var(--ink-muted); color: var(--ink); }
+.teaser .stat-big { font-size: clamp(32px, 4vw, 42px); }
+.teaser p:not(.stat-big) { margin: 8px 0 14px; color: var(--ink-dim); font-size: 15px; }
+.teaser .camp-cta { margin-top: auto; }
+
+@media (max-width: 860px) {
+  .stat-pair, .poison-grid, .teaser-grid { grid-template-columns: 1fr; }
+  .train-figures { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 520px) {
+  .num-hero { padding: 40px 16px 32px; }
+  .field-pop { flex: 1 1 100%; }
+  .city-result, .stat-card { padding: 18px; }
+  .tile { width: 20px; height: 20px; }
+  .bar-row { grid-template-columns: 92px 1fr 62px; gap: 8px; font-size: 13px; }
+  .day-strip { gap: 2px; }
+  .daymark { height: 32px; }
+  .daymark:nth-child(7n) { margin-right: 0; }
+}

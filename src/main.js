@@ -56,12 +56,26 @@ async function main() {
 
   // --- Location ---
   let labelRequest = 0;
+  let currentPlace = '';
+
+  function updateCompareLink() {
+    const link = $('compareLink');
+    link.hidden = !entry.victims_count;
+    const params = new URLSearchParams({ figure: entry.id });
+    if (currentPlace) params.set('place', currentPlace);
+    link.href = `numbers.html?${params}#city`;
+  }
   async function updateLocationLabel(lat, lng) {
     const req = ++labelRequest;
     locationLabel.textContent = 'Locating…';
     let text;
     try {
-      text = `Shown over ${await reverseGeocode(lat, lng)}`;
+      const place = await reverseGeocode(lat, lng);
+      text = `Shown over ${place}`;
+      if (req === labelRequest) {
+        currentPlace = place;
+        updateCompareLink();
+      }
     } catch {
       text = `Shown at ${lat.toFixed(3)}°, ${lng.toFixed(3)}°`;
     }
@@ -71,6 +85,8 @@ async function main() {
   function showRealSiteLabel() {
     labelRequest += 1;
     locationLabel.textContent = `Actual location: ${entry.place}`;
+    currentPlace = '';
+    updateCompareLink();
   }
 
   function moveTo(lat, lng, { fly = false } = {}) {
@@ -139,6 +155,7 @@ async function main() {
     $('statPerimeter').textContent = `${s.perimeter_km} km`;
     $('statWalk').textContent = `${s.walk_min} min`;
     $('campVictims').textContent = entry.victims || '';
+    updateCompareLink();
     $('campSummary').textContent = `${entry.years}. ${entry.summary}`;
     $('campBoundaryNote').textContent = entry.boundary_note || '';
     $('campBoundaryNote').hidden = !entry.boundary_note;

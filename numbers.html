@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="The scale of the Holocaust in comparisons you can picture: victims compared with the population of your city, the time it would take to read every name, and more.">
+<meta name="theme-color" content="#15130f">
+<title>In numbers | Size of Pain</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/landing.css">
+<link rel="stylesheet" href="src/numbers.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">Size of Pain</span>
+  </a>
+  <nav aria-label="Pages">
+    <a href="index.html">Introduction</a>
+    <a href="index.html#camps">Camps</a>
+    <a href="numbers.html" aria-current="page">In numbers</a>
+  </nav>
+  <a class="btn btn-small btn-quiet" href="map.html">Map</a>
+</header>
+
+<main id="top">
+  <section class="num-hero">
+    <p class="kicker">Size of Pain &middot; In numbers</p>
+    <h1>The scale, in terms you can picture</h1>
+    <p class="lede">Figures in the millions are hard to hold in mind. Each comparison below sets one documented number beside something familiar: your own city, a stretch of time, a lorry, a train timetable.</p>
+    <p class="hero-notice">Every number here stands for individual people, each with a name, a family and a life. The comparisons are an aid to understanding, never a measure of the loss. Sources are listed under each section.</p>
+    <nav class="num-index" aria-label="Comparisons on this page">
+      <a href="#city"><span>01</span> Your city</a>
+      <a href="#time"><span>02</span> One name at a time</a>
+      <a href="#poison"><span>03</span> The poison</a>
+      <a href="#trains"><span>04</span> The trains</a>
+      <a href="#camps-scale"><span>05</span> Size and death toll</a>
+    </nav>
+  </section>
+
+  <!-- 01 City -->
+  <section id="city" class="section num-section">
+    <div class="section-head">
+      <p class="num-step">01</p>
+      <h2>If it were your city</h2>
+      <p>Choose a figure and a city. The squares show the number of victims measured against everyone who lives there today.</p>
+    </div>
+
+    <form id="cityForm" class="city-form" autocomplete="off">
+      <div class="field">
+        <label for="figureSelect">Figure</label>
+        <select id="figureSelect"></select>
+      </div>
+      <div class="field field-grow">
+        <label for="cityInput">City or town</label>
+        <div class="input-row">
+          <input id="cityInput" type="search" placeholder="Search a city" enterkeyhint="search">
+          <button class="btn" type="submit">Compare</button>
+        </div>
+      </div>
+      <div class="field field-pop">
+        <label for="popInput">Population</label>
+        <input id="popInput" type="text" inputmode="numeric" placeholder="e.g. 800,000">
+      </div>
+    </form>
+    <div class="preset-row" id="presetRow" aria-label="Example cities"></div>
+    <p id="cityStatus" class="city-status" role="status" aria-live="polite"></p>
+
+    <div id="cityResult" class="city-result" aria-live="polite" hidden>
+      <p id="cityHeadline" class="big-sentence"></p>
+      <div id="cityTiles" class="tiles" role="img"></div>
+      <p id="cityLegend" class="tiles-legend"></p>
+      <p id="cityCaption" class="num-note"></p>
+    </div>
+    <p class="num-sources">Source: <span id="citySource"></span>. City populations are approximate; searched populations come from OpenStreetMap and can be out of date. You can correct the number by hand.</p>
+  </section>
+
+  <!-- 02 Time -->
+  <section id="time" class="section num-section">
+    <div class="section-head">
+      <p class="num-step">02</p>
+      <h2>One name at a time</h2>
+      <p>Six million is a number. Saying each name out loud takes time.</p>
+    </div>
+    <div class="stat-pair">
+      <div class="stat-card">
+        <p class="stat-big" id="readDays"></p>
+        <p class="stat-text" id="readText"></p>
+        <div class="year-strip" id="readStrip" role="img"></div>
+      </div>
+      <div class="stat-card">
+        <p class="stat-big" id="silenceYears"></p>
+        <p class="stat-text" id="silenceText"></p>
+        <div class="year-strip" id="silenceStrip" role="img"></div>
+      </div>
+    </div>
+    <p class="num-sources">Calculated from the figure of about six million Jewish victims (<a href="https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution" target="_blank" rel="noopener">USHMM</a>). Yad Vashem's <a href="https://collections.yadvashem.org/en/names" target="_blank" rel="noopener">Names Database</a> has recovered most of the names, but more than a million victims are still unnamed.</p>
+  </section>
+
+  <!-- 03 Poison -->
+  <section id="poison" class="section num-section">
+    <div class="section-head">
+      <p class="num-step">03</p>
+      <h2>The poison</h2>
+      <p>Zyklon B was a commercial pesticide: hydrogen cyanide soaked into pellets and sold in sealed tins. At Auschwitz it was also used to murder people in the gas chambers.</p>
+    </div>
+    <div class="poison-grid">
+      <div class="stat-card">
+        <p class="stat-big" id="perPerson"></p>
+        <p class="stat-text" id="perPersonText"></p>
+        <div class="tins-vs-people">
+          <div class="tins" id="tins" aria-hidden="true"></div>
+          <p class="tins-eq" aria-hidden="true">&rarr;</p>
+          <div class="people" id="people" role="img"></div>
+        </div>
+        <p class="tiles-legend" id="poisonLegend"></p>
+      </div>
+      <div class="stat-card">
+        <p class="stat-big" id="delivered"></p>
+        <p class="stat-text" id="deliveredText"></p>
+        <svg class="lorry" id="lorry" viewBox="0 0 320 110" role="img"></svg>
+        <p class="num-note" id="deliveredNote"></p>
+      </div>
+    </div>
+    <p class="num-sources" id="poisonSources"></p>
+  </section>
+
+  <!-- 04 Trains -->
+  <section id="trains" class="section num-section">
+    <div class="section-head">
+      <p class="num-step">04</p>
+      <h2>The trains</h2>
+      <p>In the spring of 1944, with the war already lost, the deportation of Hungary's Jews was carried out faster than any other.</p>
+    </div>
+    <div class="train-figures">
+      <div><p class="stat-big" id="trainPeople"></p><p class="stat-text">people deported</p></div>
+      <div><p class="stat-big" id="trainDays"></p><p class="stat-text">days</p></div>
+      <div><p class="stat-big" id="trainCount"></p><p class="stat-text">trains</p></div>
+      <div><p class="stat-big" id="trainPerDay"></p><p class="stat-text">people a day, on average</p></div>
+    </div>
+    <div class="day-strip" id="dayStrip" role="img"></div>
+    <p class="tiles-legend">Each mark is one day between 15 May and 9 July 1944.</p>
+    <p class="big-sentence small" id="trainSentence"></p>
+    <p class="num-sources" id="trainSources"></p>
+  </section>
+
+  <!-- 05 Camps -->
+  <section id="camps-scale" class="section num-section">
+    <div class="section-head">
+      <p class="num-step">05</p>
+      <h2>Size and death toll</h2>
+      <p>The largest camps were not the deadliest. The camps built only for killing were small, because almost no one was kept alive there.</p>
+    </div>
+    <p class="big-sentence small" id="campCallout"></p>
+    <div class="bar-chart" id="campChart"></div>
+    <p class="num-note">Bars: victims, using the lower figure where the memorial gives a range. Area: the outline drawn on the map, which for some camps is today's memorial grounds rather than the historical camp. Auschwitz is shown once, with the area of Birkenau; camps without a single documented figure are left out.</p>
+    <p class="num-sources">Sources: the memorial or museum for each camp, listed on the <a href="index.html#camps">camp pages</a>.</p>
+  </section>
+
+  <section class="section num-cta">
+    <h2>See the footprint</h2>
+    <p>Place a camp at its true size over the city you just compared.</p>
+    <a class="btn" id="mapCta" href="map.html">Open the map</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <img src="assets/valencia-hub-logo-dark.png" width="58" height="50" alt="" aria-hidden="true">
+  <p>Size of Pain &middot; Valencia Hub, Global Shapers Community &middot; Map data &copy; OpenStreetMap contributors</p>
+  <a class="btn btn-small btn-quiet" href="map.html">Map</a>
+</footer>
+
+<script type="module" src="src/numbers.js"></script>
+</body>
+</html>

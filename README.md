@@ -36,7 +36,15 @@ camp side by side at the same scale. From there, the map lets you pick a
 camp, drop it over any place, switch its layers (perimeter, sub-camp
 fences, barracks, watchtowers, gas chambers and crematoria, railways,
 memorials) on and off, and open a **Learn more** note on each layer
-explaining what it was at that camp. See [Adding another camp](#adding-another-camp)
+explaining what it was at that camp.
+
+A third page, **In numbers** (`numbers.html`), sets documented figures
+beside familiar things: the victims compared with the population of your
+own city, the time it would take to read every name, the quantity of
+Zyklon B compared with a lorry load, the pace of the 1944 deportations
+from Hungary, and each camp's death toll against its size. Every figure
+lives in `src/figures.js` or `data/camps.json` (`victims_count`) with its
+source, and the landing page and map link to it. See [Adding another camp](#adding-another-camp)
 to add more.
 
 ## Quick start

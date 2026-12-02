@@ -279,6 +279,9 @@ a { color: var(--accent-hover); }
 .stat-grid dd { margin: 2px 0 0; font-family: var(--font-display); font-size: 20px; font-weight: 600; }
 
 .stat-victims { font-weight: 600; color: var(--ink) !important; font-size: 15px !important; }
+.compare-link { display: inline-block; margin: -4px 0 12px; font-size: 13px; color: var(--accent-hover); text-underline-offset: 3px; }
+.compare-link:hover { color: var(--ink); }
+.compare-link[hidden] { display: none; }
 .camp-summary { line-height: 1.6; }
 .note { font-size: 13px !important; color: var(--ink-muted) !important; }
 .scope-notice {

@@ -11,6 +11,7 @@
       "summary": "Built by Nazi Germany in occupied Poland, Birkenau became the largest of the Auschwitz camps and the main site of the murder of Europe's Jews. Most deportees were sent straight from the trains to the gas chambers; others were forced into slave labour in conditions designed to kill.",
       "victims": "At least 1.1 million people were murdered at Auschwitz, about 1 million of them Jews, most of them here at Birkenau. Poles, Roma and Sinti, Soviet prisoners of war and people of other nationalities were also killed.",
       "victims_short": "At least 1.1 million murdered at Auschwitz",
+      "victims_count": 1100000,
       "boundary_note": "Outline: the fenced perimeter of sectors BI and BII. The unfinished BIII sector (“Mexico”) to the west would make the camp larger still.",
       "sources": [
         {
@@ -44,6 +45,7 @@
       "summary": "The first and main camp of the Auschwitz complex, set up in former Polish army barracks. Its first prisoners were Polish political prisoners; it later held people from across Europe and was the administrative centre for Birkenau and dozens of sub-camps. The first experiments with Zyklon B gas were carried out here in 1941.",
       "victims": "Part of the Auschwitz complex, where at least 1.1 million people were murdered, about 1 million of them Jews.",
       "victims_short": "Part of Auschwitz, where at least 1.1 million were murdered",
+      "victims_count": 1100000,
       "boundary_note": "Outline: the fenced prisoner compound as mapped today. The wider camp, with SS buildings, workshops and the zone around it, was considerably larger.",
       "sources": [
         {
@@ -74,6 +76,7 @@
       "summary": "Built on the edge of Lublin, Majdanek held prisoners from about 30 countries and was also used to murder Jews during “Aktion Reinhardt”. On 3 November 1943, in the operation the SS called “Harvest Festival”, about 18,000 Jews were shot here in a single day. The Red Army reached the camp in July 1944, and it survives in large part.",
       "victims": "At least 78,000 people were killed at Majdanek, about 60,000 of them Jews, according to the State Museum at Majdanek.",
       "victims_short": "At least 78,000 people killed",
+      "victims_count": 78000,
       "boundary_note": "Outline: the present memorial grounds, which cover most of the historical camp.",
       "sources": [
         {
@@ -102,6 +105,7 @@
       "summary": "Treblinka II was built for one purpose: to murder Jews, above all from the Warsaw ghetto, as part of “Aktion Reinhardt”. Almost everyone who arrived was killed within hours. Prisoners revolted on 2 August 1943. The SS then dismantled the camp, ploughed the land and built a farm on it to hide what had happened.",
       "victims": "Around 870,000 to 925,000 Jews were murdered at Treblinka, as well as an unknown number of Roma and Sinti.",
       "victims_short": "About 870,000 to 925,000 people murdered",
+      "victims_count": 870000,
       "boundary_note": "Outline: the memorial site over the former extermination camp. Almost nothing of the original camp survives; the memorial marks its layout symbolically.",
       "sources": [
         {
@@ -131,6 +135,7 @@
       "summary": "Sobibór was one of the three “Aktion Reinhardt” extermination camps. Jews were deported here from Poland, the Netherlands, Slovakia, France and elsewhere, and most were murdered on arrival. On 14 October 1943 prisoners rose up and about 300 escaped. The SS then closed and erased the camp.",
       "victims": "At least 167,000 people were murdered at Sobibór, almost all of them Jews, including more than 34,000 deported from the Netherlands. Some estimates are considerably higher.",
       "victims_short": "At least 167,000 people murdered",
+      "victims_count": 167000,
       "boundary_note": "Outline: the present memorial site over the former camp.",
       "sources": [
         {
@@ -161,6 +166,7 @@
       "summary": "Bełżec was the first of the “Aktion Reinhardt” extermination camps. In about nine months it was used to murder the Jews of southern and eastern Poland, including much of Lviv and Kraków. Very few people survived it. The SS dismantled the camp in 1943 and planted trees over the site.",
       "victims": "At least 434,000 Jews were murdered at Bełżec, according to German records, and possibly more.",
       "victims_short": "At least 434,000 people murdered",
+      "victims_count": 434000,
       "boundary_note": "Outline: the memorial site created in 2004, which covers the area of the former camp.",
       "sources": [
         {
@@ -189,6 +195,7 @@
       "summary": "Stutthof, near Gdańsk, was set up the day after the German invasion of Poland and was the first camp outside Germany's pre-war borders. It first held Polish civilians; from 1944 tens of thousands of Jews, many of them women from the Baltic states and Hungary, were brought here. Many died on the evacuation marches of 1945.",
       "victims": "Of about 110,000 prisoners, around 65,000 died, including about 28,000 Jews.",
       "victims_short": "About 65,000 prisoners died",
+      "victims_count": 65000,
       "boundary_note": "Outline: the present museum grounds, centred on the original “old camp”.",
       "sources": [
         {
@@ -216,6 +223,7 @@
       "summary": "Gross-Rosen was established next to a granite quarry owned by the SS company DEST, where prisoners were worked to death. It grew into a network of around 100 sub-camps across Lower Silesia, many of them for Jewish women and men forced to work for German industry.",
       "victims": "About 125,000 people passed through Gross-Rosen and its sub-camps; an estimated 40,000 of them died.",
       "victims_short": "An estimated 40,000 prisoners died",
+      "victims_count": 40000,
       "boundary_note": "Outline: the present museum grounds over the main camp.",
       "sources": [
         {
@@ -245,6 +253,7 @@
       "summary": "Opened in March 1933, weeks after Hitler came to power, Dachau was the first regular concentration camp and the model for the camp system that followed. It held political opponents, Jews, Roma and Sinti, clergy, homosexual men and people from across occupied Europe. US troops liberated it on 29 April 1945.",
       "victims": "More than 200,000 people from over 40 countries were imprisoned in Dachau and its sub-camps; at least 41,500 died.",
       "victims_short": "At least 41,500 prisoners died",
+      "victims_count": 41500,
       "boundary_note": "Outline: the memorial site, which covers the former prisoner camp. The SS area next to it was larger still and is not included.",
       "sources": [
         {
@@ -299,6 +308,7 @@
       "summary": "Buchenwald was built on the Ettersberg hill above Weimar. It held political prisoners, Jews, Roma and Sinti, Jehovah's Witnesses, homosexual men and many others, and from 1942 grew into one of the largest camps with more than 130 sub-camps. US troops reached it on 11 April 1945.",
       "victims": "Nearly 280,000 people were imprisoned in Buchenwald and its sub-camps; about 56,000 of them died.",
       "victims_short": "About 56,000 prisoners died",
+      "victims_count": 56000,
       "boundary_note": "Outline: the memorial grounds, covering the prisoner camp, part of the SS area and the site of the later Soviet special camp.",
       "sources": [
         {
@@ -353,6 +363,7 @@
       "summary": "Mauthausen was set up after the annexation of Austria, next to the Wiener Graben granite quarry. Prisoners had to carry heavy stones up the 186 steps from the quarry, known as the “Stairs of Death”. It was the centre of a network of about 40 sub-camps, among them Gusen.",
       "victims": "At least 190,000 people were imprisoned in Mauthausen and its sub-camps; more than 90,000 of them died.",
       "victims_short": "More than 90,000 prisoners died",
+      "victims_count": 90000,
       "boundary_note": "Outline: the memorial grounds around the fortress-like main camp. The quarry and the sub-camps are not included.",
       "sources": [
         {
@@ -379,6 +390,7 @@
       "summary": "Flossenbürg, in the Upper Palatinate forest, was built next to granite quarries where prisoners were forced to work. From 1943 it grew into a network of around 80 sub-camps supplying forced labour to the armaments industry. Resistance figures, among them Dietrich Bonhoeffer, were executed here in April 1945.",
       "victims": "About 100,000 people were imprisoned in Flossenbürg and its sub-camps; at least 30,000 died.",
       "victims_short": "At least 30,000 prisoners died",
+      "victims_count": 30000,
       "boundary_note": "Outline: the present memorial site. Much of the former camp was built over after the war.",
       "sources": [
         {
@@ -405,6 +417,7 @@
       "summary": "Neuengamme, on the south-eastern edge of Hamburg, was built around a brickworks run by the SS company DEST. It became the largest concentration camp in north-western Germany, with more than 80 sub-camps. After the war, prisons were built on the site; they were only removed in the 2000s.",
       "victims": "More than 100,000 people were imprisoned in Neuengamme and its sub-camps; more than 42,900 of them died.",
       "victims_short": "More than 42,900 prisoners died",
+      "victims_count": 42900,
       "boundary_note": "Outline: the memorial site, which covers the prisoner camp, the brickworks and the SS area.",
       "sources": [
         {
@@ -434,6 +447,7 @@
       "summary": "Natzweiler-Struthof, in the Vosges mountains of annexed Alsace, was the only concentration camp on present-day French territory. Many of its prisoners were resistance fighters from across Europe held under the “Night and Fog” decree. In its gas chamber, 86 Jewish men and women were murdered in 1943 for a skeleton collection at Strasbourg University.",
       "victims": "About 52,000 people were deported to Natzweiler and its sub-camps; around 20,000 of them died.",
       "victims_short": "Around 20,000 prisoners died",
+      "victims_count": 20000,
       "boundary_note": "Outline: the present memorial site over the main camp. The sub-camps on both sides of the Rhine are not included.",
       "sources": [
         {
