@@ -13,6 +13,15 @@ export function sourceLink(src) {
   return el('a', { href: src.url, target: '_blank', rel: 'noopener' }, src.label);
 }
 
+/** Fills a list with one link per source. */
+export function listSources(list, sources) {
+  list.replaceChildren(...sources.map((src) => {
+    const item = el('li');
+    item.append(sourceLink(src));
+    return item;
+  }));
+}
+
 /** Writes "Sources: a; b." into a node. */
 export function setSources(node, label, sources) {
   node.textContent = `${label} `;

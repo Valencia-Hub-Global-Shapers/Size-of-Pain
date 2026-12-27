@@ -242,6 +242,11 @@
     "dataTitle": "Dades i mètode",
     "data": "Geometria © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">col·laboradors d'OpenStreetMap</a>, ODbL. Cada forma es guarda en metres des del centre del camp i es torna a projectar al voltant del lloc on la col·loques, la mateixa idea que <a href=\"https://thetruesize.com\" target=\"_blank\" rel=\"noopener\">thetruesize.com</a> aplica als països. Les xifres de víctimes procedixen dels memorials i del Museu Memorial de l'Holocaust dels Estats Units, enumerats en cada camp. El codi és obert i està en <a href=\"https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
     "fineprint": "Els contorns seguixen el que està cartografiat hui. Quan el perímetre original no es conserva, el contorn és el recinte del memorial, que pot ser més menut que el camp original. La pàgina de cada camp indica de quin es tracta.",
+    "sourcesIntro": "Totes les fonts històriques que utilitza aquest lloc. Els títols es donen en anglés.",
+    "sourcesGeneral": "Xifres generals",
+    "sourcesCamps": "Cada camp",
+    "sourcesLayers": "El sistema de camps i les seues estructures",
+    "sourcesMap": "Mapes i llocs",
     "creditsTitle": "Crèdits",
     "credits": "Desenvolupat pel <a href=\"https://valencia-hub-global-shapers.github.io/?lang=val\" target=\"_blank\" rel=\"noopener\">Hub València</a> en col·laboració amb el Hub Cracòvia, tots dos part de la <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a> del Fòrum Econòmic Mundial."
   },

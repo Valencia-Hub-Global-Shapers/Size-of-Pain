@@ -19,6 +19,10 @@ export const SOURCES = {
     label: 'USHMM: Deportation of Hungarian Jews, 15 May 1944',
     url: 'https://www.ushmm.org/learn/timeline-of-events/1942-1945/deportation-of-hungarian-jews',
   },
+  yadVashemNames: {
+    label: 'Yad Vashem: Names Database',
+    url: 'https://collections.yadvashem.org/en/names',
+  },
 };
 
 /**

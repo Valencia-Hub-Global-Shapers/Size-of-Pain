@@ -242,6 +242,11 @@
     "dataTitle": "Datos y método",
     "data": "Geometría © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">colaboradores de OpenStreetMap</a>, ODbL. Cada forma se guarda en metros desde el centro del campo y se vuelve a proyectar alrededor del lugar donde la coloques, la misma idea que <a href=\"https://thetruesize.com\" target=\"_blank\" rel=\"noopener\">thetruesize.com</a> aplica a los países. Las cifras de víctimas proceden de los memoriales y del Museo Memorial del Holocausto de los Estados Unidos, enumerados en cada campo. El código es abierto y está en <a href=\"https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
     "fineprint": "Los contornos siguen lo que está cartografiado hoy. Cuando el perímetro original no se conserva, el contorno es el recinto del memorial, que puede ser menor de lo que fue el campo. La página de cada campo indica de cuál se trata.",
+    "sourcesIntro": "Todas las fuentes históricas que utiliza este sitio. Los títulos se dan en inglés.",
+    "sourcesGeneral": "Cifras generales",
+    "sourcesCamps": "Cada campo",
+    "sourcesLayers": "El sistema de campos y sus estructuras",
+    "sourcesMap": "Mapas y lugares",
     "creditsTitle": "Créditos",
     "credits": "Desarrollado por el <a href=\"https://valencia-hub-global-shapers.github.io/?lang=es\" target=\"_blank\" rel=\"noopener\">Hub Valencia</a> en colaboración con el Hub Cracovia, ambos parte de la <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a> del Foro Económico Mundial."
   },

@@ -249,6 +249,13 @@ thead th { padding-top: 0; border: 0; color: var(--ink-muted); font-size: 13px; 
 .about h2 { margin: 44px 0 12px; font-size: 24px; }
 .about p { color: var(--ink-dim); }
 .about p + p { margin-top: 14px; }
+.about h3 { margin: 28px 0 8px; font-size: 18px; }
+.about .source-list { font-size: 15px; line-height: 1.5; }
+.about .source-list li + li { margin-top: 6px; }
+.camp-sources > div { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 4px 20px; padding: 12px 0; border-top: 1px solid var(--border); }
+.camp-sources dt { font-weight: 500; }
+.camp-sources dt a { text-decoration: none; }
+.camp-sources dt a:hover { text-decoration: underline; }
 .about .scope { padding: 16px 18px; background: var(--raise); border-left: 3px solid var(--accent); border-radius: 0 12px 12px 0; }
 
 @media (max-width: 1000px) {
@@ -272,6 +279,7 @@ thead th { padding-top: 0; border: 0; color: var(--ink-muted); font-size: 13px; 
   .cards-wide h2, .cards-wide h3 { font-size: 21px; }
   .paper { padding: 16px; border-radius: 16px; }
   .outlines { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 8px; gap: 4px; }
+  .camp-sources > div { grid-template-columns: minmax(0, 1fr); }
   .panel { padding: 18px 16px; }
   .panel .facts { grid-template-columns: 1fr 1fr; }
   .weeks { grid-template-columns: repeat(14, 1fr); gap: 4px; }

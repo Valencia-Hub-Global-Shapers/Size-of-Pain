@@ -84,9 +84,9 @@ src/
   site.css              styling of every page except the map
   json.js               loads the JSON files, with a copy kept for the visit
   home.js, campsPage.js, campPage.js, cityPage.js, namesPage.js,
-  hungaryPage.js, campChartPage.js
+  hungaryPage.js, campChartPage.js, aboutPage.js
                         one script per page
-  staticPage.js         pages with text only (numbers.html, about.html)
+  staticPage.js         the page with text only (numbers.html)
   plan.js               camp plans and same-scale outlines, as SVG
   dom.js                small helpers to build elements and source links
   figures.js            figures and city populations, with sources

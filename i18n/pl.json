@@ -242,6 +242,11 @@
     "dataTitle": "Dane i metoda",
     "data": "Geometria © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">autorzy OpenStreetMap</a>, ODbL. Każdy kształt jest zapisany w metrach od środka obozu i odwzorowywany na nowo w miejscu, w którym go umieścisz. Na tym samym pomyśle opiera się <a href=\"https://thetruesize.com\" target=\"_blank\" rel=\"noopener\">thetruesize.com</a> w przypadku państw. Liczby ofiar pochodzą z miejsc pamięci oraz z Muzeum Pamięci Holokaustu Stanów Zjednoczonych; źródła podano przy każdym obozie. Kod źródłowy jest otwarty i dostępny w serwisie <a href=\"https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
     "fineprint": "Obrysy odpowiadają temu, co jest dziś naniesione na mapę. Tam, gdzie pierwotna granica się nie zachowała, obrys obejmuje teren miejsca pamięci, który może być mniejszy niż dawny obóz. Informacja o tym znajduje się na stronie każdego obozu.",
+    "sourcesIntro": "Wszystkie źródła historyczne wykorzystane na tej stronie. Tytuły podano po angielsku.",
+    "sourcesGeneral": "Liczby ogólne",
+    "sourcesCamps": "Poszczególne obozy",
+    "sourcesLayers": "System obozów i jego obiekty",
+    "sourcesMap": "Mapy i miejsca",
     "creditsTitle": "Autorzy",
     "credits": "Projekt opracował <a href=\"https://valencia-hub-global-shapers.github.io/?lang=en\" target=\"_blank\" rel=\"noopener\">Hub Walencja</a> we współpracy z Hubem Kraków. Oba należą do <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a>, inicjatywy Światowego Forum Ekonomicznego."
   },

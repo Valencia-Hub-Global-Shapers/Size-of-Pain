@@ -1,7 +1,7 @@
 // campPage.js - the page of one camp: camp.html?camp=<id>.
 
 import { loadCamp, loadOutlines } from './camps.js';
-import { $, el, sourceLink } from './dom.js';
+import { $, el, listSources } from './dom.js';
 import {
   formatNumber, initI18n, onLanguageChange, pageUrl, showPage, t, translateCamp,
 } from './i18n.js';
@@ -52,11 +52,7 @@ function render(camp, data) {
   $('planCaption').textContent = `${c.boundary_note || ''} ${t('plan.scale', { bar })}`.trim();
 
   renderLayers(c, data);
-  $('campSources').replaceChildren(...(c.sources || []).map((src) => {
-    const item = el('li');
-    item.append(sourceLink(src));
-    return item;
-  }));
+  listSources($('campSources'), c.sources || []);
   $('campPage').hidden = false;
 }
 

@@ -242,6 +242,11 @@
     "dataTitle": "Data and method",
     "data": "Geometry © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">OpenStreetMap contributors</a>, ODbL. Each shape is stored as metres from the camp's centre and re-projected around wherever you place it, the same idea <a href=\"https://thetruesize.com\" target=\"_blank\" rel=\"noopener\">thetruesize.com</a> uses for countries. Victim figures come from the memorials and from the United States Holocaust Memorial Museum, listed for each camp. The code is open source on <a href=\"https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
     "fineprint": "Outlines follow what is mapped today. Where the original perimeter does not survive, the outline is the memorial grounds, which may be smaller than the camp was. Each camp's page says which.",
+    "sourcesIntro": "Every historical source used on this site. Their titles are given in English.",
+    "sourcesGeneral": "Overall figures",
+    "sourcesCamps": "Each camp",
+    "sourcesLayers": "The camp system and its structures",
+    "sourcesMap": "Maps and places",
     "creditsTitle": "Credits",
     "credits": "Developed by the <a href=\"https://valencia-hub-global-shapers.github.io/?lang=en\" target=\"_blank\" rel=\"noopener\">Valencia Hub</a> in collaboration with the Kraków Hub, both part of the World Economic Forum's <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a>."
   },

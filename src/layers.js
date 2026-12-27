@@ -12,6 +12,14 @@ const SRC = {
   osm: { label: 'Map data: OpenStreetMap contributors (ODbL)', url: 'https://www.openstreetmap.org/copyright' },
 };
 
+/** The general sources on the camps, without the map data. */
+export const CAMP_SYSTEM_SOURCES = [SRC.camps, SRC.system, SRC.killing];
+
+export const MAP_SOURCES = [
+  SRC.osm,
+  { label: 'Place search: Nominatim', url: 'https://nominatim.org/' },
+];
+
 export const LAYER_ORDER = [
   'boundary', 'sector', 'fence', 'barracks', 'watchtower',
   'crematoria', 'railway', 'memorial', 'other',
