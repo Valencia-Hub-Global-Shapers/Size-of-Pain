@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" class="loading">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta data-i18n-attr="content:numbers.city.summary" name="description" content="The number of victims beside the number of people who live in a city today.">
+<meta name="theme-color" content="#15130f">
+<title data-i18n="numbers.city.docTitle">The population of a city | Size of Pain</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="src/base.css">
+<link rel="stylesheet" href="src/site.css">
+<link rel="modulepreload" href="src/camps.js">
+<link rel="modulepreload" href="src/json.js">
+<link rel="modulepreload" href="src/dom.js">
+<link rel="modulepreload" href="src/figures.js">
+<link rel="modulepreload" href="src/geocode.js">
+<link rel="modulepreload" href="src/i18n.js">
+<link rel="modulepreload" href="src/storage.js">
+<script type="module" src="src/cityPage.js" blocking="render"></script>
+<script type="speculationrules">
+{"prerender": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"selector_matches": "[href^='map.html']"}}]}, "eagerness": "moderate"}]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">Size of Pain</span>
+  </a>
+  <nav data-i18n-attr="aria-label:nav.pages" aria-label="Pages">
+    <a data-i18n="nav.camps" href="camps.html">Camps</a>
+    <a data-i18n="nav.numbers" href="numbers.html" aria-current="page">In numbers</a>
+    <a data-i18n="nav.about" href="about.html">About</a>
+    <a data-i18n="nav.map" href="map.html">Map</a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:common.language">
+    <button type="button" data-lang="es" lang="es" title="Español" aria-label="Español">ES</button>
+    <button type="button" data-lang="en" lang="en" title="English" aria-label="English">EN</button>
+    <button type="button" data-lang="val" lang="ca-valencia" title="Valencià" aria-label="Valencià">VAL</button>
+    <button type="button" data-lang="pl" lang="pl" title="Polski" aria-label="Polski">PL</button>
+  </div>
+</header>
+
+<main>
+  <p class="back"><a data-i18n="nav.numbers" href="numbers.html">In numbers</a></p>
+  <div class="page-head">
+    <h1 data-i18n="numbers.city.title">The population of a city</h1>
+    <p data-i18n="numbers.city.intro" class="lede">Choose a figure and a city. The squares show the number of victims measured against everyone who lives there today.</p>
+  </div>
+  <form id="cityForm" class="city-form" autocomplete="off">
+    <div class="field field-figure">
+      <label data-i18n="numbers.city.figure" for="figureSelect">Figure</label>
+      <select id="figureSelect"></select>
+    </div>
+    <div class="field field-city">
+      <label data-i18n="numbers.city.city" for="cityInput">City or town</label>
+      <div class="input-row">
+        <input id="cityInput" type="search" enterkeyhint="search">
+        <button data-i18n="numbers.city.submit" class="btn" type="submit">Compare</button>
+      </div>
+    </div>
+    <div class="field field-population">
+      <label data-i18n="numbers.city.population" for="popInput">Population</label>
+      <input id="popInput" type="text" inputmode="numeric">
+    </div>
+  </form>
+  <div data-i18n-attr="aria-label:numbers.city.examples" class="presets chips" id="presetRow" role="group" aria-label="Example cities"></div>
+  <p id="cityStatus" class="small" role="status" aria-live="polite"></p>
+
+  <div id="cityResult" class="panel stack" aria-live="polite" hidden>
+    <p id="cityHeadline" class="statement"></p>
+    <div id="cityTiles" class="tiles" aria-hidden="true"></div>
+    <p id="cityLegend" class="small"></p>
+    <p id="cityCaption" class="dim"></p>
+    <p><a data-i18n="numbers.city.map" id="mapLink" class="btn" href="map.html">See a camp over this city</a></p>
+  </div>
+  <p data-i18n-html="numbers.city.source" class="small">Source: <span id="citySource"></span>. The example cities use official figures; searched populations come from OpenStreetMap and can be out of date. You can correct the number by hand.</p>
+</main>
+
+<footer class="site-footer">
+  <img src="assets/valencia-hub-logo-dark.png" width="58" height="50" alt="">
+  <p data-i18n="common.footer">Size of Pain · Valencia Hub, Global Shapers Community · Map data © OpenStreetMap contributors</p>
+</footer>
+
+</body>
+</html>

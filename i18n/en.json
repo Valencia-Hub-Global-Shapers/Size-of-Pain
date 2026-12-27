@@ -1,0 +1,317 @@
+{
+  "common": {
+    "language": "Language",
+    "footer": "Size of Pain · Valencia Hub, Global Shapers Community · Map data © OpenStreetMap contributors",
+    "loading": "Loading…",
+    "close": "Close"
+  },
+  "nav": {
+    "pages": "Pages",
+    "camps": "Camps",
+    "numbers": "In numbers",
+    "about": "About",
+    "map": "Map"
+  },
+  "home": {
+    "description": "An educational map that shows the documented footprint of Nazi concentration and extermination camps, at true size, over a place you know.",
+    "ogDescription": "An educational map of the physical scale of the Nazi camps.",
+    "title": "Size of Pain | Understanding the scale of the Nazi camps",
+    "heading": "Understanding the scale of the camps",
+    "lede": "Many people know that the concentration and extermination camps of Nazi Germany existed. Few have a sense of how large they were. This site draws the outline of a camp, at its true size, over a place you know.",
+    "notice": "An outline shows area and nothing more. It cannot represent the lives and suffering of the people imprisoned and murdered in these camps. The page of each camp lists sources on its history.",
+    "form": {
+      "place": "Town or address",
+      "camp": "Camp",
+      "submit": "View on the map",
+      "examples": "For example:"
+    },
+    "actualLocation": "See the camp where it stood",
+    "figureCaption": "Auschwitz II–Birkenau, outlined as the site is mapped today: {area} km².",
+    "camps": {
+      "title": "The camps, drawn at the same scale",
+      "link": "List of camps"
+    },
+    "numbers": {
+      "text": "Documented figures set beside the population of a city, a span of time, and the area of each camp.",
+      "link": "See the figures"
+    },
+    "about": {
+      "text": "Why it was made, how the outlines were drawn, what they leave out, and where the figures come from.",
+      "link": "Purpose, method and sources"
+    }
+  },
+  "plan": {
+    "label": "Plan of {camp}",
+    "scale": "The bar is {bar} metres long. The white rectangle beside it is a football pitch."
+  },
+  "camps": {
+    "title": "Camps | Size of Pain",
+    "description": "The Nazi camps on this site, with their outlines at the same scale, places, years, areas and numbers of victims.",
+    "intro": "All of these camps were run by Nazi Germany, many of them in countries it occupied. The list is not complete. The outlines are drawn at the same scale, from what is mapped today. Where the original perimeter does not survive, the outline is that of the memorial grounds. The page of each camp says which.",
+    "groups": {
+      "killing": "Extermination camps",
+      "mixed": "Concentration and extermination camps",
+      "concentration": "Concentration camps",
+      "transit": "Transit camp"
+    },
+    "error": "Could not load the camp list."
+  },
+  "camp": {
+    "title": "Camp | Size of Pain",
+    "description": "The plan, area, history and sources of one of the Nazi camps.",
+    "all": "All camps",
+    "siteToday": "Site today: {place}",
+    "place": "Place over a town you know",
+    "actual": "See it where it stood",
+    "minutes": "{n} minutes",
+    "plan": "What the plan shows",
+    "sources": "Sources",
+    "error": "Could not load this camp."
+  },
+  "map": {
+    "description": "Place the documented footprint of a Nazi concentration or extermination camp over any city to understand its physical scale.",
+    "title": "Map | Size of Pain",
+    "mapLabel": "Map. The camp outline can be moved with the drag handle.",
+    "back": "Back to the introduction",
+    "camp": "Camp",
+    "search": {
+      "label": "Search a place",
+      "results": "Search results",
+      "placeholder": "Search your city or address",
+      "searching": "Searching for {query}…",
+      "none": "No results. Try a city, address or postcode.",
+      "failed": "Search failed. Please try again."
+    },
+    "actions": {
+      "label": "Map actions",
+      "placeTitle": "Move the camp to the centre of the screen",
+      "place": "Place here",
+      "nearTitle": "Place the camp where you are",
+      "near": "Near me",
+      "resetTitle": "Return the camp to its actual location",
+      "reset": "Actual site"
+    },
+    "panel": "Camp information",
+    "grip": "Expand or collapse the information panel",
+    "tabs": {
+      "label": "Panel sections",
+      "overview": "Overview",
+      "layers": "Layers",
+      "method": "About the data"
+    },
+    "stats": {
+      "area": "Area",
+      "pitches": "Football pitches",
+      "perimeter": "Perimeter",
+      "walk": "Walk around it"
+    },
+    "compare": "Compare this figure with the population of a city",
+    "scope": "Scale cannot describe the human loss. This map is an educational spatial comparison and cannot represent the lives, suffering, and histories of the people persecuted and murdered by Nazi Germany.",
+    "layers": {
+      "intro": "Switch layers on and off. Tap <span class=\"info-inline\" aria-hidden=\"true\">i</span> to learn what each one shows at this camp.",
+      "legend": "Map layers",
+      "learnMore": "Learn more about {layer}",
+      "atCamp": "At {camp}",
+      "general": "In general",
+      "shows": "What this layer shows",
+      "count": "{n} mapped features in this layer.",
+      "countOne": "{n} mapped feature in this layer.",
+      "names": "Hover or tap a shape on the map to see its name, where one is recorded.",
+      "references": "References"
+    },
+    "method": {
+      "title": "How this map was made",
+      "intro": "The outline and structures come from OpenStreetMap, where volunteers and memorial staff have traced the surviving remains, ruins and fences of each site. Every point is stored as a distance in metres from the camp's centre, then redrawn around wherever you place it, so the shape keeps its true size at any latitude instead of being stretched by the map projection.",
+      "area": "<strong>Area and perimeter:</strong> measured from the boundary outline drawn for this camp. Where the historical boundary is not mapped, the outline is the present memorial grounds, which can be smaller or larger than the camp was. Each camp's overview says which one you are looking at.",
+      "pitches": "<strong>Football pitches:</strong> a standard pitch is 105 m × 68 m (7,140 m²).",
+      "walk": "<strong>Walking time:</strong> the perimeter at 5 km/h.",
+      "victims": "<strong>Victim figures:</strong> taken from the memorials and from the United States Holocaust Memorial Museum, as listed for each camp. Many records were destroyed by the perpetrators, so most figures are estimates.",
+      "credits": "Geometry © OpenStreetMap contributors, ODbL. Basemap: OpenStreetMap. Geocoding: Nominatim.",
+      "developed": "Developed by the <a href=\"https://valencia-hub-global-shapers.github.io/?lang=en\" target=\"_blank\" rel=\"noopener\">Valencia Hub</a> and Kraków Hub, <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a>."
+    },
+    "picker": {
+      "title": "Choose a camp",
+      "intro": "The outline keeps your current position, so you can compare camps over the same place."
+    },
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "handle": "Drag to move the camp outline",
+    "primaryStat": "{area} km², about {pitches} football pitches.",
+    "loadError": "Failed to load map data. Please try again later.",
+    "location": {
+      "custom": "a custom location",
+      "locating": "Locating…",
+      "over": "Shown over {place}",
+      "at": "Shown at {lat}°, {lng}°",
+      "actual": "Actual location: {place}",
+      "failed": "Could not get your location. Try searching instead."
+    },
+    "hint": {
+      "touch": "Drag the <span class=\"hint-dot\" aria-hidden=\"true\"></span> handle to move the camp, long-press the map to place it there, or search for a town.",
+      "mouse": "Drag the outline or its <span class=\"hint-dot\" aria-hidden=\"true\"></span> handle, click the map to place the camp there, or search for a town.",
+      "dismiss": "Dismiss hint"
+    }
+  },
+  "numbers": {
+    "title": "In numbers | Size of Pain",
+    "description": "The scale of the Holocaust in comparisons you can picture: victims compared with the population of your city, the time it would take to read every name, and more.",
+    "intro": "Figures in the millions are hard to hold in mind. Each page sets one documented number beside something familiar and lists its sources. Every number stands for individual people, each with a name, a family and a life.",
+    "city": {
+      "title": "The population of a city",
+      "intro": "Choose a figure and a city. The squares show the number of victims measured against everyone who lives there today.",
+      "figure": "Figure",
+      "city": "City or town",
+      "submit": "Compare",
+      "population": "Population",
+      "examples": "Example cities",
+      "source": "Source: <span id=\"citySource\"></span>. The example cities use official figures; searched populations come from OpenStreetMap and can be out of date. You can correct the number by hand.",
+      "byCamp": "By camp",
+      "murderedAt": "Murdered at {camp}",
+      "deathsAt": "Deaths at {camp}",
+      "people": "{n} people",
+      "peopleMillions": "{n} people",
+      "same": "{people}. As many as everyone living in {city}.",
+      "times": "{people}: {times} times the population of {city}.",
+      "share": "{people}: {percent}% of the population of {city}.",
+      "oneIn": "One in every {n} residents.",
+      "squares": "Each square is the entire population of {city}.",
+      "squaresCut": "Only the first {shown} are drawn; {rest} more are not shown.",
+      "grid": "The grid is the population of {city}; each small square is 1% of it.",
+      "gridSmall": "The marked square is larger than the true share.",
+      "seeCamp": "see the camp page",
+      "official": "Population of {city}: {n}. Source:",
+      "found": "Population of {city} from OpenStreetMap: {n}.",
+      "lookingUp": "Looking up the population…",
+      "notFound": "Place not found. Try another spelling, or type a population.",
+      "noPopulation": "No population recorded for {city}. Type it in the Population box.",
+      "lookupFailed": "Could not look up the population. Type it in the Population box.",
+      "yourTown": "your town",
+      "docTitle": "The population of a city | Size of Pain",
+      "summary": "The number of victims beside the number of people who live in a city today.",
+      "map": "See a camp over this city"
+    },
+    "time": {
+      "docTitle": "The time to read the names | Size of Pain",
+      "title": "The time to read the names",
+      "summary": "How long it would take to read six million names aloud, one after another.",
+      "read": "Reading six million names aloud, at {seconds} seconds each, without stopping day or night, would take {n} days: almost seven months.",
+      "readLegend": "The squares are the days of one year.",
+      "silence": "Keeping one minute of silence for each victim, one after another, would take {n} years.",
+      "silenceLegend": "Each bar is one year.",
+      "source": "Calculated from the figure of about six million Jewish victims (<a href=\"https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution\" target=\"_blank\" rel=\"noopener\">USHMM</a>). Yad Vashem's <a href=\"https://collections.yadvashem.org/en/names\" target=\"_blank\" rel=\"noopener\">Names Database</a> has recovered most of the names, but more than a million victims are still unnamed."
+    },
+    "trains": {
+      "docTitle": "The deportations from Hungary, 1944 | Size of Pain",
+      "title": "The deportations from Hungary, 1944",
+      "summary": "The number of people deported in eight weeks, and the trains that carried them.",
+      "intro": "In the spring of 1944, when Germany was losing the war, the Jews of Hungary were deported with extreme speed.",
+      "sentence": "Every day for eight weeks, on average, a town of about {perDay} people was forced onto trains, around {perTrain} people to each train. Most were murdered on arrival at Auschwitz.",
+      "legend": "Each mark is one day between 15 May and 9 July 1944.",
+      "people": "People deported",
+      "days": "Days",
+      "trains": "Trains",
+      "perDay": "People a day, on average",
+      "about": "about {n}",
+      "atLeast": "at least {n}"
+    },
+    "camps": {
+      "docTitle": "Area and number of victims | Size of Pain",
+      "title": "Area and number of victims",
+      "summary": "What the size of a camp says, and does not say, about the people murdered there.",
+      "intro": "A camp's size says little about how many people were murdered there. The camps built only for killing were small, because almost no one was kept alive.",
+      "note": "Bars: victims, using the lower figure where sources give a range. Area: the outline drawn on the map, which for some camps is today's memorial grounds rather than the historical camp. Auschwitz is shown once, with the area of Birkenau; camps without a single documented figure are left out.",
+      "camp": "Camp",
+      "victims": "Victims",
+      "legendKilling": "Camps built only for killing",
+      "legendOther": "Concentration camps, some with gas chambers",
+      "source": "Sources: the memorials and the United States Holocaust Memorial Museum, listed for each camp on the <a href=\"camps.html\">camp pages</a>.",
+      "area": "Area",
+      "callout": "At Bełżec, at least {victims} people were murdered on grounds that today cover {area} km²."
+    },
+    "sources": "Sources:",
+    "loadError": "Could not load the data for this page."
+  },
+  "about": {
+    "title": "About this project | Size of Pain",
+    "description": "Why Size of Pain was made, how the outlines were drawn, what they leave out, and where the figures come from.",
+    "heading": "About this project",
+    "purposeTitle": "Purpose",
+    "purpose": "A figure such as 1.69 km², or 236 football pitches, is easy to read but hard to picture. Seeing the outline of a camp across streets one knows can make its size, and the scale of the crimes committed there, easier to grasp. The project is intended for education and remembrance, for example in classrooms and in preparation for a visit to a memorial.",
+    "scopeTitle": "What an outline leaves out",
+    "scope": "Scale cannot describe the human loss. This map is an educational spatial comparison and cannot represent the lives, suffering, and histories of the people persecuted and murdered by Nazi Germany. For the history of each site, please refer to the memorials and museums linked for every camp.",
+    "dataTitle": "Data and method",
+    "data": "Geometry © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">OpenStreetMap contributors</a>, ODbL. Each shape is stored as metres from the camp's centre and re-projected around wherever you place it, the same idea <a href=\"https://thetruesize.com\" target=\"_blank\" rel=\"noopener\">thetruesize.com</a> uses for countries. Victim figures come from the memorials and from the United States Holocaust Memorial Museum, listed for each camp. The code is open source on <a href=\"https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
+    "fineprint": "Outlines follow what is mapped today. Where the original perimeter does not survive, the outline is the memorial grounds, which may be smaller than the camp was. Each camp's page says which.",
+    "sourcesIntro": "Every source used on this site. Their titles are given in English.",
+    "sourcesGeneral": "Overall figures",
+    "sourcesCamps": "Each camp",
+    "sourcesLayers": "The camp system and its structures",
+    "sourcesCities": "Population of the example cities",
+    "sourcesMap": "Maps and places",
+    "creditsTitle": "Credits",
+    "credits": "Developed by the <a href=\"https://valencia-hub-global-shapers.github.io/?lang=en\" target=\"_blank\" rel=\"noopener\">Valencia Hub</a> in collaboration with the Kraków Hub, both part of the World Economic Forum's <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a>."
+  },
+  "figures": {
+    "jews": {
+      "label": "Jews murdered in the Holocaust",
+      "caption": "About six million Jewish men, women and children were murdered."
+    },
+    "children": {
+      "label": "Jewish children murdered",
+      "caption": "About 1.5 million Jewish children were murdered, along with tens of thousands of Romani children and many others."
+    },
+    "hungary": {
+      "label": "Jews deported from Hungary in eight weeks, 1944",
+      "caption": "About 440,000 Jews were deported from Hungary between 15 May and 9 July 1944, most of them to Auschwitz."
+    }
+  },
+  "cities": {
+    "valencia": "Valencia",
+    "krakow": "Kraków",
+    "madrid": "Madrid",
+    "barcelona": "Barcelona",
+    "berlin": "Berlin",
+    "paris": "Paris",
+    "amsterdam": "Amsterdam",
+    "london": "London",
+    "newYork": "New York"
+  },
+  "layers": {
+    "boundary": {
+      "label": "Camp boundary",
+      "general": "The outer limit of the site as it is mapped today. All the area, perimeter and walking-time figures are measured from this outline. Prisoners were confined inside it, usually behind electrified barbed wire, a ditch or a wall."
+    },
+    "sector": {
+      "label": "Sub-camp sectors",
+      "general": "Inner fences that split the camp into separately guarded sections. The SS used them to segregate prisoners by sex, origin or purpose and to control movement between parts of the camp."
+    },
+    "fence": {
+      "label": "Fences and walls",
+      "general": "Surviving or traced lines of fencing and walls. Most camp fences were double rows of barbed wire, often electrified, overlooked by watchtowers."
+    },
+    "barracks": {
+      "label": "Barracks and blocks",
+      "general": "The buildings, or their foundations, where prisoners were forced to live. Many were designed for a fraction of the people eventually crammed into them, with little heating, sanitation or space."
+    },
+    "watchtower": {
+      "label": "Watchtowers",
+      "general": "Guard posts along the perimeter, from which SS guards could shoot anyone approaching the fence."
+    },
+    "crematoria": {
+      "label": "Gas chambers and crematoria",
+      "general": "Places of mass murder and the destruction of bodies. Not every camp had a gas chamber. At the killing centres the SS destroyed most of these buildings to hide the crimes, so what you see there are ruins or marked outlines. At several concentration camps they survive."
+    },
+    "railway": {
+      "label": "Railway and arrival area",
+      "general": "Tracks and sidings that brought deportation trains to the camp. Arrival was often the moment families were torn apart and people were selected for forced labour or immediate death."
+    },
+    "memorial": {
+      "label": "Memorials",
+      "general": "Monuments, mass-grave markers and symbolic installations created after the war to commemorate the victims. They are not part of the original camp."
+    },
+    "other": {
+      "label": "Other structures",
+      "general": "Other documented buildings and ruins: administration, kitchens, washrooms, storage, workshops, guardhouses and SS facilities that kept the camp running."
+    }
+  }
+}

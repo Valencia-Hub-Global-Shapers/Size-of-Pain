@@ -1,0 +1,301 @@
+{
+  "birkenau": {
+    "place": "Oświęcim (Brzezinka), Polska",
+    "type": "Obóz koncentracyjny i zagłady",
+    "summary": "Zbudowany przez nazistowskie Niemcy w okupowanej Polsce, Birkenau stał się największym z obozów Auschwitz i głównym miejscem mordowania Żydów z całej Europy. Większość deportowanych kierowano prosto z pociągów do komór gazowych; innych zmuszano do niewolniczej pracy w warunkach obliczonych na śmierć.",
+    "victims": "W Auschwitz zamordowano co najmniej 1,1 miliona ludzi, w tym około 1 miliona Żydów, większość z nich tutaj, w Birkenau. Zabijano także Polaków, Romów i Sinti, jeńców sowieckich oraz ludzi innych narodowości.",
+    "victims_short": "Co najmniej 1,1 miliona zamordowanych w Auschwitz",
+    "boundary_note": "Obrys: obecny teren miejsca pamięci w Birkenau. Obejmuje odcinki BI i BII, krematoria oraz teren poza ogrodzonymi odcinkami. Nieukończony odcinek BIII („Meksyk”) leżał na północ od BII.",
+    "layers": {
+      "boundary": "Obecny teren miejsca pamięci, obejmujący odcinki BI i BII, krematoria oraz teren poza ogrodzonymi odcinkami. Odcinki więźniarskie otaczał drut kolczasty pod napięciem. SS planowało jeszcze większy obóz: trzeciego odcinka, BIII, na północ od BII, nigdy nie ukończono.",
+      "sector": "Birkenau było podzielone na ogrodzone podobozy wewnętrzne. BIb był obozem męskim od marca 1942 roku. BIa był obozem kobiecym od sierpnia 1942 roku, a w lipcu 1943 roku obóz kobiecy objął także BIb. Na odcinku BII: BIIa był obozem kwarantanny, BIIb „obozem rodzinnym” dla Żydów z Theresienstadt, BIIc obozem dla Żydówek z Węgier, BIId obozem męskim, BIIe obozem dla rodzin Romów i Sinti, a BIIf szpitalem dla więźniów.",
+      "barracks": "Większość więźniów mieszkała w drewnianych barakach opartych na typowym projekcie stajni wojskowej, w których stłaczano po kilkaset osób, albo w murowanych blokach na odcinku BI z trzypoziomowymi pryczami. Wiele drewnianych baraków rozebrano po wojnie; często pozostały tylko kominy i fundamenty.",
+      "watchtower": "Drewniane wieże strażnicze stały wzdłuż granicy obozu i ogrodzeń wewnętrznych. Strażnicy widzieli każdego, kto zbliżał się do drutów, i mogli do niego strzelać.",
+      "crematoria": "Cztery duże budynki z komorami gazowymi i krematoriami (od II do V) działały od 1943 roku. Wcześniej jako komór gazowych używano dwóch przebudowanych domów wiejskich. Więźniowie Sonderkommando, zmuszani do pracy w tym miejscu, podpalili krematorium IV podczas buntu 7 października 1944 roku; później je rozebrano. Pozostałe trzy SS wysadziło w styczniu 1945 roku, aby zniszczyć dowody. Ich ruiny się zachowały.",
+      "railway": "Wiosną 1944 roku linię kolejową przedłużono przez bramę główną do rampy wewnątrz obozu, między odcinkami BI i BII, w pobliżu krematoriów II i III. Dotarły tu setki tysięcy Żydów deportowanych w tym roku z Węgier. Lekarze SS wybierali nielicznych, których uznali za zdolnych do pracy. Pozostałych kierowano prosto do komór gazowych.",
+      "other": "Budynki służące funkcjonowaniu obozu: „Sauna”, w której nowo przybyłych golono, dezynfekowano i rejestrowano, magazyny „Kanada”, w których sortowano zrabowane mienie, kuchnie, latryny, umywalnie i budynki straży.",
+      "memorial": "Międzynarodowy Pomnik Ofiar Obozu, odsłonięty w 1967 roku, stoi na końcu rampy kolejowej, między ruinami krematoriów II i III."
+    }
+  },
+  "auschwitz-i": {
+    "name": "Auschwitz I (obóz macierzysty)",
+    "place": "Oświęcim, Polska",
+    "type": "Obóz koncentracyjny",
+    "summary": "Pierwszy i główny obóz kompleksu Auschwitz, utworzony w dawnych koszarach Wojska Polskiego. Pierwszymi więźniami byli polscy więźniowie polityczni; później przetrzymywano tu ludzi z całej Europy, a obóz był ośrodkiem administracyjnym dla Birkenau i kilkudziesięciu podobozów. W 1941 roku przeprowadzono tu pierwsze próby z użyciem gazu Cyklon B.",
+    "victims": "Część kompleksu Auschwitz, w którym zamordowano co najmniej 1,1 miliona ludzi, w tym około 1 miliona Żydów.",
+    "victims_short": "Część Auschwitz, gdzie zamordowano co najmniej 1,1 miliona ludzi",
+    "boundary_note": "Obrys: ogrodzony teren więźniarski według dzisiejszej mapy. Cały obóz, z budynkami SS, warsztatami i otaczającą strefą, był znacznie większy.",
+    "layers": {
+      "boundary": "Podwójne ogrodzenie z drutu kolczastego pod napięciem wokół bloków więźniarskich, na części odcinka uzupełnione betonowym murem.",
+      "fence": "Zachowane linie ogrodzeń i mury. Między blokami 10 i 11, na otoczonym murem dziedzińcu, znajdowała się „Ściana Śmierci”, pod którą SS rozstrzelało tysiące więźniów.",
+      "barracks": "Murowane bloki dwu- i trzykondygnacyjne, pierwotnie koszary Wojska Polskiego. W każdym przetrzymywano setki więźniów. Niektóre miały szczególne przeznaczenie: w bloku 10 prowadzono eksperymenty medyczne na kobietach, a blok 11 był więzieniem obozowym. W większości bloków mieszczą się dziś wystawy, w tym wystawy narodowe poświęcone ofiarom.",
+      "watchtower": "Wieże strażnicze wzdłuż ogrodzenia.",
+      "other": "Budynki służące obozowi i SS: kuchnia obozowa, wartownia, szpital SS, administracja i biuro komendanta. Krematorium I, z pierwszą komorą gazową, stało tuż za ogrodzeniem części więźniarskiej."
+    }
+  },
+  "majdanek": {
+    "place": "Lublin, Polska",
+    "type": "Obóz koncentracyjny i zagłady",
+    "summary": "Na Majdanku, zbudowanym na obrzeżach Lublina, więziono ludzi z około 30 krajów; obóz służył także do mordowania Żydów w ramach „Aktion Reinhardt”. 3 listopada 1943 roku, w operacji nazwanej przez SS „Dożynkami” („Erntefest”), jednego dnia rozstrzelano tu około 18 000 Żydów. Armia Czerwona dotarła do obozu w lipcu 1944 roku. Obóz w dużej części się zachował.",
+    "victims": "Według Państwowego Muzeum na Majdanku zginęło tu co najmniej 78 000 osób, w tym około 60 000 Żydów.",
+    "victims_short": "Zginęło co najmniej 78 000 osób",
+    "boundary_note": "Obrys: obecny teren miejsca pamięci, obejmujący tylko część historycznego obozu.",
+    "layers": {
+      "boundary": "Teren miejsca pamięci, obejmujący pola więźniarskie, część SS i miejsce masowych egzekucji.",
+      "fence": "Obóz był podzielony na pięć „pól” więźniarskich, z których każde otaczał drut kolczasty; oddzielały je pasy patrolowane przez strażników. Część ogrodzeń zrekonstruowano.",
+      "barracks": "Na każdym polu stały w rzędach drewniane baraki, wiele z nich typu prefabrykowanej stajni. Niektóre zachowały się lub zostały odbudowane; w innych miejscach oznaczono fundamenty.",
+      "watchtower": "Wieże strażnicze wzdłuż podwójnego ogrodzenia i między polami.",
+      "crematoria": "Komory gazowe obok łaźni, stare krematorium z 1942 roku i nowe krematorium z 1943 roku. Za nowym krematorium znajdowały się rowy egzekucyjne użyte w listopadzie 1943 roku.",
+      "memorial": "Pomnik Walki i Męczeństwa przy wejściu oraz przykryte kopułą Mauzoleum, zbudowane w 1969 roku nad kopcem ludzkich prochów.",
+      "other": "Łaźnie i komory dezynfekcyjne, kuchnie, wartownie i budynki SS. W kilku barakach mieszczą się dziś wystawy, na których znajdują się między innymi tysiące butów odebranych ofiarom."
+    }
+  },
+  "treblinka": {
+    "place": "w pobliżu Małkini, Polska",
+    "type": "Obóz zagłady",
+    "summary": "Treblinkę II zbudowano w jednym celu: aby w ramach „Aktion Reinhardt” mordować Żydów, przede wszystkim z getta warszawskiego. Prawie wszystkich, którzy tu przybyli, zabijano w ciągu kilku godzin. 2 sierpnia 1943 roku więźniowie wzniecili bunt. Następnie SS rozebrało obóz, zaorało teren i zbudowało na nim gospodarstwo, aby ukryć to, co się wydarzyło.",
+    "victims": "W Treblince zamordowano od około 800 000 (liczba podawana przez Muzeum Treblinka) do 925 000 (szacunek Muzeum Pamięci Holokaustu Stanów Zjednoczonych) Żydów, a także nieznaną liczbę Romów i Sinti.",
+    "victims_short": "Zamordowano od około 800 000 do 925 000 osób",
+    "boundary_note": "Obrys: miejsce pamięci na terenie dawnego obozu zagłady. Z pierwotnego obozu nie zachowało się prawie nic; upamiętnienie symbolicznie oznacza jego układ.",
+    "layers": {
+      "boundary": "Teren obozu zagłady wyznaczony przez miejsce pamięci. Sam obóz był mały: SS potrzebowało niewiele miejsca, ponieważ nie utrzymywano ludzi przy życiu.",
+      "railway": "Od głównej linii do obozu prowadziła bocznica kolejowa. Zbudowano tam fałszywą stację, aby zwieść przybywających deportowanych. Dziś przebieg toru wyznaczają betonowe podkłady.",
+      "crematoria": "Pomnik stoi w miejscu komór gazowych. Ciała początkowo grzebano w dołach, a od 1943 roku wydobywano i palono na stosach pod gołym niebem.",
+      "memorial": "Upamiętnienie autorstwa Franciszka Duszeńki i Adama Haupta, odsłonięte w 1964 roku: około 17 000 kamieni, wiele z nazwami miejscowości i krajów, z których deportowano Żydów, wokół centralnego pomnika i symbolicznego miejsca palenia zwłok."
+    }
+  },
+  "sobibor": {
+    "place": "Sobibór, Polska",
+    "type": "Obóz zagłady",
+    "summary": "Sobibór był jednym z trzech obozów zagłady „Aktion Reinhardt”. Deportowano tu Żydów z Polski, Holandii, Słowacji, Francji i innych krajów; większość zamordowano zaraz po przybyciu. 14 października 1943 roku więźniowie wzniecili powstanie i około 300 z nich uciekło. Następnie SS zamknęło obóz i zatarło po nim ślady.",
+    "victims": "W Sobiborze zamordowano co najmniej 167 000 osób, prawie wyłącznie Żydów, w tym ponad 34 000 deportowanych z Holandii. Niektóre szacunki są znacznie wyższe.",
+    "victims_short": "Zamordowano co najmniej 167 000 osób",
+    "boundary_note": "Obrys: obecne miejsce pamięci na terenie dawnego obozu.",
+    "layers": {
+      "boundary": "Teren dawnego obozu wyznaczony przez miejsce pamięci.",
+      "fence": "Ogrodzenia i mury miejsca pamięci, w tym Ściana Pamięci.",
+      "crematoria": "Pozostałości komór gazowych, odnalezione przez archeologów w 2014 roku.",
+      "memorial": "Polana Mogił (masowe groby) z kopcem prochów, część miejsca pamięci.",
+      "other": "Inne obiekty na tym terenie, w tym budynki miejsca pamięci i muzeum."
+    }
+  },
+  "belzec": {
+    "place": "Bełżec, Polska",
+    "type": "Obóz zagłady",
+    "summary": "Bełżec był pierwszym z obozów zagłady „Aktion Reinhardt”. Przez około dziewięć miesięcy mordowano w nim Żydów z południowej i wschodniej Polski, w tym znaczną część Żydów ze Lwowa i Krakowa. Przeżyli tylko nieliczni. W 1943 roku SS rozebrało obóz i obsadziło teren drzewami.",
+    "victims": "Według niemieckich dokumentów w Bełżcu zamordowano co najmniej 434 000 Żydów, a być może więcej.",
+    "victims_short": "Zamordowano co najmniej 434 000 osób",
+    "boundary_note": "Obrys: miejsce pamięci utworzone w 2004 roku, obejmujące teren dawnego obozu.",
+    "layers": {
+      "boundary": "Teren dawnego obozu. Dziś całość zajmuje upamiętnienie: pole ciemnego żużlu nad masowymi grobami, przecięte drogą wciętą w ziemię.",
+      "fence": "Ogrodzenia i mury miejsca pamięci.",
+      "railway": "Linia kolejowa, z której wtaczano do obozu pociągi z deportowanymi."
+    }
+  },
+  "stutthof": {
+    "place": "Sztutowo, Polska",
+    "type": "Obóz koncentracyjny",
+    "summary": "Stutthof, niedaleko Gdańska, utworzono dzień po niemieckiej napaści na Polskę. Był to pierwszy obóz poza przedwojennymi granicami Niemiec. Początkowo więziono w nim polskich cywilów; od 1944 roku przywieziono tu dziesiątki tysięcy Żydów, w tym wiele kobiet z krajów bałtyckich i Węgier. Wiele osób zginęło podczas marszów ewakuacyjnych w 1945 roku.",
+    "victims": "Z około 110 000 więźniów zmarło około 65 000, w tym około 28 000 Żydów.",
+    "victims_short": "Zmarło około 65 000 więźniów",
+    "boundary_note": "Obrys: obecny teren muzeum, z pierwotnym „starym obozem” w centrum.",
+    "layers": {
+      "boundary": "Teren muzeum, obejmujący pierwotny obóz i część późniejszego „nowego obozu”.",
+      "fence": "Linie ogrodzeń obozu i jego części.",
+      "watchtower": "Wieże strażnicze wzdłuż granicy obozu.",
+      "crematoria": "Mała komora gazowa, używana od 1944 roku, i sąsiadujące z nią krematorium.",
+      "railway": "Kolej wąskotorowa, którą przywożono więźniów i zaopatrzenie.",
+      "other": "Inne budynki obozowe: willa komendanta, kuchnia, pozostałości baraków i hale niemieckich zakładów zbrojeniowych, w których więźniów zmuszano do pracy."
+    }
+  },
+  "gross-rosen": {
+    "place": "Rogoźnica, Polska",
+    "type": "Obóz koncentracyjny",
+    "summary": "Gross-Rosen założono obok kamieniołomu granitu należącego do przedsiębiorstwa SS DEST, w którym więźniów zmuszano do pracy ponad siły, aż do śmierci. Obóz rozrósł się w sieć około 100 podobozów na Dolnym Śląsku; w wielu z nich więziono Żydówki i Żydów zmuszanych do pracy dla niemieckiego przemysłu.",
+    "victims": "Przez Gross-Rosen i jego podobozy przeszło około 125 000 osób; według szacunków zmarło 40 000 z nich.",
+    "victims_short": "Według szacunków zmarło 40 000 więźniów",
+    "boundary_note": "Obrys: obecny teren muzeum na obszarze obozu głównego.",
+    "layers": {
+      "boundary": "Teren muzeum, obejmujący obóz główny.",
+      "fence": "Linie ogrodzeń i murów obozu.",
+      "barracks": "Bloki więźniarskie, dziś oznaczone głównie przez fundamenty. Blok 7 zrekonstruowano.",
+      "watchtower": "Wieża strażnicza.",
+      "crematoria": "Ruiny krematorium.",
+      "railway": "Kolej wąskotorowa używana do przewozu kamienia i materiałów.",
+      "memorial": "Mauzoleum więźniów i inne upamiętnienia.",
+      "other": "Ruiny magazynów, łaźni, warsztatów firmy Siemens i innych budynków obozowych."
+    },
+    "layer_labels": {
+      "crematoria": "Krematorium"
+    }
+  },
+  "dachau": {
+    "place": "Dachau, Niemcy",
+    "type": "Obóz koncentracyjny",
+    "summary": "Otwarty w marcu 1933 roku, kilka tygodni po dojściu Hitlera do władzy, Dachau był pierwszym regularnym obozem koncentracyjnym i wzorem dla późniejszego systemu obozów. Więziono w nim przeciwników politycznych, Żydów, Romów i Sinti, duchownych, homoseksualnych mężczyzn oraz ludzi z całej okupowanej Europy. Wojska amerykańskie wyzwoliły obóz 29 kwietnia 1945 roku.",
+    "victims": "W Dachau i jego podobozach więziono ponad 200 000 osób z ponad 40 krajów; zmarło co najmniej 41 500.",
+    "victims_short": "Zmarło co najmniej 41 500 więźniów",
+    "boundary_note": "Obrys: miejsce pamięci obejmujące dawny obóz więźniarski. Sąsiedni teren SS był jeszcze większy i nie został uwzględniony.",
+    "layers": {
+      "boundary": "Obóz więźniarski, otoczony rowem, ogrodzeniem pod napięciem i murem. Więźniowie musieli przechodzić przez bramę budynku Jourhaus z napisem „Arbeit macht frei” („Praca czyni wolnym”).",
+      "barracks": "Wzdłuż drogi obozowej stały trzydzieści cztery baraki, zbudowane dla około 200 osób każdy, a później wypełnione znacznie większą liczbą więźniów. Ich fundamenty oznaczono betonem; dwa zrekonstruowano.",
+      "watchtower": "Wieże strażnicze wzdłuż granicy obozu, z których strażnicy strzelali do więźniów w pobliżu ogrodzenia.",
+      "fence": "Rów, ogrodzenia i mury otaczające obóz.",
+      "memorial": "Pomnik Międzynarodowy (1968) na placu apelowym oraz katolickie, protestanckie, żydowskie i rosyjskie prawosławne miejsca upamiętnienia w północnej części obozu.",
+      "other": "Budynek gospodarczy (dziś główna wystawa), więzienie obozowe zwane „Bunkrem” i inne budynki obozowe. Teren krematorium leży na północny zachód od obozu więźniarskiego."
+    }
+  },
+  "sachsenhausen": {
+    "place": "Oranienburg, Niemcy",
+    "type": "Obóz koncentracyjny",
+    "summary": "Sachsenhausen zbudowano niedaleko Berlina według projektu architektów SS jako obóz „wzorcowy”. Miał plan trójkąta, aby strażnicy z Wieży A mogli obserwować cały plac apelowy. Był także ośrodkiem szkolenia strażników obozowych SS. Jesienią 1941 roku rozstrzelano tu ponad 10 000 jeńców sowieckich.",
+    "victims": "W Sachsenhausen więziono ponad 200 000 osób; dziesiątki tysięcy zmarły z głodu, chorób, pracy przymusowej i maltretowania lub zostały zamordowane.",
+    "victims_short": "Zmarły dziesiątki tysięcy więźniów",
+    "boundary_note": "Obrys: obecny teren miejsca pamięci, obejmujący trójkątny obóz więźniarski.",
+    "layers": {
+      "boundary": "Teren miejsca pamięci wokół trójkątnego obozu więźniarskiego.",
+      "barracks": "Baraki ustawiono wachlarzowo wokół półkolistego placu apelowego, tak aby wszystkie były widoczne z Wieży A. Większość rozebrano; niektóre się zachowały, w tym baraki szpitala obozowego.",
+      "fence": "Mury i ogrodzenia wokół obozu. Pas żwiru po wewnętrznej stronie ogrodzenia był „strefą neutralną”; strażnicy strzelali do każdego, kto na niego wszedł.",
+      "watchtower": "Wieża A przy wejściu i pozostałe wieże (od B do H) wzdłuż muru.",
+      "memorial": "Obelisk Narodowego Miejsca Pamięci, odsłonięty w 1961 roku.",
+      "other": "Więzienie obozowe (Zellenbau), kuchnia i pralnia, dom komendanta i inne budynki. Poza trójkątem znajdowała się „Stacja Z”, miejsce egzekucji z komorą gazową i krematorium."
+    }
+  },
+  "buchenwald": {
+    "place": "w pobliżu Weimaru, Niemcy",
+    "type": "Obóz koncentracyjny",
+    "summary": "Buchenwald zbudowano na wzgórzu Ettersberg nad Weimarem. Więziono w nim więźniów politycznych, Żydów, Romów i Sinti, Świadków Jehowy, homoseksualnych mężczyzn i wielu innych. Od 1942 roku rozrósł się w jeden z największych obozów, z ponad 130 podobozami. Wojska amerykańskie dotarły do niego 11 kwietnia 1945 roku.",
+    "victims": "W Buchenwaldzie i jego podobozach więziono prawie 280 000 osób; około 56 000 z nich zmarło.",
+    "victims_short": "Zmarło około 56 000 więźniów",
+    "boundary_note": "Obrys: teren miejsca pamięci, obejmujący obóz więźniarski, część terenu SS i miejsce późniejszego sowieckiego obozu specjalnego.",
+    "layers": {
+      "boundary": "Teren miejsca pamięci na Ettersbergu, obejmujący obóz więźniarski i część strefy SS.",
+      "barracks": "Baraki więźniarskie stały w rzędach na zboczu. Dziś ich miejsca oznaczają pola czarnych kamieni. „Mały Obóz” na północy, z barakami typu stajennego, był w 1944 i 1945 roku najbardziej przepełnioną częścią obozu, o najwyższej śmiertelności.",
+      "fence": "Ogrodzenie pod napięciem i mury obozu.",
+      "watchtower": "Wieże strażnicze wzdłuż ogrodzenia, z których część się zachowała.",
+      "crematoria": "Krematorium, w którym palono ciała i w którym także mordowano więźniów.",
+      "railway": "Linia kolejowa zbudowana przez więźniów w 1943 roku, łącząca obóz z Weimarem; pociągi z deportowanymi przyjeżdżały na stację obozową.",
+      "memorial": "Upamiętnienia ofiar, w tym pomnik Sinti i Romów oraz pomnik w miejscu Małego Obozu.",
+      "other": "Budynek bramy, magazyn, w którym przechowywano rzeczy więźniów, budynek dezynfekcji, kantyna i ruiny obiektów SS."
+    },
+    "layer_labels": {
+      "crematoria": "Krematorium"
+    }
+  },
+  "ravensbrueck": {
+    "place": "Fürstenberg/Havel, Niemcy",
+    "type": "Obóz koncentracyjny dla kobiet",
+    "summary": "Ravensbrück był największym obozem koncentracyjnym dla kobiet w Rzeszy Niemieckiej. Więziono tu kobiety z ponad 30 krajów; później dodano obóz męski oraz obóz dla dziewcząt i młodych kobiet. Więźniarki zmuszano do pracy, między innymi dla firmy Siemens, a wiele z nich poddano eksperymentom medycznym. Na początku 1945 roku SS zbudowało tu komorę gazową.",
+    "victims": "Więziono tu około 120 000 kobiet, 20 000 mężczyzn oraz 1200 dziewcząt i młodych kobiet. Dziesiątki tysięcy zmarły lub zostały zamordowane; ponieważ dokumenty zniszczono, szacunki znacznie się różnią.",
+    "victims_short": "Zmarły dziesiątki tysięcy uwięzionych osób",
+    "boundary_note": "Obrys: teren miejsca pamięci, obejmujący dawny obóz, osiedle SS i obóz Siemensa.",
+    "layers": {
+      "boundary": "Teren miejsca pamięci, obejmujący dawny obóz więźniarski, teren SS i obóz Siemensa.",
+      "fence": "Mury i ogrodzenia obozu.",
+      "railway": "Linie kolejowe obsługujące obóz i jego część przemysłową.",
+      "other": "Zachowane budynki obozowe, w tym domy, w których mieszkały nadzorczynie SS (dziś schronisko młodzieżowe i dom spotkań), komendantura i ruiny obozu Siemensa, w którym więźniarki wytwarzały części elektryczne."
+    }
+  },
+  "mauthausen": {
+    "place": "Mauthausen, Austria",
+    "type": "Obóz koncentracyjny",
+    "summary": "Mauthausen utworzono po aneksji Austrii, obok kamieniołomu granitu Wiener Graben. Więźniowie musieli wnosić ciężkie kamienie po 186 stopniach z kamieniołomu, zwanych „Schodami Śmierci”. Obóz był ośrodkiem sieci około 40 podobozów, wśród nich Gusen.",
+    "victims": "W Mauthausen i jego podobozach więziono co najmniej 190 000 osób; ponad 90 000 z nich zmarło.",
+    "victims_short": "Zmarło ponad 90 000 więźniów",
+    "boundary_note": "Obrys: teren miejsca pamięci wokół przypominającego twierdzę obozu głównego. Nie obejmuje kamieniołomu ani podobozów.",
+    "layers": {
+      "boundary": "Teren miejsca pamięci wokół obozu głównego, któremu granitowe mury nadawały wygląd twierdzy.",
+      "barracks": "Drewniane baraki wewnątrz murów; zachowało się kilka, w tym barak pralni.",
+      "fence": "Kamienne mury i ogrodzenia obozu.",
+      "memorial": "Ściana Płaczu i pomniki narodowe na dawnym terenie SS, wzniesione po wojnie przez kraje, z których pochodzili ocaleni.",
+      "other": "Więzienie obozowe, szpital obozowy i inne budynki. Komora gazowa i krematoria znajdowały się w piwnicy budynku szpitala."
+    }
+  },
+  "flossenbuerg": {
+    "place": "Flossenbürg, Niemcy",
+    "type": "Obóz koncentracyjny",
+    "summary": "Flossenbürg, w lasach Górnego Palatynatu, zbudowano obok kamieniołomów granitu, w których więźniów zmuszano do pracy. Od 1943 roku rozrósł się w sieć około 80 podobozów dostarczających przymusowej siły roboczej przemysłowi zbrojeniowemu. W kwietniu 1945 roku stracono tu działaczy ruchu oporu, wśród nich Dietricha Bonhoeffera.",
+    "victims": "W obozie Flossenbürg i jego podobozach więziono około 100 000 osób; zmarło co najmniej 30 000.",
+    "victims_short": "Zmarło co najmniej 30 000 więźniów",
+    "boundary_note": "Obrys: obecne miejsce pamięci. Znaczną część dawnego obozu zabudowano po wojnie.",
+    "layers": {
+      "boundary": "Miejsce pamięci, część dawnego obozu.",
+      "fence": "Linie ogrodzeń i murów.",
+      "watchtower": "Zachowane wieże strażnicze.",
+      "memorial": "Piramida Prochów, kaplica zbudowana w latach 1946-1947 z kamieni rozebranych wież strażniczych oraz pomnik żydowski.",
+      "other": "Zachowane budynki obozowe, w tym pralnia, kuchnia i brama obozowa."
+    }
+  },
+  "neuengamme": {
+    "place": "Hamburg, Niemcy",
+    "type": "Obóz koncentracyjny",
+    "summary": "Neuengamme, na południowo-wschodnim skraju Hamburga, zbudowano wokół cegielni prowadzonej przez przedsiębiorstwo SS DEST. Stał się największym obozem koncentracyjnym w północno-zachodnich Niemczech, z ponad 80 podobozami. Po wojnie na tym terenie zbudowano więzienia, które usunięto dopiero po 2000 roku.",
+    "victims": "W Neuengamme i jego podobozach więziono ponad 100 000 osób; ponad 42 900 z nich zmarło.",
+    "victims_short": "Zmarło ponad 42 900 więźniów",
+    "boundary_note": "Obrys: miejsce pamięci, obejmujące obóz więźniarski, cegielnię i teren SS.",
+    "layers": {
+      "boundary": "Miejsce pamięci, obejmujące obóz więźniarski, cegielnię i glinianki, w których więźniów zmuszano do pracy.",
+      "barracks": "Drewniane bloki więźniarskie, których obrysy oznaczono ramami wypełnionymi kamieniami, oraz dwa zachowane bloki murowane.",
+      "fence": "Linie ogrodzeń i murów.",
+      "watchtower": "Dawne wieże strażnicze, oznaczone w terenie.",
+      "crematoria": "Miejsce krematorium.",
+      "railway": "Bocznice i połączenie z portem na kanale, używane do przewozu cegieł i materiałów.",
+      "memorial": "Dom Pamięci z nazwiskami zmarłych i inne upamiętnienia.",
+      "other": "Cegielnia, hale fabryki broni Walther, garaże SS i inne budynki."
+    },
+    "layer_labels": {
+      "crematoria": "Krematorium"
+    }
+  },
+  "natzweiler": {
+    "place": "Natzwiller, Francja",
+    "type": "Obóz koncentracyjny",
+    "summary": "Natzweiler-Struthof, w Wogezach w zaanektowanej Alzacji, był jedynym obozem koncentracyjnym na obecnym terytorium Francji. Wielu więźniów było członkami ruchu oporu z całej Europy, przetrzymywanymi na podstawie dekretu „Noc i mgła”. W 1943 roku w komorze gazowej obozu zamordowano 86 żydowskich mężczyzn i kobiet na potrzeby kolekcji szkieletów uniwersytetu w Strasburgu.",
+    "victims": "W Natzweiler i jego podobozach więziono ponad 50 000 osób. Zmarło od około 17 000 (według miejsca pamięci) do 20 000 (według Muzeum Pamięci Holokaustu Stanów Zjednoczonych) z nich.",
+    "victims_short": "Zmarło od około 17 000 do 20 000 więźniów",
+    "boundary_note": "Obrys: obecne miejsce pamięci na terenie obozu głównego. Nie obejmuje podobozów po obu stronach Renu.",
+    "layers": {
+      "boundary": "Miejsce pamięci na zboczu góry.",
+      "barracks": "Baraki więźniarskie stały na tarasach wciętych w zbocze. Ich obrysy oznaczono; zachowało się kilka.",
+      "fence": "Podwójne ogrodzenie z drutu kolczastego i mury.",
+      "watchtower": "Wieże strażnicze wzdłuż ogrodzenia.",
+      "memorial": "Pomnik Bohaterów i Męczenników Deportacji (1960) i dół z prochami.",
+      "other": "Kuchnia, blok z celami, blok krematorium i muzeum. Komora gazowa znajdowała się poza obozem, w dawnym budynku hotelowym położonym niżej."
+    }
+  },
+  "mittelbau-dora": {
+    "place": "Nordhausen, Niemcy",
+    "type": "Obóz koncentracyjny",
+    "summary": "Mittelbau-Dora utworzono, aby zapewnić przymusową siłę roboczą do podziemnej produkcji rakiet V-2 w tunelach pod wzgórzem Kohnstein. W pierwszych miesiącach więźniowie mieszkali w samych tunelach, w ciemności i pyle. W 1944 roku stał się samodzielnym obozem z kilkudziesięcioma podobozami.",
+    "victims": "W kompleksie obozowym Mittelbau-Dora więziono ponad 60 000 osób; zmarła mniej więcej co trzecia z nich.",
+    "victims_short": "Zmarł mniej więcej co trzeci więzień",
+    "boundary_note": "Obrys: teren miejsca pamięci, obejmujący obóz więźniarski. Nie pokazano systemu tuneli wewnątrz wzgórza.",
+    "layers": {
+      "boundary": "Teren miejsca pamięci u stóp Kohnsteinu, wokół dawnego obozu więźniarskiego.",
+      "barracks": "Baraki więźniarskie, dziś oznaczone przez fundamenty; jeden barak zrekonstruowano.",
+      "fence": "Mury i linie ogrodzeń obozu.",
+      "crematoria": "Krematorium, które się zachowało.",
+      "railway": "Bocznice prowadzące do wejść do tuneli, używane do przewozu części rakiet i materiałów.",
+      "memorial": "Plac pamięci z rzeźbą.",
+      "other": "Inne budynki, w tym remiza strażacka, więzienie obozowe i stacja obozowa."
+    },
+    "layer_labels": {
+      "crematoria": "Krematorium"
+    }
+  },
+  "westerbork": {
+    "place": "Hooghalen, Holandia",
+    "type": "Obóz przejściowy",
+    "summary": "Westerbork był obozem dla żydowskich uchodźców z Niemiec, zanim władze okupacyjne przekształciły go w główny obóz przejściowy w Holandii. Co tydzień, zwykle we wtorek, odjeżdżał stąd pociąg do Auschwitz, Sobiboru, Theresienstadt lub Bergen-Belsen. We wrześniu 1944 roku deportowano stąd Anne Frank i jej rodzinę.",
+    "victims": "Z Westerbork deportowano ponad 100 000 Żydów oraz 245 Sinti i Romów. Przeżyło tylko około 5000 deportowanych.",
+    "victims_short": "Deportowano ponad 100 000 osób",
+    "boundary_note": "Obrys: teren dawnego obozu według dzisiejszej mapy.",
+    "layers": {
+      "boundary": "Teren dawnego obozu.",
+      "barracks": "Baraki mieszkalne, baraki karne i inne budynki, dziś oznaczone wypukłymi obrysami.",
+      "fence": "Linie ogrodzeń obozu.",
+      "railway": "Linia kolejowa doprowadzona do obozu w 1942 roku, z której odjeżdżały pociągi z deportowanymi. Koniec toru jest dziś miejscem upamiętnienia.",
+      "other": "Inne obiekty obozowe, w tym dom komendanta."
+    }
+  }
+}

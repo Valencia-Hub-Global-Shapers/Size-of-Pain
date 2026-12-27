@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" class="loading">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta data-i18n-attr="content:camps.description" name="description" content="The Nazi camps on this site, with their outlines at the same scale, places, years, areas and numbers of victims.">
+<meta name="theme-color" content="#15130f">
+<title data-i18n="camps.title">Camps | Size of Pain</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="src/base.css">
+<link rel="stylesheet" href="src/site.css">
+<link rel="modulepreload" href="src/camps.js">
+<link rel="modulepreload" href="src/json.js">
+<link rel="modulepreload" href="src/dom.js">
+<link rel="modulepreload" href="src/i18n.js">
+<link rel="modulepreload" href="src/storage.js">
+<link rel="modulepreload" href="src/plan.js">
+<script type="module" src="src/campsPage.js" blocking="render"></script>
+<script type="speculationrules">
+{"prerender": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"selector_matches": "[href^='map.html']"}}]}, "eagerness": "moderate"}]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">Size of Pain</span>
+  </a>
+  <nav data-i18n-attr="aria-label:nav.pages" aria-label="Pages">
+    <a data-i18n="nav.camps" href="camps.html" aria-current="page">Camps</a>
+    <a data-i18n="nav.numbers" href="numbers.html">In numbers</a>
+    <a data-i18n="nav.about" href="about.html">About</a>
+    <a data-i18n="nav.map" href="map.html">Map</a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:common.language">
+    <button type="button" data-lang="es" lang="es" title="Español" aria-label="Español">ES</button>
+    <button type="button" data-lang="en" lang="en" title="English" aria-label="English">EN</button>
+    <button type="button" data-lang="val" lang="ca-valencia" title="Valencià" aria-label="Valencià">VAL</button>
+    <button type="button" data-lang="pl" lang="pl" title="Polski" aria-label="Polski">PL</button>
+  </div>
+</header>
+
+<main>
+  <div class="page-head">
+    <h1 data-i18n="nav.camps">Camps</h1>
+    <p data-i18n="camps.intro" class="lede">All of these camps were run by Nazi Germany, many of them in countries it occupied. The list is not complete. The outlines are drawn at the same scale, from what is mapped today. Where the original perimeter does not survive, the outline is that of the memorial grounds. The page of each camp says which.</p>
+  </div>
+  <div id="campGroups"></div>
+</main>
+
+<footer class="site-footer">
+  <img src="assets/valencia-hub-logo-dark.png" width="58" height="50" alt="">
+  <p data-i18n="common.footer">Size of Pain · Valencia Hub, Global Shapers Community · Map data © OpenStreetMap contributors</p>
+</footer>
+
+</body>
+</html>

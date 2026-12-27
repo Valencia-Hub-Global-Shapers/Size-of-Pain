@@ -19,74 +19,132 @@ export const SOURCES = {
     label: 'USHMM: Deportation of Hungarian Jews, 15 May 1944',
     url: 'https://www.ushmm.org/learn/timeline-of-events/1942-1945/deportation-of-hungarian-jews',
   },
-  auschwitzZyklon: {
-    label: 'Auschwitz-Birkenau Memorial and Museum: Zyklon B',
-    url: 'https://www.auschwitz.org/en/stop-denial/zyklon-b/',
-  },
-  hoess: {
-    label: 'J.-C. Pressac, Auschwitz: Technique and Operation of the Gas Chambers (1989), quoting Rudolf Höss',
-    url: 'https://phdn.org/archives/holocaust-history.org/auschwitz/pressac/technique-and-operation/pressac0471.shtml',
-  },
-  hayes: {
-    label: 'P. Hayes, From Cooperation to Complicity: Degussa in the Third Reich (2004), as summarised on Wikipedia',
-    url: 'https://en.wikipedia.org/wiki/Zyklon_B',
-  },
-  lorry: {
-    label: 'EU Directive 96/53/EC: maximum weight of 40 tonnes for an articulated lorry',
-    url: 'https://eur-lex.europa.eu/eli/dir/1996/53/oj',
+  yadVashemNames: {
+    label: 'Yad Vashem: Names Database',
+    url: 'https://collections.yadvashem.org/en/names',
   },
 };
 
-/** Figures that are not tied to a single camp. */
+/**
+ * Figures that are not tied to a single camp. Their label and caption are
+ * in i18n/<lang>.json, under "figures".
+ */
 export const GENERAL_FIGURES = [
   {
     id: 'jews',
     value: 6000000,
-    label: 'Jews murdered in the Holocaust',
-    caption: 'About six million Jewish men, women and children were murdered.',
     source: SOURCES.ushmmNumbers,
   },
   {
     id: 'children',
     value: 1500000,
-    label: 'Children murdered',
-    caption: 'As many as 1.5 million children were murdered, more than one million of them Jewish.',
     source: SOURCES.ushmmChildren,
   },
   {
     id: 'hungary',
     value: 440000,
-    label: 'Jews deported from Hungary in eight weeks, 1944',
-    caption: 'About 440,000 Jews were deported from Hungary between 15 May and 9 July 1944, most of them to Auschwitz.',
     source: SOURCES.ushmmHungaryTimeline,
   },
 ];
 
-/** Cities with a built-in population, so the comparison works offline. */
+/** Official population figures. Each label gives the reference date. */
+const POPULATION_SOURCES = {
+  spain: {
+    label: 'INE and BOE: Population of Spanish municipalities, 1 January 2026',
+    url: 'https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25458.pdf',
+  },
+  krakow: {
+    label: 'Statistical Office in Kraków: Population of Kraków, 30 June 2026',
+    url: 'https://krakow.stat.gov.pl/en/zakladka2-ang/?pdf=1',
+  },
+  berlin: {
+    label: 'Statistical Office for Berlin-Brandenburg: Population of Berlin, end of 2025',
+    url: 'https://www.statistik-berlin-brandenburg.de/presse/2026/73-bevoelkerungsfortschreibung-2025-berlin',
+  },
+  paris: {
+    label: 'INSEE: Population of Paris, 1 January 2025',
+    url: 'https://www.insee.fr/fr/statistiques/9167359?geo=COM-75056',
+  },
+  amsterdam: {
+    label: 'Government of the Netherlands, with CBS data: Population of Amsterdam, 1 January 2026',
+    url: 'https://business.gov.nl/facts-and-figures/amsterdam/facts-and-figures-about-amsterdam/',
+  },
+  london: {
+    label: 'Greater London Authority, with ONS data: Population of London, mid-2025',
+    url: 'https://data.london.gov.uk/download/24rpx/6te/Housing%20in%20London%202026%20report.pdf',
+  },
+  newYork: {
+    label: 'New York City Department of City Planning: Population of New York City, July 2025',
+    url: 'https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf',
+  },
+};
+
+/**
+ * Cities with a built-in population, so the comparison works offline.
+ * Their translated names are in i18n/<lang>.json, under "cities".
+ * The populations of Kraków and London are published as rounded figures.
+ */
 export const PRESET_CITIES = [
-  { name: 'Valencia', population: 800000 },
-  { name: 'Kraków', population: 800000 },
-  { name: 'Madrid', population: 3300000 },
-  { name: 'Barcelona', population: 1660000 },
-  { name: 'Berlin', population: 3780000 },
-  { name: 'Paris', population: 2100000 },
-  { name: 'Amsterdam', population: 930000 },
-  { name: 'London', population: 8800000 },
-  { name: 'New York', population: 8300000 },
+  {
+    id: 'valencia',
+    name: 'Valencia',
+    population: 850520,
+    source: POPULATION_SOURCES.spain,
+  },
+  {
+    id: 'krakow',
+    name: 'Kraków',
+    population: 819500,
+    source: POPULATION_SOURCES.krakow,
+  },
+  {
+    id: 'madrid',
+    name: 'Madrid',
+    population: 3486621,
+    source: POPULATION_SOURCES.spain,
+  },
+  {
+    id: 'barcelona',
+    name: 'Barcelona',
+    population: 1729553,
+    source: POPULATION_SOURCES.spain,
+  },
+  {
+    id: 'berlin',
+    name: 'Berlin',
+    population: 3700577,
+    source: POPULATION_SOURCES.berlin,
+  },
+  {
+    id: 'paris',
+    name: 'Paris',
+    population: 2089752,
+    source: POPULATION_SOURCES.paris,
+  },
+  {
+    id: 'amsterdam',
+    name: 'Amsterdam',
+    population: 941927,
+    source: POPULATION_SOURCES.amsterdam,
+  },
+  {
+    id: 'london',
+    name: 'London',
+    population: 9120000,
+    source: POPULATION_SOURCES.london,
+  },
+  {
+    id: 'newYork',
+    name: 'New York',
+    population: 8584629,
+    source: POPULATION_SOURCES.newYork,
+  },
 ];
 
 /** Plain arithmetic used in the "one name at a time" section. */
 export const TIME = {
   victims: 6000000,
   secondsPerName: 3,
-};
-
-/** Zyklon B figures. */
-export const ZYKLON = {
-  kgPerGassing: 6,
-  peoplePerGassing: 1500,
-  deliveredTonnes: 23.8,
-  lorryPayloadTonnes: 25,
 };
 
 /** Deportations from Hungary, 15 May to 9 July 1944. */

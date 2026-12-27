@@ -7,12 +7,14 @@
 // identifying signal is the Referer sent automatically by the browser. For
 // production, host the site under a real domain so that Referer is meaningful.
 
+import { geocoderLang, t } from './i18n.js';
+
 const NOMINATIM_BASE = 'https://nominatim.openstreetmap.org';
 
-const NOMINATIM_HEADERS = {
-  Accept: 'application/json',
-  'Accept-Language': 'en',
-};
+/** Request headers; place names come back in the page's language. */
+export function nominatimHeaders() {
+  return { Accept: 'application/json', 'Accept-Language': geocoderLang() };
+}
 
 export function shortName(displayName) {
   return displayName.split(',').slice(0, 2).join(',').trim();
@@ -23,13 +25,13 @@ function describeAddress(address, fallbackDisplayName) {
   const place = a.city || a.town || a.village || a.municipality || a.county;
   if (place && a.country) return `${place}, ${a.country}`;
   if (fallbackDisplayName) return shortName(fallbackDisplayName);
-  return 'a custom location';
+  return t('map.location.custom');
 }
 
 /** @returns {Promise<string>} a short human-readable place description */
 export async function reverseGeocode(lat, lng) {
   const url = `${NOMINATIM_BASE}/reverse?format=json&lat=${lat}&lon=${lng}&zoom=10&addressdetails=1`;
-  const res = await fetch(url, { headers: NOMINATIM_HEADERS });
+  const res = await fetch(url, { headers: nominatimHeaders() });
   if (!res.ok) throw new Error('reverse geocode failed');
   const data = await res.json();
   return describeAddress(data.address, data.display_name);
@@ -47,12 +49,12 @@ const SEARCH_CACHE_LIMIT = 100;
 
 /** @returns {Promise<Array<{lat:number, lng:number, label:string, name:string}>>} */
 export async function searchPlaces(query, limit = 5) {
-  const cacheKey = `${limit}:${query.toLowerCase()}`;
+  const cacheKey = `${geocoderLang()}:${limit}:${query.toLowerCase()}`;
   const cached = SEARCH_CACHE.get(cacheKey);
   if (cached) return cached;
 
   const url = `${NOMINATIM_BASE}/search?format=json&limit=${limit}&q=${encodeURIComponent(query)}`;
-  const res = await fetch(url, { headers: NOMINATIM_HEADERS });
+  const res = await fetch(url, { headers: nominatimHeaders() });
   if (!res.ok) throw new Error('search failed');
   const data = await res.json();
   const results = data.map((item) => ({

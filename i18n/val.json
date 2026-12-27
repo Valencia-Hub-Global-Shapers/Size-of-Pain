@@ -1,0 +1,317 @@
+{
+  "common": {
+    "language": "Idioma",
+    "footer": "Size of Pain · Hub València, Global Shapers Community · Dades del mapa © col·laboradors d'OpenStreetMap",
+    "loading": "Carregant…",
+    "close": "Tancar"
+  },
+  "nav": {
+    "pages": "Pàgines",
+    "camps": "Camps",
+    "numbers": "En xifres",
+    "about": "Sobre el projecte",
+    "map": "Mapa"
+  },
+  "home": {
+    "description": "Un mapa educatiu que mostra la petjada documentada dels camps nazis de concentració i extermini, a grandària real, sobre un lloc que coneixes.",
+    "ogDescription": "Un mapa educatiu de l'escala física dels camps nazis.",
+    "title": "Size of Pain | Comprendre l'escala dels camps nazis",
+    "heading": "Comprendre l'escala dels camps",
+    "lede": "Moltes persones saben que van existir els camps de concentració i extermini de l'Alemanya nazi. Poques es fan una idea de com eren de grans. Aquest lloc web dibuixa el contorn d'un camp, a la seua grandària real, sobre un lloc que coneixes.",
+    "notice": "Un contorn mostra una superfície i res més. No pot representar les vides ni el patiment de les persones empresonades i assassinades en aquests camps. La pàgina de cada camp indica fonts sobre la seua història.",
+    "form": {
+      "place": "Població o adreça",
+      "camp": "Camp",
+      "submit": "Veure en el mapa",
+      "examples": "Per exemple:"
+    },
+    "actualLocation": "Veure el camp en el seu lloc original",
+    "figureCaption": "Auschwitz II–Birkenau, segons el contorn cartografiat hui: {area} km².",
+    "camps": {
+      "title": "Els camps, dibuixats a la mateixa escala",
+      "link": "Llista de camps"
+    },
+    "numbers": {
+      "text": "Xifres documentades al costat de la població d'una ciutat, un període de temps i la superfície de cada camp.",
+      "link": "Veure les xifres"
+    },
+    "about": {
+      "text": "Per què es va fer, com es van dibuixar els contorns, què deixen fora i d'on procedixen les xifres.",
+      "link": "Propòsit, mètode i fonts"
+    }
+  },
+  "plan": {
+    "label": "Plànol de {camp}",
+    "scale": "La barra fa {bar} metres. El rectangle blanc del costat és un camp de futbol."
+  },
+  "camps": {
+    "title": "Camps | Size of Pain",
+    "description": "Els camps nazis d'aquest lloc web, amb els contorns a la mateixa escala, els llocs, els anys, les superfícies i el nombre de víctimes.",
+    "intro": "Tots aquests camps van estar a càrrec de l'Alemanya nazi, molts en països que va ocupar. La llista no és completa. Els contorns estan dibuixats a la mateixa escala, a partir del que està cartografiat hui. Quan el perímetre original no es conserva, el contorn és el del recinte del memorial. La pàgina de cada camp indica de quin es tracta.",
+    "groups": {
+      "killing": "Camps d'extermini",
+      "mixed": "Camps de concentració i extermini",
+      "concentration": "Camps de concentració",
+      "transit": "Camp de trànsit"
+    },
+    "error": "No s'ha pogut carregar la llista de camps."
+  },
+  "camp": {
+    "title": "Camp | Size of Pain",
+    "description": "El plànol, la superfície, la història i les fonts d'un dels camps nazis.",
+    "all": "Tots els camps",
+    "siteToday": "Lloc actual: {place}",
+    "place": "Col·locar sobre una població que coneixes",
+    "actual": "Veure'l en el seu lloc original",
+    "minutes": "{n} minuts",
+    "plan": "Què mostra el plànol",
+    "sources": "Fonts",
+    "error": "No s'ha pogut carregar aquest camp."
+  },
+  "map": {
+    "description": "Col·loca la petjada documentada d'un camp nazi de concentració o extermini sobre qualsevol ciutat per a comprendre la seua escala física.",
+    "title": "Mapa | Size of Pain",
+    "mapLabel": "Mapa. El contorn del camp es pot moure amb el tirador.",
+    "back": "Tornar a la introducció",
+    "camp": "Camp",
+    "search": {
+      "label": "Buscar un lloc",
+      "results": "Resultats de la busca",
+      "placeholder": "Busca la teua ciutat o adreça",
+      "searching": "Buscant {query}…",
+      "none": "Sense resultats. Prova amb una ciutat, una adreça o un codi postal.",
+      "failed": "La busca ha fallat. Torna-ho a intentar."
+    },
+    "actions": {
+      "label": "Accions del mapa",
+      "placeTitle": "Moure el camp al centre de la pantalla",
+      "place": "Col·locar ací",
+      "nearTitle": "Col·locar el camp on estàs",
+      "near": "Prop de mi",
+      "resetTitle": "Tornar el camp a la seua ubicació real",
+      "reset": "Lloc real"
+    },
+    "panel": "Informació del camp",
+    "grip": "Ampliar o reduir el panell d'informació",
+    "tabs": {
+      "label": "Seccions del panell",
+      "overview": "Resum",
+      "layers": "Capes",
+      "method": "Sobre les dades"
+    },
+    "stats": {
+      "area": "Superfície",
+      "pitches": "Camps de futbol",
+      "perimeter": "Perímetre",
+      "walk": "Rodejar-lo a peu"
+    },
+    "compare": "Comparar aquesta xifra amb la població d'una ciutat",
+    "scope": "L'escala no pot descriure la pèrdua humana. Aquest mapa és una comparació espacial amb finalitat educativa i no pot representar les vides, el patiment i les històries de les persones perseguides i assassinades per l'Alemanya nazi.",
+    "layers": {
+      "intro": "Activa o desactiva les capes. Polsa <span class=\"info-inline\" aria-hidden=\"true\">i</span> per a saber què mostra cada una en aquest camp.",
+      "legend": "Capes del mapa",
+      "learnMore": "Més informació sobre: {layer}",
+      "atCamp": "A {camp}",
+      "general": "En general",
+      "shows": "Què mostra aquesta capa",
+      "count": "{n} elements cartografiats en aquesta capa.",
+      "countOne": "{n} element cartografiat en aquesta capa.",
+      "names": "Passa el cursor o toca una forma en el mapa per a veure'n el nom, si hi consta.",
+      "references": "Referències"
+    },
+    "method": {
+      "title": "Com s'ha fet aquest mapa",
+      "intro": "El contorn i les estructures procedixen d'OpenStreetMap, on persones voluntàries i personal dels memorials han traçat les restes, les ruïnes i les tanques que es conserven en cada lloc. Cada punt es guarda com una distància en metres des del centre del camp i es torna a dibuixar al voltant del lloc on el col·loques, de manera que la forma manté la seua grandària real en qualsevol latitud en compte de quedar estirada per la projecció del mapa.",
+      "area": "<strong>Superfície i perímetre:</strong> mesurats sobre el contorn dibuixat per a aquest camp. Quan el límit històric no està cartografiat, el contorn és el recinte actual del memorial, que pot ser més menut o més gran que el camp original. El resum de cada camp indica quin estàs veient.",
+      "pitches": "<strong>Camps de futbol:</strong> un camp estàndard fa 105 m × 68 m (7.140 m²).",
+      "walk": "<strong>Temps a peu:</strong> el perímetre a 5 km/h.",
+      "victims": "<strong>Xifres de víctimes:</strong> preses dels memorials i del Museu Memorial de l'Holocaust dels Estats Units, segons s'indica en cada camp. Els perpetradors van destruir molts registres, i per això la majoria de les xifres són estimacions.",
+      "credits": "Geometria © col·laboradors d'OpenStreetMap, ODbL. Mapa base: OpenStreetMap. Geocodificació: Nominatim.",
+      "developed": "Desenvolupat pel <a href=\"https://valencia-hub-global-shapers.github.io/?lang=val\" target=\"_blank\" rel=\"noopener\">Hub València</a> i el Hub Cracòvia, <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a>."
+    },
+    "picker": {
+      "title": "Tria un camp",
+      "intro": "El contorn manté la posició actual, perquè pugues comparar camps sobre el mateix lloc."
+    },
+    "zoomIn": "Acostar",
+    "zoomOut": "Allunyar",
+    "handle": "Arrossega per a moure el contorn del camp",
+    "primaryStat": "{area} km², uns {pitches} camps de futbol.",
+    "loadError": "No s'han pogut carregar les dades del mapa. Torna-ho a intentar més tard.",
+    "location": {
+      "custom": "un lloc triat",
+      "locating": "Localitzant…",
+      "over": "Mostrat sobre {place}",
+      "at": "Mostrat en {lat}°, {lng}°",
+      "actual": "Ubicació real: {place}",
+      "failed": "No s'ha pogut obtindre la teua ubicació. Prova amb la busca."
+    },
+    "hint": {
+      "touch": "Arrossega el tirador <span class=\"hint-dot\" aria-hidden=\"true\"></span> per a moure el camp, mantín polsat el mapa per a col·locar-lo ahí o busca una població.",
+      "mouse": "Arrossega el contorn o el seu tirador <span class=\"hint-dot\" aria-hidden=\"true\"></span>, fes clic en el mapa per a col·locar el camp ahí o busca una població.",
+      "dismiss": "Tancar l'ajuda"
+    }
+  },
+  "numbers": {
+    "title": "En xifres | Size of Pain",
+    "description": "L'escala de l'Holocaust en comparacions que pots imaginar: les víctimes enfront de la població de la teua ciutat, el temps que caldria per a llegir tots els noms i més.",
+    "intro": "Les xifres en milions són difícils d'abastar. Cada pàgina posa un número documentat al costat d'alguna cosa coneguda i n'indica les fonts. Cada número representa persones concretes, cada una amb un nom, una família i una vida.",
+    "city": {
+      "title": "La població d'una ciutat",
+      "intro": "Tria una xifra i una ciutat. Els quadrats mostren el nombre de víctimes en relació amb totes les persones que hi viuen hui.",
+      "figure": "Xifra",
+      "city": "Ciutat o poble",
+      "submit": "Comparar",
+      "population": "Població",
+      "examples": "Ciutats d'exemple",
+      "source": "Font: <span id=\"citySource\"></span>. Les ciutats d'exemple usen xifres oficials; les poblacions que es busquen procedixen d'OpenStreetMap i poden estar desactualitzades. Pots corregir el número a mà.",
+      "byCamp": "Per camp",
+      "murderedAt": "Persones assassinades a {camp}",
+      "deathsAt": "Morts a {camp}",
+      "people": "{n} persones",
+      "peopleMillions": "{n} de persones",
+      "same": "{people}. Tantes com tota la població {ofCity}.",
+      "times": "{people}: {times} vegades la població {ofCity}.",
+      "share": "{people}: el {percent} % de la població {ofCity}.",
+      "oneIn": "Una de cada {n} persones que hi viuen.",
+      "squares": "Cada quadrat és tota la població {ofCity}.",
+      "squaresCut": "Només es dibuixen els primers {shown}; en queden {rest} més sense mostrar.",
+      "grid": "La quadrícula és la població {ofCity}; cada quadrat menut n'és l'1 %.",
+      "gridSmall": "El quadrat marcat és més gran que la proporció real.",
+      "seeCamp": "vegeu la pàgina del camp",
+      "official": "Població {ofCity}: {n}. Font:",
+      "found": "Població {ofCity} segons OpenStreetMap: {n}.",
+      "lookingUp": "Buscant la població…",
+      "notFound": "No s'ha trobat el lloc. Prova amb una altra grafia o escriu una població.",
+      "noPopulation": "No consta la població {ofCity}. Escriu-la en la casella Població.",
+      "lookupFailed": "No s'ha pogut consultar la població. Escriu-la en la casella Població.",
+      "yourTown": "la teua ciutat",
+      "docTitle": "La població d'una ciutat | Size of Pain",
+      "summary": "El nombre de víctimes al costat del nombre de persones que viuen hui en una ciutat.",
+      "map": "Veure un camp sobre aquesta ciutat"
+    },
+    "time": {
+      "docTitle": "El temps per a llegir els noms | Size of Pain",
+      "title": "El temps per a llegir els noms",
+      "summary": "Quant es tardaria a llegir en veu alta sis milions de noms, un darrere d'un altre.",
+      "read": "Llegir en veu alta sis milions de noms, a {seconds} segons cada un, sense parar ni de dia ni de nit, portaria {n} dies: quasi set mesos.",
+      "readLegend": "Els quadrats són els dies d'un any.",
+      "silence": "Guardar un minut de silenci per cada víctima, una darrere d'una altra, portaria {n} anys.",
+      "silenceLegend": "Cada barra és un any.",
+      "source": "Calculat a partir de la xifra d'uns sis milions de víctimes jueves (<a href=\"https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution\" target=\"_blank\" rel=\"noopener\">USHMM</a>). La <a href=\"https://collections.yadvashem.org/en/names\" target=\"_blank\" rel=\"noopener\">base de dades de noms</a> de Yad Vashem ha recuperat la majoria dels noms, però més d'un milió de víctimes continuen sense nom."
+    },
+    "trains": {
+      "docTitle": "Les deportacions des d'Hongria, 1944 | Size of Pain",
+      "title": "Les deportacions des d'Hongria, 1944",
+      "summary": "El nombre de persones deportades en huit setmanes i els trens que les van portar.",
+      "intro": "En la primavera de 1944, quan Alemanya estava perdent la guerra, els jueus d'Hongria van ser deportats amb extrema rapidesa.",
+      "sentence": "Cada dia, durant huit setmanes, una mitjana d'unes {perDay} persones, la població d'un poble, va ser obligada a pujar als trens, al voltant de {perTrain} en cada tren. La majoria van ser assassinades en arribar a Auschwitz.",
+      "legend": "Cada marca és un dia entre el 15 de maig i el 9 de juliol de 1944.",
+      "people": "Persones deportades",
+      "days": "Dies",
+      "trains": "Trens",
+      "perDay": "Persones al dia, de mitjana",
+      "about": "unes {n}",
+      "atLeast": "almenys {n}"
+    },
+    "camps": {
+      "docTitle": "Superfície i nombre de víctimes | Size of Pain",
+      "title": "Superfície i nombre de víctimes",
+      "summary": "Què diu, i què no diu, la grandària d'un camp sobre les persones que hi van ser assassinades.",
+      "intro": "La grandària d'un camp diu poc sobre quantes persones hi van ser assassinades. Els camps construïts només per a matar eren menuts, perquè no s'hi mantenia amb vida quasi ningú.",
+      "note": "Barres: víctimes, amb la xifra més baixa quan les fonts donen un interval. Superfície: el contorn dibuixat en el mapa, que en alguns camps és el recinte actual del memorial i no el camp històric. Auschwitz apareix una sola vegada, amb la superfície de Birkenau; no s'inclouen els camps sense una xifra única documentada.",
+      "camp": "Camp",
+      "victims": "Víctimes",
+      "legendKilling": "Camps construïts només per a matar",
+      "legendOther": "Camps de concentració, alguns amb cambres de gas",
+      "source": "Fonts: els memorials i el Museu Memorial de l'Holocaust dels Estats Units, enumerats per a cada camp en les <a href=\"camps.html\">pàgines dels camps</a>.",
+      "area": "Superfície",
+      "callout": "A Bełżec, almenys {victims} persones van ser assassinades en un terreny que hui ocupa {area} km²."
+    },
+    "sources": "Fonts:",
+    "loadError": "No s'han pogut carregar les dades d'aquesta pàgina."
+  },
+  "about": {
+    "title": "Sobre aquest projecte | Size of Pain",
+    "description": "Per què es va fer Size of Pain, com es van dibuixar els contorns, què deixen fora i d'on procedixen les xifres.",
+    "heading": "Sobre aquest projecte",
+    "purposeTitle": "Propòsit",
+    "purpose": "Una xifra com 1,69 km², o 236 camps de futbol, és fàcil de llegir però difícil d'imaginar. Veure el contorn d'un camp sobre carrers coneguts pot ajudar a comprendre la seua grandària i la magnitud dels crims que s'hi van cometre. El projecte està pensat per a l'educació i el record, per exemple a les aules i com a preparació per a la visita a un memorial.",
+    "scopeTitle": "El que un contorn deixa fora",
+    "scope": "L'escala no pot descriure la pèrdua humana. Aquest mapa és una comparació espacial amb finalitat educativa i no pot representar les vides, el patiment i les històries de les persones perseguides i assassinades per l'Alemanya nazi. Per a conéixer la història de cada lloc, consulta els memorials i museus enllaçats en cada camp.",
+    "dataTitle": "Dades i mètode",
+    "data": "Geometria © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">col·laboradors d'OpenStreetMap</a>, ODbL. Cada forma es guarda en metres des del centre del camp i es torna a projectar al voltant del lloc on la col·loques, la mateixa idea que <a href=\"https://thetruesize.com\" target=\"_blank\" rel=\"noopener\">thetruesize.com</a> aplica als països. Les xifres de víctimes procedixen dels memorials i del Museu Memorial de l'Holocaust dels Estats Units, enumerats en cada camp. El codi és obert i està en <a href=\"https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
+    "fineprint": "Els contorns seguixen el que està cartografiat hui. Quan el perímetre original no es conserva, el contorn és el recinte del memorial, que pot ser més menut que el camp original. La pàgina de cada camp indica de quin es tracta.",
+    "sourcesIntro": "Totes les fonts que utilitza aquest lloc. Els títols es donen en anglés.",
+    "sourcesGeneral": "Xifres generals",
+    "sourcesCamps": "Cada camp",
+    "sourcesLayers": "El sistema de camps i les seues estructures",
+    "sourcesCities": "Població de les ciutats d'exemple",
+    "sourcesMap": "Mapes i llocs",
+    "creditsTitle": "Crèdits",
+    "credits": "Desenvolupat pel <a href=\"https://valencia-hub-global-shapers.github.io/?lang=val\" target=\"_blank\" rel=\"noopener\">Hub València</a> en col·laboració amb el Hub Cracòvia, tots dos part de la <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a> del Fòrum Econòmic Mundial."
+  },
+  "figures": {
+    "jews": {
+      "label": "Jueus assassinats en l'Holocaust",
+      "caption": "Uns sis milions d'homes, dones i xiquets jueus van ser assassinats."
+    },
+    "children": {
+      "label": "Xiquets i xiquetes jueus assassinats",
+      "caption": "Al voltant d'1,5 milions de xiquets i xiquetes jueus van ser assassinats, junt amb desenes de milers de xiquets i xiquetes romanís i molts altres."
+    },
+    "hungary": {
+      "label": "Jueus deportats d'Hongria en huit setmanes, 1944",
+      "caption": "Uns 440.000 jueus van ser deportats d'Hongria entre el 15 de maig i el 9 de juliol de 1944, la majoria a Auschwitz."
+    }
+  },
+  "cities": {
+    "valencia": "València",
+    "krakow": "Cracòvia",
+    "madrid": "Madrid",
+    "barcelona": "Barcelona",
+    "berlin": "Berlín",
+    "paris": "París",
+    "amsterdam": "Amsterdam",
+    "london": "Londres",
+    "newYork": "Nova York"
+  },
+  "layers": {
+    "boundary": {
+      "label": "Límit del camp",
+      "general": "El límit exterior del lloc tal com està cartografiat hui. Totes les xifres de superfície, perímetre i temps a peu es mesuren sobre aquest contorn. Els presoners estaven tancats a l'interior, normalment darrere de filferro de pues electrificat, un fossat o un mur."
+    },
+    "sector": {
+      "label": "Sectors del camp",
+      "general": "Tanques interiors que dividien el camp en seccions vigilades per separat. Les SS les usaven per a segregar els presoners per sexe, origen o funció i per a controlar el pas entre les diferents parts del camp."
+    },
+    "fence": {
+      "label": "Tanques i murs",
+      "general": "Línies de tanques i murs que es conserven o s'han pogut traçar. La majoria de les tanques dels camps eren fileres dobles de filferro de pues, sovint electrificades i dominades per torres de vigilància."
+    },
+    "barracks": {
+      "label": "Barracots i blocs",
+      "general": "Els edificis, o els seus fonaments, on els presoners van ser obligats a viure. Molts es van dissenyar per a una xicoteta part de les persones que hi van acabar amuntegades, amb molt poca calefacció, higiene o espai."
+    },
+    "watchtower": {
+      "label": "Torres de vigilància",
+      "general": "Llocs de guàrdia al llarg del perímetre, des dels quals els guardes de les SS podien disparar a qualsevol persona que s'acostara a la tanca."
+    },
+    "crematoria": {
+      "label": "Cambres de gas i crematoris",
+      "general": "Llocs d'assassinat massiu i de destrucció dels cossos. No tots els camps tenien una cambra de gas. En els centres d'extermini, les SS van destruir la majoria d'aquests edificis per a amagar els crims, i per això allí es veuen ruïnes o contorns assenyalats. En diversos camps de concentració es conserven."
+    },
+    "railway": {
+      "label": "Via fèrria i zona d'arribada",
+      "general": "Vies i apartadors per on arribaven al camp els trens de deportació. L'arribada era sovint el moment en què se separava les famílies i se seleccionava les persones per al treball forçat o la mort immediata."
+    },
+    "memorial": {
+      "label": "Memorials",
+      "general": "Monuments, senyalització de fosses comunes i instal·lacions simbòliques creats després de la guerra per a recordar les víctimes. No formen part del camp original."
+    },
+    "other": {
+      "label": "Altres estructures",
+      "general": "Altres edificis i ruïnes documentats: administració, cuines, lavabos, magatzems, tallers, llocs de guàrdia i instal·lacions de les SS que mantenien el camp en funcionament."
+    }
+  }
+}

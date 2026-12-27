@@ -1,27 +1,19 @@
-// camps.js - loads the list of available camps (data/camps.json) and each
-// camp's true-size dataset, caching both for the life of the page.
+// camps.js - loads the list of camps (data/camps.json), the outlines of
+// all of them (data/outlines.json) and each camp's full dataset.
 
-const MANIFEST_URL = new URL('../data/camps.json', import.meta.url);
-const cache = new Map();
-let manifest = null;
+import { loadJson } from './json.js';
 
-export async function loadManifest() {
-  if (!manifest) {
-    const res = await fetch(MANIFEST_URL);
-    if (!res.ok) throw new Error(`Failed to load camp list: ${res.status}`);
-    manifest = await res.json();
-  }
-  return manifest;
-}
+export const loadManifest = () => loadJson('data/camps.json');
 
-export async function loadCamp(entry) {
-  if (!cache.has(entry.id)) {
-    const promise = fetch(new URL(`../${entry.data}`, import.meta.url)).then((res) => {
-      if (!res.ok) throw new Error(`Failed to load ${entry.id}: ${res.status}`);
-      return res.json();
-    });
-    cache.set(entry.id, promise);
-    promise.catch(() => cache.delete(entry.id));
-  }
-  return cache.get(entry.id);
+/** Every feature of one camp, with its stats. */
+export const loadCamp = (entry) => loadJson(entry.data);
+
+/** The camps in order, each with its boundary and stats only. */
+export async function loadOutlines() {
+  const [{ camps }, outlines] = await Promise.all([
+    loadManifest(), loadJson('data/outlines.json'),
+  ]);
+  return camps
+    .map((camp) => ({ camp, data: outlines[camp.id] }))
+    .filter(({ data }) => data);
 }
