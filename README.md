@@ -31,20 +31,22 @@ Majdanek, Treblinka II, Sobibór, Bełżec, Stutthof, Gross-Rosen, Dachau,
 Sachsenhausen, Buchenwald, Ravensbrück, Mauthausen, Flossenbürg,
 Neuengamme, Natzweiler-Struthof, Mittelbau-Dora and Westerbork.
 
-The site opens on a landing page that explains the idea and shows every
-camp side by side at the same scale. From there, the map lets you pick a
-camp, drop it over any place, switch its layers (perimeter, sub-camp
-fences, barracks, watchtowers, gas chambers and crematoria, railways,
-memorials) on and off, and open a **Learn more** note on each layer
-explaining what it was at that camp.
+The main page has one task: choose a place and a camp, and see the
+outline over it. Everything else has a page of its own:
 
-A third page, **In numbers** (`numbers.html`), sets documented figures
-beside familiar things: the victims compared with the population of your
-own city, the time it would take to read every name, the pace of the
-1944 deportations from Hungary, and each camp's death toll against its size. Every figure
-lives in `src/figures.js` or `data/camps.json` (`victims_count`) with its
-source, and the landing page and map link to it. See [Adding another camp](#adding-another-camp)
-to add more.
+- **Camps** (`camps.html`) lists every camp by type, with its outline at
+  the same scale. Each camp has a page (`camp.html?camp=<id>`) with its
+  history, a plan, a note on each kind of feature drawn, and sources.
+- **In numbers** (`numbers.html`) links to four comparisons, one per page:
+  the victims beside the population of a city, the time it would take to
+  read the names, the deportations from Hungary in 1944, and each camp's
+  number of victims beside its area. Every figure lives in
+  `src/figures.js` or `data/camps.json` (`victims_count`) with its source.
+- **About** (`about.html`) explains the purpose, method, limits and credits.
+- **Map** (`map.html`) places a camp over any town, switches its layers on
+  and off, and opens a **Learn more** note on each layer.
+
+See [Adding another camp](#adding-another-camp) to add more.
 
 ## Quick start
 
@@ -68,12 +70,24 @@ Vercel at the root — nothing to build.
 ## Architecture
 
 ```
-index.html             landing page: what the tool is, the camps, the layers, credits
+index.html             main page: choose a place and a camp
+camps.html             the list of camps
+camp.html              one camp, chosen with ?camp=<id>
+numbers.html           list of the comparisons
+numbers-*.html         one comparison each: city, names, hungary, camps
+about.html             purpose, method, limits and credits
 map.html               the map itself
 i18n/                  the texts in English, Spanish, Valencian and Polish
 assets/                logo (original and dark-background version) and favicon
 src/
-  landing.js / .css     landing page (same-scale camp outlines, layer glossary)
+  site.css              styling of every page except the map
+  home.js, campsPage.js, campPage.js, cityPage.js, namesPage.js,
+  hungaryPage.js, campChartPage.js
+                        one script per page
+  staticPage.js         pages with text only (numbers.html, about.html)
+  plan.js               camp plans and same-scale outlines, as SVG
+  dom.js                small helpers to build elements and source links
+  figures.js            figures and city populations, with sources
   main.js               map page entry point: camp picker, search, drag, sheet, tabs
   style.css             map page styling (sidebar on desktop, bottom sheet on phones)
   camps.js              loads data/camps.json and each camp dataset
@@ -127,8 +141,9 @@ languages.
 `map.html?camp=<id>#lat,lng,zoom` opens it placed somewhere else (this is
 what the address bar shows as you move it, so it can be shared);
 `map.html?camp=<id>&q=Valencia` searches for a place and drops the camp
-there (used by the landing page search box). Old `index.html#lat,lng,zoom`
-links are redirected to the Birkenau map.
+there (used by the form on the main page). Old `index.html#lat,lng,zoom`
+links are redirected to the Birkenau map, and old `numbers.html#city`,
+`#time`, `#trains` and `#camps-scale` links to the page of that comparison.
 
 ### Controls
 
@@ -205,7 +220,7 @@ map only shows kinds a camp actually has.
 5. **Translate it.** Add the same texts to each `i18n/camps.<lang>.json`
    and run `python3 scripts/check_i18n.py`.
 
-Nothing else needs to change: the landing page and the map both read the
+Nothing else needs to change: every page reads the
 camp list from `data/camps.json`.
 
 ## Data & attribution

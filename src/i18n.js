@@ -20,7 +20,7 @@ const LOCALES = { es: 'es-ES', en: 'en', val: 'ca-ES', pl: 'pl-PL' };
 const HTML_LANGS = { val: 'ca-valencia' };
 const GEOCODER_LANGS = { es: 'es', en: 'en', val: 'ca,es;q=0.8', pl: 'pl' };
 
-const PAGE_LINK = /^(index|map|numbers)\.html/;
+const PAGE_LINK = /^[\w-]+\.html/; // links to other pages of the site
 
 const requests = new Map();
 const listeners = [];

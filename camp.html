@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta data-i18n-attr="content:camp.description" name="description" content="The plan, area, history and sources of one of the Nazi camps.">
+<meta name="theme-color" content="#f0f2f1">
+<title data-i18n="camp.title">Camp | Size of Pain</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/site.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">Size of Pain</a>
+  <nav data-i18n-attr="aria-label:nav.pages" aria-label="Pages">
+    <a data-i18n="nav.camps" href="camps.html" aria-current="page">Camps</a>
+    <a data-i18n="nav.numbers" href="numbers.html">In numbers</a>
+    <a data-i18n="nav.about" href="about.html">About</a>
+    <a data-i18n="nav.map" href="map.html">Map</a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:common.language">
+    <button type="button" data-lang="es" lang="es" title="Español" aria-label="Español">ES</button>
+    <button type="button" data-lang="en" lang="en" title="English" aria-label="English">EN</button>
+    <button type="button" data-lang="val" lang="ca-valencia" title="Valencià" aria-label="Valencià">VAL</button>
+    <button type="button" data-lang="pl" lang="pl" title="Polski" aria-label="Polski">PL</button>
+  </div>
+</header>
+
+<main>
+  <p class="back"><a data-i18n="camp.all" href="camps.html">All camps</a></p>
+  <p id="campError" role="alert" hidden></p>
+  <div id="campPage" hidden>
+    <div class="columns">
+      <div class="stack">
+        <div>
+          <h1 id="campName"></h1>
+          <p class="meta"><span id="campType"></span><br><span id="campPlace"></span></p>
+        </div>
+        <p id="campSummary"></p>
+        <div>
+          <p id="campVictims"></p>
+          <a data-i18n="map.compare" id="compareLink" href="numbers-city.html" hidden>Compare this figure with the population of a city</a>
+        </div>
+        <div class="actions">
+          <a data-i18n="camp.place" id="placeLink" class="btn" href="index.html">Place over a town you know</a>
+          <a data-i18n="camp.actual" id="actualLink" href="map.html">See it where it stood</a>
+        </div>
+        <dl class="facts">
+          <div><dt data-i18n="map.stats.area">Area</dt><dd id="factArea"></dd></div>
+          <div><dt data-i18n="map.stats.perimeter">Perimeter</dt><dd id="factPerimeter"></dd></div>
+          <div><dt data-i18n="map.stats.walk">Walk around it</dt><dd id="factWalk"></dd></div>
+          <div><dt data-i18n="map.stats.pitches">Football pitches</dt><dd id="factPitches"></dd></div>
+        </dl>
+      </div>
+      <figure>
+        <svg id="plan" class="plan" viewBox="0 0 1600 1700" role="img"></svg>
+        <figcaption id="planCaption" class="small"></figcaption>
+      </figure>
+    </div>
+    <section class="section">
+      <h2 data-i18n="camp.plan">What the plan shows</h2>
+      <div id="campLayers"></div>
+    </section>
+    <section class="section">
+      <h2 data-i18n="camp.sources">Sources</h2>
+      <ul id="campSources"></ul>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p data-i18n="common.footer">Size of Pain · Valencia Hub, Global Shapers Community · Map data © OpenStreetMap contributors</p>
+</footer>
+
+<script type="module" src="src/campPage.js"></script>
+</body>
+</html>

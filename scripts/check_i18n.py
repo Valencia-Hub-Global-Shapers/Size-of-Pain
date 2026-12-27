@@ -26,7 +26,6 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGES = ('index.html', 'map.html', 'numbers.html')
 TRANSLATIONS = ('es', 'val', 'pl')
 CAMP_FIELDS = (
     'place', 'type', 'summary', 'victims', 'victims_short', 'boundary_note',
@@ -193,9 +192,10 @@ class PageTexts(HTMLParser):
 def check_pages(english):
     """Compare the English text in the pages with i18n/en.json."""
     problems = []
-    for page in PAGES:
+    for path in sorted(ROOT.glob('*.html')):
+        page = path.name
         parser = PageTexts()
-        parser.feed((ROOT / page).read_text(encoding='utf-8'))
+        parser.feed(path.read_text(encoding='utf-8'))
         for key, text in parser.texts:
             if key not in english:
                 problems.append(f'{page}: unknown key {key}')

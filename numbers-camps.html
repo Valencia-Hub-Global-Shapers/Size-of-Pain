@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta data-i18n-attr="content:numbers.camps.summary" name="description" content="What the size of a camp says, and does not say, about the people murdered there.">
+<meta name="theme-color" content="#f0f2f1">
+<title data-i18n="numbers.camps.docTitle">Area and number of victims | Size of Pain</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/site.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">Size of Pain</a>
+  <nav data-i18n-attr="aria-label:nav.pages" aria-label="Pages">
+    <a data-i18n="nav.camps" href="camps.html">Camps</a>
+    <a data-i18n="nav.numbers" href="numbers.html" aria-current="page">In numbers</a>
+    <a data-i18n="nav.about" href="about.html">About</a>
+    <a data-i18n="nav.map" href="map.html">Map</a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:common.language">
+    <button type="button" data-lang="es" lang="es" title="Español" aria-label="Español">ES</button>
+    <button type="button" data-lang="en" lang="en" title="English" aria-label="English">EN</button>
+    <button type="button" data-lang="val" lang="ca-valencia" title="Valencià" aria-label="Valencià">VAL</button>
+    <button type="button" data-lang="pl" lang="pl" title="Polski" aria-label="Polski">PL</button>
+  </div>
+</header>
+
+<main>
+  <p class="back"><a data-i18n="nav.numbers" href="numbers.html">In numbers</a></p>
+  <h1 data-i18n="numbers.camps.title">Area and number of victims</h1>
+  <p data-i18n="numbers.camps.intro" class="measure">A camp's size says little about how many people were murdered there. The camps built only for killing were small, because almost no one was kept alive.</p>
+  <p id="campCallout" class="measure"></p>
+  <div id="campChart"></div>
+  <p data-i18n="numbers.camps.note" class="small measure">Bars: victims, using the lower figure where sources give a range. Area: the outline drawn on the map, which for some camps is today's memorial grounds rather than the historical camp. Auschwitz is shown once, with the area of Birkenau; camps without a single documented figure are left out.</p>
+  <p data-i18n-html="numbers.camps.source" class="small measure">Sources: the memorials and the United States Holocaust Memorial Museum, listed for each camp on the <a href="camps.html">camp pages</a>.</p>
+</main>
+
+<footer class="site-footer">
+  <p data-i18n="common.footer">Size of Pain · Valencia Hub, Global Shapers Community · Map data © OpenStreetMap contributors</p>
+</footer>
+
+<script type="module" src="src/campChartPage.js"></script>
+</body>
+</html>

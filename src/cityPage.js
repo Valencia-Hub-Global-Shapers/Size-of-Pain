@@ -1,46 +1,18 @@
-// numbers.js - fills the "In numbers" page: the city comparison, the
-// time and train sections, and the camp size / death toll chart.
+// cityPage.js - a number of victims beside the population of a city.
 
-import { loadCamp, loadManifest } from './camps.js';
+import { loadManifest } from './camps.js';
+import { $, el, sourceLink } from './dom.js';
+import { GENERAL_FIGURES, PRESET_CITIES } from './figures.js';
 import { nominatimHeaders, shortName } from './geocode.js';
-import {
-  GENERAL_FIGURES, HUNGARY, PRESET_CITIES, SOURCES, TIME,
-} from './figures.js';
 import {
   formatNumber, homeCity, initI18n, ofPlace, onLanguageChange, pageUrl, t, translateCamp,
 } from './i18n.js';
 
-const $ = (id) => document.getElementById(id);
+const MAX_TILES = 300;
 const fmt = (n) => formatNumber(Math.round(n));
 const fixed = (n, digits) => formatNumber(n, {
   minimumFractionDigits: digits, maximumFractionDigits: digits,
 });
-const MAX_TILES = 300;
-
-function el(tag, attrs = {}, text = '') {
-  const node = document.createElement(tag);
-  Object.entries(attrs).forEach(([k, v]) => node.setAttribute(k, v));
-  if (text) node.textContent = text;
-  return node;
-}
-
-function sourceLink(src) {
-  const a = el('a', { href: src.url, target: '_blank', rel: 'noopener' }, src.label);
-  return a;
-}
-
-function setSources(node, sources) {
-  node.textContent = `${t('numbers.sources')} `;
-  sources.forEach((src, i) => {
-    if (i) node.append('; ');
-    node.append(sourceLink(src));
-  });
-  node.append('.');
-}
-
-// ---------------------------------------------------------------------------
-// 01 City comparison
-// ---------------------------------------------------------------------------
 
 /** The entries of the figure list, in the current language. */
 function buildFigures(manifest) {
@@ -105,35 +77,35 @@ async function lookupPopulation(query) {
   };
 }
 
+/** Draws the comparison and returns the sentence that explains it. */
 function renderTiles(container, ratio, city) {
-  container.innerHTML = '';
-  container.classList.remove('tiles-grid', 'few');
+  const params = { city, ofCity: ofPlace(city) };
+  const square = (filled) => {
+    const node = el('span', { class: 'mark' });
+    node.style.setProperty('--fill', `${(filled * 100).toFixed(1)}%`);
+    return node;
+  };
+  container.classList.toggle('tiles-few', ratio >= 1 && ratio <= 12);
+  container.classList.toggle('tiles-grid', ratio < 1);
+
   if (ratio >= 1) {
-    const whole = Math.floor(ratio);
-    const frac = ratio - whole;
-    const shown = Math.min(whole, MAX_TILES);
-    if (ratio <= 12) container.classList.add('few');
-    for (let i = 0; i < shown; i += 1) {
-      container.appendChild(el('span', { class: 'tile' }));
-    }
-    if (frac >= 0.01 && whole < MAX_TILES) {
-      const t = el('span', { class: 'tile tile-part' });
-      t.style.setProperty('--fill', `${(frac * 100).toFixed(1)}%`);
-      container.appendChild(t);
-    }
-    let legend = t('numbers.city.squares', { city, ofCity: ofPlace(city) });
-    if (whole > MAX_TILES) {
-      legend += ` ${t('numbers.city.squaresCut', { shown: MAX_TILES, rest: fmt(whole - MAX_TILES) })}`;
-    }
-    return legend;
+    // A remainder under 1% is too thin to see, so it is not drawn.
+    const total = ratio % 1 < 0.01 ? Math.floor(ratio) : Math.ceil(ratio);
+    const shown = Math.min(total, MAX_TILES);
+    container.replaceChildren(
+      ...Array.from({ length: shown }, (_, i) => square(Math.min(1, ratio - i)))
+    );
+    const legend = t('numbers.city.squares', params);
+    if (total === shown) return legend;
+    const cut = { shown: fmt(shown), rest: fmt(total - shown) };
+    return `${legend} ${t('numbers.city.squaresCut', cut)}`;
   }
   // Under one city: a 10 x 10 grid where each cell is 1% of the population.
-  container.classList.add('tiles-grid');
   const filled = Math.max(1, Math.round(ratio * 100));
-  for (let i = 0; i < 100; i += 1) {
-    container.appendChild(el('span', { class: i < filled ? 'cell cell-on' : 'cell' }));
-  }
-  const legend = t('numbers.city.grid', { city, ofCity: ofPlace(city) });
+  container.replaceChildren(
+    ...Array.from({ length: 100 }, (_, i) => square(i < filled ? 1 : 0))
+  );
+  const legend = t('numbers.city.grid', params);
   return ratio < 0.005 ? `${legend} ${t('numbers.city.gridSmall')}` : legend;
 }
 
@@ -154,7 +126,6 @@ function renderCityResult(figure, city, population) {
   }
   $('cityHeadline').textContent = headline;
   const legend = renderTiles($('cityTiles'), ratio, city);
-  $('cityTiles').setAttribute('aria-label', headline);
   $('cityLegend').textContent = legend;
   $('cityCaption').textContent = figure.caption || '';
   $('cityResult').hidden = false;
@@ -220,7 +191,7 @@ function setupCity(manifest) {
     const mapParams = new URLSearchParams();
     mapParams.set('camp', figure.campId || 'birkenau');
     if (city) mapParams.set('q', city);
-    $('mapCta').href = pageUrl(`map.html?${mapParams}`);
+    $('mapLink').href = pageUrl(`map.html?${mapParams}`);
     if (city && population > 0) renderCityResult(figure, city, population);
   }
 
@@ -331,141 +302,9 @@ function setupCity(manifest) {
   else useHomeCity();
 }
 
-// ---------------------------------------------------------------------------
-// 02 Time
-// ---------------------------------------------------------------------------
-
-function renderStrip(container, total, filled, cls) {
-  container.innerHTML = '';
-  for (let i = 0; i < total; i += 1) {
-    const on = i + 1 <= filled;
-    const part = !on && i < filled;
-    const s = el('span', { class: `${cls}${on ? ' on' : ''}${part ? ' part' : ''}` });
-    if (part) s.style.setProperty('--fill', `${((filled - i) * 100).toFixed(0)}%`);
-    container.appendChild(s);
-  }
-}
-
-function renderTime() {
-  const seconds = TIME.victims * TIME.secondsPerName;
-  const days = seconds / 86400;
-  const n = Math.round(days);
-  $('readDays').textContent = t('numbers.time.readDays', { n });
-  $('readText').textContent = t('numbers.time.readText', { seconds: TIME.secondsPerName });
-  renderStrip($('readStrip'), 365, days, 'day');
-  $('readStrip').setAttribute('aria-label', t('numbers.time.readStrip', { n }));
-  $('readStrip').classList.add('year-days');
-
-  const years = TIME.victims / (60 * 24 * 365.25);
-  const yearsText = t('numbers.time.silenceYears', { n: fixed(years, 1) });
-  $('silenceYears').textContent = yearsText;
-  $('silenceText').textContent = t('numbers.time.silenceText');
-  renderStrip($('silenceStrip'), 12, years, 'year');
-  $('silenceStrip').setAttribute('aria-label', t('numbers.time.silenceStrip', { years: yearsText }));
-}
-
-// ---------------------------------------------------------------------------
-// 03 Trains
-// ---------------------------------------------------------------------------
-
-function renderTrains() {
-  const perDay = fmt(Math.round(HUNGARY.people / HUNGARY.days / 100) * 100);
-  const perTrain = fmt(Math.round(HUNGARY.people / HUNGARY.trains / 100) * 100);
-  $('trainPeople').textContent = `~${fmt(HUNGARY.people)}`;
-  $('trainDays').textContent = String(HUNGARY.days);
-  $('trainCount').textContent = `${HUNGARY.trains}+`;
-  $('trainPerDay').textContent = `~${perDay}`;
-  const strip = $('dayStrip');
-  strip.replaceChildren(
-    ...Array.from({ length: HUNGARY.days }, () => el('span', { class: 'daymark' }))
-  );
-  strip.setAttribute('aria-label', t('numbers.trains.strip', { n: HUNGARY.days }));
-  $('trainSentence').textContent = t('numbers.trains.sentence', { perDay, perTrain });
-  setSources($('trainSources'), [SOURCES.ushmmHungaryTimeline, SOURCES.ushmmHungary]);
-}
-
-// ---------------------------------------------------------------------------
-// 04 Camps: size and death toll
-// ---------------------------------------------------------------------------
-
-/** Camps built only for killing; read from the original English type. */
-const isKillingCentre = (c) => /extermination camp$/i.test(c.type) && !/concentration/i.test(c.type);
-
-async function setupCampChart(manifest) {
-  const camps = manifest.camps.filter((c) => c.victims_count && c.id !== 'auschwitz-i');
-  const data = await Promise.all(camps.map((c) => loadCamp(c).catch(() => null)));
-  const rows = camps
-    .map((c, i) => ({ c, stats: data[i] && data[i].stats }))
-    .filter((r) => r.stats)
-    .sort((a, b) => b.c.victims_count - a.c.victims_count);
-  renderCampChart(rows);
-  onLanguageChange(() => renderCampChart(rows));
-}
-
-function renderCampChart(rows) {
-  const max = Math.max(...rows.map((r) => r.c.victims_count));
-  const chart = $('campChart');
-  chart.innerHTML = '';
-
-  const head = el('div', { class: 'bar-row bar-head', 'aria-hidden': 'true' });
-  head.append(
-    el('span', {}, t('numbers.camps.camp')),
-    el('span', {}, t('numbers.camps.victims')),
-    el('span', { class: 'bar-area' }, t('numbers.camps.area'))
-  );
-  chart.appendChild(head);
-
-  rows.forEach(({ c: original, stats }) => {
-    const c = translateCamp(original);
-    const area = formatNumber(stats.area_km2);
-    const name = c.id === 'birkenau' ? 'Auschwitz' : (c.short || c.name);
-    const row = el('a', {
-      class: `bar-row${isKillingCentre(original) ? ' is-killing' : ''}`,
-      href: pageUrl(`map.html?camp=${encodeURIComponent(c.id)}`),
-      title: t('numbers.camps.rowTitle', {
-        victims: c.victims_short, area, pitches: fmt(stats.pitches),
-      }),
-    });
-    row.appendChild(el('span', { class: 'bar-name' }, name));
-    const track = el('span', { class: 'bar-track' });
-    const bar = el('span', { class: 'bar' });
-    bar.style.width = `${((c.victims_count / max) * 100).toFixed(2)}%`;
-    track.appendChild(bar);
-    track.appendChild(el('span', { class: 'bar-value' }, fmt(c.victims_count)));
-    row.appendChild(track);
-    row.appendChild(el('span', { class: 'bar-area' }, `${area} km²`));
-    chart.appendChild(row);
-  });
-
-  const legend = el('p', { class: 'tiles-legend' });
-  legend.innerHTML = `<span class="key key-killing"></span> ${t('numbers.camps.legendKilling')} &nbsp; `
-    + `<span class="key"></span> ${t('numbers.camps.legendOther')}`;
-  chart.appendChild(legend);
-
-  const belzec = rows.find((r) => r.c.id === 'belzec');
-  const birkenau = rows.find((r) => r.c.id === 'birkenau');
-  if (belzec && birkenau) {
-    $('campCallout').textContent = t('numbers.camps.callout', {
-      victims: fmt(belzec.c.victims_count),
-      area: formatNumber(belzec.stats.area_km2),
-      pitches: fmt(belzec.stats.pitches),
-      times: Math.round(birkenau.stats.area_km2 / belzec.stats.area_km2),
-    });
-  }
-}
-
-function renderFixedSections() {
-  renderTime();
-  renderTrains();
-}
-
 async function main() {
   await initI18n();
-  renderFixedSections();
-  onLanguageChange(renderFixedSections);
-  const manifest = await loadManifest();
-  setupCity(manifest);
-  await setupCampChart(manifest);
+  setupCity(await loadManifest());
 }
 
 main().catch((err) => {

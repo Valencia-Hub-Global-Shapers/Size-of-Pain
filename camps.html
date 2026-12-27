@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta data-i18n-attr="content:camps.description" name="description" content="The Nazi camps on this site, with their outlines at the same scale, places, years, areas and numbers of victims.">
+<meta name="theme-color" content="#f0f2f1">
+<title data-i18n="camps.title">Camps | Size of Pain</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/site.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">Size of Pain</a>
+  <nav data-i18n-attr="aria-label:nav.pages" aria-label="Pages">
+    <a data-i18n="nav.camps" href="camps.html" aria-current="page">Camps</a>
+    <a data-i18n="nav.numbers" href="numbers.html">In numbers</a>
+    <a data-i18n="nav.about" href="about.html">About</a>
+    <a data-i18n="nav.map" href="map.html">Map</a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:common.language">
+    <button type="button" data-lang="es" lang="es" title="Español" aria-label="Español">ES</button>
+    <button type="button" data-lang="en" lang="en" title="English" aria-label="English">EN</button>
+    <button type="button" data-lang="val" lang="ca-valencia" title="Valencià" aria-label="Valencià">VAL</button>
+    <button type="button" data-lang="pl" lang="pl" title="Polski" aria-label="Polski">PL</button>
+  </div>
+</header>
+
+<main>
+  <h1 data-i18n="nav.camps">Camps</h1>
+  <p data-i18n="camps.intro" class="measure">All of these camps were run by Nazi Germany, many of them in countries it occupied. The list is not complete. The outlines are drawn at the same scale, from what is mapped today. Where the original perimeter does not survive, the outline is that of the memorial grounds. The page of each camp says which.</p>
+  <div id="campGroups"></div>
+</main>
+
+<footer class="site-footer">
+  <p data-i18n="common.footer">Size of Pain · Valencia Hub, Global Shapers Community · Map data © OpenStreetMap contributors</p>
+</footer>
+
+<script type="module" src="src/campsPage.js"></script>
+</body>
+</html>

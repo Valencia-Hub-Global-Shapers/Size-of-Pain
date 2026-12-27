@@ -79,7 +79,7 @@ async function main() {
     link.hidden = !entry.victims_count;
     const params = new URLSearchParams({ figure: entry.id });
     if (currentPlace) params.set('place', currentPlace);
-    link.href = pageUrl(`numbers.html?${params}#city`);
+    link.href = pageUrl(`numbers-city.html?${params}`);
   }
   async function updateLocationLabel(lat, lng) {
     const req = ++labelRequest;
@@ -586,7 +586,7 @@ async function main() {
   } else {
     map.fitBounds(camp.getBounds(), { padding: fitPadding(), maxZoom: 16 });
     if (q) {
-      // Arriving from the landing page search box.
+      // Arriving from the form on the main page.
       searchInput.value = q;
       const results = await doSearch(q);
       if (results && results.length) pickResult(results[0]);

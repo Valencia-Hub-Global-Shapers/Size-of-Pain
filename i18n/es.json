@@ -6,74 +6,75 @@
     "close": "Cerrar"
   },
   "nav": {
-    "sections": "Secciones",
-    "how": "Cómo funciona",
+    "pages": "Páginas",
     "camps": "Campos",
     "numbers": "En cifras",
-    "layers": "Capas",
     "about": "Acerca de",
-    "map": "Mapa",
-    "pages": "Páginas",
-    "introduction": "Introducción"
+    "map": "Mapa"
   },
   "home": {
     "description": "Un mapa educativo que muestra la huella documentada de los campos nazis de concentración y exterminio, a tamaño real, sobre un lugar que conoces.",
     "ogDescription": "Un mapa educativo de la escala física de los campos nazis.",
     "title": "Size of Pain | Comprender la escala de los campos nazis",
-    "kicker": "Un proyecto educativo desarrollado por <a href=\"https://valencia-hub-global-shapers.github.io/?lang=es\" target=\"_blank\" rel=\"noopener\">Global Shapers Valencia</a>",
     "heading": "Comprender la escala de los campos",
-    "lede": "Muchas personas saben que existieron los campos nazis de concentración y exterminio, pero pocas se hacen una idea de su tamaño físico. Este mapa coloca la huella documentada de un campo, a su tamaño real, sobre un lugar que conoces, como tu propia ciudad, para que su escala pueda entenderse en términos familiares.",
-    "notice": "Ningún mapa puede transmitir el sufrimiento de las personas encarceladas y asesinadas en estos campos. Los contornos se ofrecen como ayuda para el aprendizaje y el recuerdo, junto a la historia que conservan los memoriales de cada lugar.",
+    "lede": "Muchas personas saben que existieron los campos de concentración y exterminio de la Alemania nazi. Pocas se hacen una idea de lo grandes que eran. Este sitio dibuja el contorno de un campo, a su tamaño real, sobre un lugar que conoces.",
+    "notice": "Un contorno muestra una superficie y nada más. No puede representar las vidas ni el sufrimiento de las personas encarceladas y asesinadas en estos campos. La página de cada campo indica fuentes sobre su historia.",
     "form": {
-      "label": "Compara con un lugar que conoces",
       "place": "Población o dirección",
       "camp": "Campo",
-      "submit": "Ver en el mapa"
+      "submit": "Ver en el mapa",
+      "examples": "Por ejemplo:"
     },
-    "actualLocation": "O <a href=\"map.html\">ve el campo en su ubicación real</a>.",
-    "figureLabel": "Contorno de Auschwitz II-Birkenau",
-    "figureCaption": "El perímetro de Auschwitz II–Birkenau, trazado a partir de OpenStreetMap.",
-    "how": {
-      "title": "Cómo funciona",
-      "step1Title": "Elige un campo",
-      "step1": "Cada campo se dibuja a partir de su perímetro documentado y de los barracones, ruinas, vías férreas y torres de vigilancia registrados en OpenStreetMap.",
-      "step2Title": "Colócalo sobre un lugar conocido",
-      "step2": "Busca una población o una dirección, usa tu ubicación o mueve el contorno a mano. Se vuelve a dibujar a su tamaño real allí donde se coloque, sin la distorsión de la proyección del mapa.",
-      "step3Title": "Lee sobre cada capa",
-      "step3": "Las estructuras se pueden mostrar u ocultar. El botón <span class=\"info-inline\" aria-hidden=\"true\">i</span> junto a cada capa explica qué era y qué ocurrió allí."
-    },
+    "actualLocation": "Ver el campo en su lugar original",
+    "figureCaption": "Auschwitz II–Birkenau, según el contorno cartografiado hoy: {area} km².",
     "camps": {
-      "title": "Los campos del mapa",
-      "intro": "Los contornos siguientes están dibujados a la misma escala. Selecciona un campo para verlo en el mapa.",
-      "fineprint": "Los contornos siguen lo que está cartografiado hoy. Cuando el perímetro original no se conserva, el contorno es el recinto del memorial, que puede ser menor de lo que fue el campo. La página de cada campo indica de cuál se trata.",
-      "pitches": "{n} campos de fútbol",
-      "walk": "{n} min a pie alrededor",
-      "cta": "Ver en el mapa",
-      "error": "No se ha podido cargar la lista de campos."
+      "title": "Los campos, dibujados a la misma escala",
+      "link": "Lista de campos"
     },
     "numbers": {
-      "title": "La escala en cifras",
-      "intro": "Junto a la huella de los campos, algunas cifras documentadas puestas al lado de cosas que conoces: tu ciudad y un período de tiempo.",
-      "cityStat": "7,5×",
-      "city": "Seis millones de judíos fueron asesinados: siete veces y media toda la población de Valencia. Compara con tu propia ciudad.",
-      "cityCta": "Comparar con tu ciudad",
-      "timeStat": "208 días",
-      "time": "Para leer en voz alta seis millones de nombres, a tres segundos cada uno, sin parar ni de día ni de noche.",
-      "timeCta": "Un nombre tras otro"
-    },
-    "layers": {
-      "title": "Qué muestran las capas",
-      "intro": "Los elementos de cada campo se agrupan en los mismos tipos de capas. En el mapa, cada capa incluye además una nota sobre su función en ese campo concreto."
+      "text": "Cifras documentadas junto a la población de una ciudad, un período de tiempo y la superficie de cada campo.",
+      "link": "Ver las cifras"
     },
     "about": {
-      "title": "Propósito",
-      "purpose": "Una cifra como 1,69 km², o 236 campos de fútbol, es fácil de leer pero difícil de imaginar. Ver el contorno de un campo sobre calles conocidas puede ayudar a comprender su tamaño y la magnitud de los crímenes cometidos en él. El proyecto está pensado para la educación y el recuerdo, por ejemplo en las aulas y como preparación para la visita a un memorial.",
-      "scope": "La escala no puede describir la pérdida humana. Este mapa es una comparación espacial con fines educativos y no puede representar las vidas, el sufrimiento y las historias de las personas perseguidas y asesinadas por la Alemania nazi. Para conocer la historia de cada lugar, consulta los memoriales y museos enlazados en cada campo.",
-      "dataTitle": "Datos y método",
-      "data": "Geometría © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">colaboradores de OpenStreetMap</a>, ODbL. Cada forma se guarda en metros desde el centro del campo y se vuelve a proyectar alrededor del lugar donde la coloques, la misma idea que <a href=\"https://thetruesize.com\" target=\"_blank\" rel=\"noopener\">thetruesize.com</a> aplica a los países. Las cifras de víctimas proceden de los memoriales y del Museo Memorial del Holocausto de los Estados Unidos, enumerados en cada campo. El código es abierto y está en <a href=\"https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
-      "creditsTitle": "Créditos",
-      "credits": "Desarrollado por el <a href=\"https://valencia-hub-global-shapers.github.io/?lang=es\" target=\"_blank\" rel=\"noopener\">Hub Valencia</a> en colaboración con el Hub Cracovia, ambos parte de la <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a> del Foro Económico Mundial."
+      "text": "Por qué se hizo, cómo se dibujaron los contornos, qué dejan fuera y de dónde proceden las cifras.",
+      "link": "Propósito, método y fuentes"
     }
+  },
+  "plan": {
+    "label": "Plano de {camp}",
+    "scale": "La barra mide {bar} metros. El rectángulo blanco de al lado es un campo de fútbol."
+  },
+  "camps": {
+    "title": "Campos | Size of Pain",
+    "description": "Los campos nazis de este sitio, con sus contornos a la misma escala, lugares, años, superficies y número de víctimas.",
+    "intro": "Todos estos campos estuvieron a cargo de la Alemania nazi, muchos de ellos en países que ocupó. La lista no es completa. Los contornos están dibujados a la misma escala, a partir de lo que está cartografiado hoy. Cuando el perímetro original no se conserva, el contorno es el del recinto del memorial. La página de cada campo indica de cuál se trata.",
+    "groups": {
+      "killing": "Campos de exterminio",
+      "mixed": "Campos de concentración y exterminio",
+      "concentration": "Campos de concentración",
+      "transit": "Campo de tránsito"
+    },
+    "columns": {
+      "outline": "Contorno",
+      "camp": "Campo",
+      "place": "Lugar actual",
+      "years": "Años",
+      "area": "Superficie",
+      "victims": "Víctimas"
+    },
+    "error": "No se ha podido cargar la lista de campos."
+  },
+  "camp": {
+    "title": "Campo | Size of Pain",
+    "description": "El plano, la superficie, la historia y las fuentes de uno de los campos nazis.",
+    "all": "Todos los campos",
+    "siteToday": "Lugar actual: {place}",
+    "place": "Colocar sobre una población que conoces",
+    "actual": "Verlo en su lugar original",
+    "minutes": "{n} minutos",
+    "plan": "Qué muestra el plano",
+    "sources": "Fuentes",
+    "error": "No se ha podido cargar este campo."
   },
   "map": {
     "description": "Coloca la huella documentada de un campo nazi de concentración o exterminio sobre cualquier ciudad para comprender su escala física.",
@@ -160,28 +161,16 @@
     }
   },
   "numbers": {
-    "description": "La escala del Holocausto en comparaciones que puedes imaginar: las víctimas frente a la población de tu ciudad, el tiempo que llevaría leer todos los nombres y más.",
     "title": "En cifras | Size of Pain",
-    "kicker": "Size of Pain · En cifras",
-    "heading": "La escala, en términos que puedes imaginar",
-    "lede": "Las cifras en millones son difíciles de abarcar. Cada una de estas comparaciones pone un número documentado junto a algo conocido: tu propia ciudad, un período de tiempo, un horario de trenes.",
-    "notice": "Cada número representa a personas concretas, cada una con un nombre, una familia y una vida. Las comparaciones son una ayuda para comprender, nunca una medida de la pérdida. Las fuentes figuran al pie de cada sección.",
-    "index": {
-      "label": "Comparaciones de esta página",
-      "city": "<span>01</span> Tu ciudad",
-      "time": "<span>02</span> Un nombre tras otro",
-      "trains": "<span>03</span> Los trenes",
-      "camps": "<span>04</span> Tamaño y número de víctimas"
-    },
+    "description": "La escala del Holocausto en comparaciones que puedes imaginar: las víctimas frente a la población de tu ciudad, el tiempo que llevaría leer todos los nombres y más.",
+    "intro": "Las cifras en millones son difíciles de abarcar. Cada página pone un número documentado junto a algo conocido e indica sus fuentes. Cada número representa a personas concretas, cada una con un nombre, una familia y una vida.",
     "city": {
-      "title": "Si fuera tu ciudad",
+      "title": "La población de una ciudad",
       "intro": "Elige una cifra y una ciudad. Los cuadrados muestran el número de víctimas en relación con todas las personas que viven allí hoy.",
       "figure": "Cifra",
       "city": "Ciudad o pueblo",
-      "placeholder": "Busca una ciudad",
       "submit": "Comparar",
       "population": "Población",
-      "populationPlaceholder": "p. ej., 800.000",
       "examples": "Ciudades de ejemplo",
       "source": "Fuente: <span id=\"citySource\"></span>. Las poblaciones de las ciudades son aproximadas; las que se buscan proceden de OpenStreetMap y pueden estar desactualizadas. Puedes corregir el número a mano.",
       "byCamp": "Por campo",
@@ -190,7 +179,7 @@
       "people": "{n} personas",
       "peopleMillions": "{n} de personas",
       "same": "{people}. Tantas como toda la población {ofCity}.",
-      "times": "{people}. Es {times} veces toda la población {ofCity}.",
+      "times": "{people}: {times} veces la población {ofCity}.",
       "share": "{people}: el {percent} % de la población {ofCity}.",
       "oneIn": "Una de cada {n} personas que viven allí.",
       "squares": "Cada cuadrado es toda la población {ofCity}.",
@@ -204,50 +193,65 @@
       "notFound": "No se ha encontrado el lugar. Prueba con otra grafía o escribe una población.",
       "noPopulation": "No consta la población {ofCity}. Escríbela en la casilla Población.",
       "lookupFailed": "No se ha podido consultar la población. Escríbela en la casilla Población.",
-      "yourTown": "tu ciudad"
+      "yourTown": "tu ciudad",
+      "docTitle": "La población de una ciudad | Size of Pain",
+      "summary": "El número de víctimas junto al número de personas que viven hoy en una ciudad.",
+      "map": "Ver un campo sobre esta ciudad"
     },
     "time": {
-      "title": "Un nombre tras otro",
-      "intro": "Seis millones es un número. Decir cada nombre en voz alta lleva tiempo.",
-      "source": "Calculado a partir de la cifra de unos seis millones de víctimas judías (<a href=\"https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution\" target=\"_blank\" rel=\"noopener\">USHMM</a>). La <a href=\"https://collections.yadvashem.org/en/names\" target=\"_blank\" rel=\"noopener\">base de datos de nombres</a> de Yad Vashem ha recuperado la mayoría de los nombres, pero más de un millón de víctimas siguen sin nombre.",
-      "readDays": "{n} días",
-      "readText": "para leer en voz alta seis millones de nombres, a {seconds} segundos cada uno, sin parar ni de día ni de noche. Casi siete meses.",
-      "readStrip": "{n} de los 365 días de un año",
-      "silenceYears": "{n} años",
-      "silenceText": "para guardar un minuto de silencio por cada víctima, una tras otra.",
-      "silenceStrip": "{years}, representados en barras de un año cada una"
+      "docTitle": "El tiempo para leer los nombres | Size of Pain",
+      "title": "El tiempo para leer los nombres",
+      "summary": "Cuánto se tardaría en leer en voz alta seis millones de nombres, uno tras otro.",
+      "read": "Leer en voz alta seis millones de nombres, a {seconds} segundos cada uno, sin parar ni de día ni de noche, llevaría {n} días: casi siete meses.",
+      "readLegend": "Los cuadrados son los días de un año.",
+      "silence": "Guardar un minuto de silencio por cada víctima, una tras otra, llevaría {n} años.",
+      "silenceLegend": "Cada barra es un año.",
+      "source": "Calculado a partir de la cifra de unos seis millones de víctimas judías (<a href=\"https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution\" target=\"_blank\" rel=\"noopener\">USHMM</a>). La <a href=\"https://collections.yadvashem.org/en/names\" target=\"_blank\" rel=\"noopener\">base de datos de nombres</a> de Yad Vashem ha recuperado la mayoría de los nombres, pero más de un millón de víctimas siguen sin nombre."
     },
     "trains": {
-      "title": "Los trenes",
-      "intro": "En la primavera de 1944, con la guerra ya perdida, la deportación de los judíos de Hungría se llevó a cabo más deprisa que ninguna otra.",
-      "people": "personas deportadas",
-      "days": "días",
-      "trains": "trenes",
-      "perDay": "personas al día, de media",
+      "docTitle": "Las deportaciones desde Hungría, 1944 | Size of Pain",
+      "title": "Las deportaciones desde Hungría, 1944",
+      "summary": "El número de personas deportadas en ocho semanas y los trenes que las llevaron.",
+      "intro": "En la primavera de 1944, cuando Alemania estaba perdiendo la guerra, los judíos de Hungría fueron deportados con extrema rapidez.",
+      "sentence": "Cada día, durante ocho semanas, una media de unas {perDay} personas, la población de un pueblo, fue obligada a subir a los trenes, alrededor de {perTrain} en cada tren. La mayoría fueron asesinadas al llegar a Auschwitz.",
       "legend": "Cada marca es un día entre el 15 de mayo y el 9 de julio de 1944.",
-      "strip": "{n} días",
-      "sentence": "Cada día, durante ocho semanas, una media de unas {perDay} personas, la población de un pueblo, fue obligada a subir a los trenes, alrededor de {perTrain} en cada tren. La mayoría fueron asesinadas al llegar a Auschwitz."
+      "people": "Personas deportadas",
+      "days": "Días",
+      "trains": "Trenes",
+      "perDay": "Personas al día, de media",
+      "about": "unas {n}",
+      "atLeast": "al menos {n}"
     },
     "camps": {
-      "title": "Tamaño y número de víctimas",
+      "docTitle": "Superficie y número de víctimas | Size of Pain",
+      "title": "Superficie y número de víctimas",
+      "summary": "Qué dice, y qué no dice, el tamaño de un campo sobre las personas asesinadas en él.",
       "intro": "El tamaño de un campo dice poco sobre cuántas personas fueron asesinadas en él. Los campos construidos solo para matar eran pequeños, porque no se mantenía con vida a casi nadie.",
       "note": "Barras: víctimas, con la cifra más baja cuando las fuentes dan un intervalo. Superficie: el contorno dibujado en el mapa, que en algunos campos es el recinto actual del memorial y no el campo histórico. Auschwitz aparece una sola vez, con la superficie de Birkenau; no se incluyen los campos sin una cifra única documentada.",
-      "source": "Fuentes: los memoriales y el Museo Memorial del Holocausto de los Estados Unidos, enumerados para cada campo en las <a href=\"index.html#camps\">páginas de los campos</a>.",
       "camp": "Campo",
       "victims": "Víctimas",
-      "area": "Superficie",
-      "rowTitle": "{victims}. Superficie del contorno: {area} km², unos {pitches} campos de fútbol.",
       "legendKilling": "Campos construidos solo para matar",
       "legendOther": "Campos de concentración, algunos con cámaras de gas",
-      "callout": "En Bełżec, al menos {victims} personas fueron asesinadas en un terreno que hoy ocupa {area} km², unos {pitches} campos de fútbol. Solo el contorno de Birkenau es unas {times} veces mayor."
-    },
-    "cta": {
-      "title": "Ver la huella",
-      "text": "Coloca un campo a su tamaño real sobre la ciudad que acabas de comparar.",
-      "button": "Abrir el mapa"
+      "source": "Fuentes: los memoriales y el Museo Memorial del Holocausto de los Estados Unidos, enumerados para cada campo en las <a href=\"camps.html\">páginas de los campos</a>.",
+      "area": "Superficie",
+      "callout": "En Bełżec, al menos {victims} personas fueron asesinadas en un terreno que hoy ocupa {area} km²."
     },
     "sources": "Fuentes:",
     "loadError": "No se han podido cargar los datos de esta página."
+  },
+  "about": {
+    "title": "Sobre este proyecto | Size of Pain",
+    "description": "Por qué se hizo Size of Pain, cómo se dibujaron los contornos, qué dejan fuera y de dónde proceden las cifras.",
+    "heading": "Sobre este proyecto",
+    "purposeTitle": "Propósito",
+    "purpose": "Una cifra como 1,69 km², o 236 campos de fútbol, es fácil de leer pero difícil de imaginar. Ver el contorno de un campo sobre calles conocidas puede ayudar a comprender su tamaño y la magnitud de los crímenes cometidos en él. El proyecto está pensado para la educación y el recuerdo, por ejemplo en las aulas y como preparación para la visita a un memorial.",
+    "scopeTitle": "Lo que un contorno deja fuera",
+    "scope": "La escala no puede describir la pérdida humana. Este mapa es una comparación espacial con fines educativos y no puede representar las vidas, el sufrimiento y las historias de las personas perseguidas y asesinadas por la Alemania nazi. Para conocer la historia de cada lugar, consulta los memoriales y museos enlazados en cada campo.",
+    "dataTitle": "Datos y método",
+    "data": "Geometría © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">colaboradores de OpenStreetMap</a>, ODbL. Cada forma se guarda en metros desde el centro del campo y se vuelve a proyectar alrededor del lugar donde la coloques, la misma idea que <a href=\"https://thetruesize.com\" target=\"_blank\" rel=\"noopener\">thetruesize.com</a> aplica a los países. Las cifras de víctimas proceden de los memoriales y del Museo Memorial del Holocausto de los Estados Unidos, enumerados en cada campo. El código es abierto y está en <a href=\"https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
+    "fineprint": "Los contornos siguen lo que está cartografiado hoy. Cuando el perímetro original no se conserva, el contorno es el recinto del memorial, que puede ser menor de lo que fue el campo. La página de cada campo indica de cuál se trata.",
+    "creditsTitle": "Créditos",
+    "credits": "Desarrollado por el <a href=\"https://valencia-hub-global-shapers.github.io/?lang=es\" target=\"_blank\" rel=\"noopener\">Hub Valencia</a> en colaboración con el Hub Cracovia, ambos parte de la <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a> del Foro Económico Mundial."
   },
   "figures": {
     "jews": {

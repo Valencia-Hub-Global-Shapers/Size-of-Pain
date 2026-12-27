@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta data-i18n-attr="content:numbers.trains.summary" name="description" content="The number of people deported in eight weeks, and the trains that carried them.">
+<meta name="theme-color" content="#f0f2f1">
+<title data-i18n="numbers.trains.docTitle">The deportations from Hungary, 1944 | Size of Pain</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/site.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">Size of Pain</a>
+  <nav data-i18n-attr="aria-label:nav.pages" aria-label="Pages">
+    <a data-i18n="nav.camps" href="camps.html">Camps</a>
+    <a data-i18n="nav.numbers" href="numbers.html" aria-current="page">In numbers</a>
+    <a data-i18n="nav.about" href="about.html">About</a>
+    <a data-i18n="nav.map" href="map.html">Map</a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:common.language">
+    <button type="button" data-lang="es" lang="es" title="Español" aria-label="Español">ES</button>
+    <button type="button" data-lang="en" lang="en" title="English" aria-label="English">EN</button>
+    <button type="button" data-lang="val" lang="ca-valencia" title="Valencià" aria-label="Valencià">VAL</button>
+    <button type="button" data-lang="pl" lang="pl" title="Polski" aria-label="Polski">PL</button>
+  </div>
+</header>
+
+<main>
+  <p class="back"><a data-i18n="nav.numbers" href="numbers.html">In numbers</a></p>
+  <h1 data-i18n="numbers.trains.title">The deportations from Hungary, 1944</h1>
+  <p data-i18n="numbers.trains.intro" class="measure">In the spring of 1944, when Germany was losing the war, the Jews of Hungary were deported with extreme speed.</p>
+  <section class="block">
+    <p id="trainSentence" class="statement"></p>
+    <div id="dayStrip" class="weeks" aria-hidden="true"></div>
+    <p data-i18n="numbers.trains.legend" class="small">Each mark is one day between 15 May and 9 July 1944.</p>
+    <dl class="facts measure">
+      <div><dt data-i18n="numbers.trains.people">People deported</dt><dd id="trainPeople"></dd></div>
+      <div><dt data-i18n="numbers.trains.days">Days</dt><dd id="trainDays"></dd></div>
+      <div><dt data-i18n="numbers.trains.trains">Trains</dt><dd id="trainCount"></dd></div>
+      <div><dt data-i18n="numbers.trains.perDay">People a day, on average</dt><dd id="trainPerDay"></dd></div>
+    </dl>
+  </section>
+  <p id="trainSources" class="small measure"></p>
+</main>
+
+<footer class="site-footer">
+  <p data-i18n="common.footer">Size of Pain · Valencia Hub, Global Shapers Community · Map data © OpenStreetMap contributors</p>
+</footer>
+
+<script type="module" src="src/hungaryPage.js"></script>
+</body>
+</html>
