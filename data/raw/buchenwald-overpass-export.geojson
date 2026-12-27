@@ -2608,9 +2608,8 @@
   {
    "type": "Feature",
    "properties": {
-    "building": "yes",
-    "building:material": "concrete",
-    "height": "4.5",
+    "building": "construction",
+    "fixme": "bis 2028 wegen Neubau geschlossen.",
     "name": "Ausstellung zur Geschichte des sowjetischen Speziallagers Nr. 2",
     "name:en": "Permanent Exhibition on the History of Soviet Special Camp No. 2",
     "name:es": "La exposición permanente sobre la historia del Campo especial soviético número 2. (1945–1950)",
@@ -2618,10 +2617,9 @@
     "name:it": "La mostra permanente sulla storia del campo sovietico speciale n°2",
     "name:nl": "Permanente tentoonstelling over de geschiedenis van het Sovjetrussische speciale kamp 2",
     "name:ru": "Выставка «Советский специальный лагерь № 2, 1945–1950 гг.»",
-    "note": "height estimated",
-    "roof:material": "grass",
-    "roof:shape": "flat",
+    "opening_hours": "closed",
     "tourism": "museum",
+    "website": "https://www.buchenwald.de/geschichte/online-ausstellungen/specialcamp2",
     "wheelchair": "yes",
     "@id": "way/287270301"
    },
@@ -4343,43 +4341,45 @@
     "@id": "way/583652626"
    },
    "geometry": {
-    "type": "LineString",
+    "type": "Polygon",
     "coordinates": [
      [
-      11.2489256,
-      51.0263082
-     ],
-     [
-      11.2498993,
-      51.0257418
-     ],
-     [
-      11.2495578,
-      51.0254989
-     ],
-     [
-      11.2494826,
-      51.0253761
-     ],
-     [
-      11.2493794,
-      51.0253076
-     ],
-     [
-      11.2492997,
-      51.0252547
-     ],
-     [
-      11.2481878,
-      51.0256152
-     ],
-     [
-      11.2480373,
-      51.0261496
-     ],
-     [
-      11.2489256,
-      51.0263082
+      [
+       11.2489256,
+       51.0263082
+      ],
+      [
+       11.2498993,
+       51.0257418
+      ],
+      [
+       11.2495578,
+       51.0254989
+      ],
+      [
+       11.2494826,
+       51.0253761
+      ],
+      [
+       11.2493794,
+       51.0253076
+      ],
+      [
+       11.2492997,
+       51.0252547
+      ],
+      [
+       11.2481878,
+       51.0256152
+      ],
+      [
+       11.2480373,
+       51.0261496
+      ],
+      [
+       11.2489256,
+       51.0263082
+      ]
      ]
     ]
    }
@@ -6298,6 +6298,7 @@
     "name": "Bahnhof Buchenwald",
     "name:en": "Buchenwald railway station",
     "name:fr": "Gare de Buchenwald",
+    "wikimedia_commons": "Category:Bahnhof_Buchenwald",
     "@id": "way/1303530563"
    },
    "geometry": {

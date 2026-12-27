@@ -966,6 +966,54 @@
   {
    "type": "Feature",
    "properties": {
+    "man_made": "embankment",
+    "@id": "way/1580782476"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      22.050095,
+      52.6306286
+     ],
+     [
+      22.0500712,
+      52.6309762
+     ],
+     [
+      22.0500284,
+      52.6320178
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "man_made": "embankment",
+    "@id": "way/1580782477"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      22.0502019,
+      52.6320235
+     ],
+     [
+      22.0502376,
+      52.6309719
+     ],
+     [
+      22.0502424,
+      52.6306646
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "historic": "memorial",
     "image": "http://commons.wikimedia.org/wiki/File:Treblinka_Memorial_05.jpg",
     "name": "Symboliczny cmentarz stworzony z 17,000 kamieni.",

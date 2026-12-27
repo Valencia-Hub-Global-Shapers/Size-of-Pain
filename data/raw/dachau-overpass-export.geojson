@@ -1268,10 +1268,12 @@
     "museum": "history",
     "name": "Ehemaliges Wirtschaftsgebäude",
     "opening_hours": "Mo-Su 09:00-17:00",
+    "roof:shape": "gabled",
     "toilets:wheelchair": "yes",
     "tourism": "museum",
     "wheelchair": "yes",
     "wikidata": "Q1236532",
+    "wikimedia_commons": "File:Dachau-WM.jpg",
     "wikipedia": "de:Wirtschaftsgebäude des KZ Dachau",
     "@id": "way/124057103"
    },
@@ -2088,6 +2090,10 @@
       48.268202
      ],
      [
+      11.4692736,
+      48.2682475
+     ],
+     [
       11.469431,
       48.2682644
      ]
@@ -2185,6 +2191,10 @@
      [
       11.4686562,
       48.2681814
+     ],
+     [
+      11.4682672,
+      48.2681407
      ],
      [
       11.4681032,
@@ -2328,6 +2338,10 @@
      [
       11.4696291,
       48.2682438
+     ],
+     [
+      11.4696434,
+      48.2681778
      ],
      [
       11.4696483,
