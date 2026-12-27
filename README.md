@@ -80,7 +80,9 @@ map.html               the map itself
 i18n/                  the texts in English, Spanish, Valencian and Polish
 assets/                logo (original and dark-background version) and favicon
 src/
+  base.css              fonts and how a page first appears, for every page
   site.css              styling of every page except the map
+  json.js               loads the JSON files, with a copy kept for the visit
   home.js, campsPage.js, campPage.js, cityPage.js, namesPage.js,
   hungaryPage.js, campChartPage.js
                         one script per page
@@ -100,6 +102,7 @@ src/
 data/
   camps.json            the list of camps: names, history, sources, per-layer text
   <camp>.geojson        one true-size dataset per camp (generated)
+  outlines.json         the boundary and stats of every camp (generated)
   raw/                  filtered OpenStreetMap exports the datasets are built from
 scripts/
   camp_sources.json     per camp: approximate centre and OSM boundary id(s)
@@ -134,6 +137,14 @@ other languages, with Valencia.
 After any change of text, run `python3 scripts/check_i18n.py`. It reports
 missing translations and any figure or link that differs between
 languages.
+
+### First appearance of a page
+
+Every page starts hidden (`class="loading"` on `<html>`) and its script
+shows it with `showPage()` once it is written in the reader's language.
+The dictionaries are kept for the visit, so later pages appear at once. A
+new page needs the same class, `base.css` and a call to `showPage()`.
+Text must never be visible in English first and in another language after.
 
 ### Map page URLs
 
@@ -220,6 +231,10 @@ map only shows kinds a camp actually has.
 5. **Translate it.** Add the same texts to each `i18n/camps.<lang>.json`
    and run `python3 scripts/check_i18n.py`.
 
+6. **Rebuild the outlines.** `python3 scripts/build_data.py --outlines`
+   collects the outline of every camp in `data/outlines.json`, which the
+   main page, the list of camps and the chart read.
+
 Nothing else needs to change: every page reads the
 camp list from `data/camps.json`.
 
@@ -239,4 +254,5 @@ camp list from `data/camps.json`.
 
 Code in this repository is MIT-licensed (see `LICENSE`). The map data
 under `data/` is derived from OpenStreetMap and remains under ODbL —
-see the attribution section above.
+see the attribution section above. The fonts in `assets/fonts/`, Fraunces
+and Inter, are under the SIL Open Font License (see the files beside them).

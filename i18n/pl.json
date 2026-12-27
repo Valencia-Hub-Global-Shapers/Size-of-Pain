@@ -54,14 +54,6 @@
       "concentration": "Obozy koncentracyjne",
       "transit": "Obóz przejściowy"
     },
-    "columns": {
-      "outline": "Obrys",
-      "camp": "Obóz",
-      "place": "Miejsce dziś",
-      "years": "Lata",
-      "area": "Powierzchnia",
-      "victims": "Ofiary"
-    },
     "error": "Nie udało się wczytać listy obozów."
   },
   "camp": {

@@ -16,6 +16,9 @@ Usage:
     # Build every camp in scripts/camp_sources.json that has a raw export
     python3 scripts/build_data.py --all
 
+    # Rebuild data/outlines.json only, after adding a camp to camps.json
+    python3 scripts/build_data.py --outlines
+
     # Explicit paths (boundary ids default to the camp's sources entry)
     python3 scripts/build_data.py \\
         data/raw/overpass-export.geojson data/birkenau.geojson \\
@@ -299,6 +302,29 @@ def as_list(value):
     return [value] if isinstance(value, str) else list(value)
 
 
+def write_outlines():
+    """Collect the boundary and stats of every camp in one small file.
+
+    The pages that show all the camps read it instead of every dataset.
+    """
+    with open('data/camps.json', encoding='utf-8') as f:
+        camps = json.load(f)['camps']
+    outlines = {}
+    for camp in camps:
+        if not os.path.exists(camp['data']):
+            continue
+        with open(camp['data'], encoding='utf-8') as f:
+            data = json.load(f)
+        outlines[camp['id']] = {
+            'stats': data['stats'],
+            'features': [f for f in data['features'] if f['k'] == 'boundary'],
+        }
+    with open('data/outlines.json', 'w', encoding='utf-8') as f:
+        json.dump(outlines, f, ensure_ascii=False, separators=(',', ':'))
+        f.write('\n')
+    print(f'data/outlines.json: {len(outlines)} camps')
+
+
 def main():
     ap = argparse.ArgumentParser(
         description=__doc__,
@@ -311,6 +337,11 @@ def main():
         nargs='+',
         help='OSM id(s) of the boundary, e.g. way/53908378',
     )
+    ap.add_argument(
+        '--outlines',
+        action='store_true',
+        help='only rebuild data/outlines.json, after editing data/camps.json',
+    )
     ap.add_argument('--camp', help='camp id from scripts/camp_sources.json')
     ap.add_argument(
         '--all',
@@ -318,6 +349,10 @@ def main():
         help='build every camp that has a raw export',
     )
     args = ap.parse_args()
+
+    if args.outlines:
+        write_outlines()
+        return
 
     with open(SOURCES, encoding='utf-8') as f:
         sources = json.load(f)
@@ -338,6 +373,7 @@ def main():
             build(
                 src, f'data/{camp_id}.geojson', set(as_list(cfg['boundary']))
             )
+        write_outlines()
         return
 
     if not (args.src and args.dst and args.boundary):

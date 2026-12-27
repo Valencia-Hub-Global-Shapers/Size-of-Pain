@@ -54,14 +54,6 @@
       "concentration": "Campos de concentración",
       "transit": "Campo de tránsito"
     },
-    "columns": {
-      "outline": "Contorno",
-      "camp": "Campo",
-      "place": "Lugar actual",
-      "years": "Años",
-      "area": "Superficie",
-      "victims": "Víctimas"
-    },
     "error": "No se ha podido cargar la lista de campos."
   },
   "camp": {

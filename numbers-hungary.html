@@ -1,21 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="loading">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta data-i18n-attr="content:numbers.trains.summary" name="description" content="The number of people deported in eight weeks, and the trains that carried them.">
-<meta name="theme-color" content="#f0f2f1">
+<meta name="theme-color" content="#15130f">
 <title data-i18n="numbers.trains.docTitle">The deportations from Hungary, 1944 | Size of Pain</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="src/base.css">
 <link rel="stylesheet" href="src/site.css">
+<link rel="modulepreload" href="src/dom.js">
+<link rel="modulepreload" href="src/figures.js">
+<link rel="modulepreload" href="src/i18n.js">
+<link rel="modulepreload" href="src/json.js">
+<link rel="modulepreload" href="src/storage.js">
+<script type="module" src="src/hungaryPage.js" blocking="render"></script>
+<script type="speculationrules">
+{"prerender": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"selector_matches": "[href^='map.html']"}}]}, "eagerness": "moderate"}]}
+</script>
 </head>
 <body>
 
 <header class="site-header">
-  <a class="brand" href="index.html">Size of Pain</a>
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">Size of Pain</span>
+  </a>
   <nav data-i18n-attr="aria-label:nav.pages" aria-label="Pages">
     <a data-i18n="nav.camps" href="camps.html">Camps</a>
     <a data-i18n="nav.numbers" href="numbers.html" aria-current="page">In numbers</a>
@@ -32,26 +44,28 @@
 
 <main>
   <p class="back"><a data-i18n="nav.numbers" href="numbers.html">In numbers</a></p>
-  <h1 data-i18n="numbers.trains.title">The deportations from Hungary, 1944</h1>
-  <p data-i18n="numbers.trains.intro" class="measure">In the spring of 1944, when Germany was losing the war, the Jews of Hungary were deported with extreme speed.</p>
-  <section class="block">
+  <div class="page-head">
+    <h1 data-i18n="numbers.trains.title">The deportations from Hungary, 1944</h1>
+    <p data-i18n="numbers.trains.intro" class="lede">In the spring of 1944, when Germany was losing the war, the Jews of Hungary were deported with extreme speed.</p>
+  </div>
+  <section class="panel stack">
     <p id="trainSentence" class="statement"></p>
     <div id="dayStrip" class="weeks" aria-hidden="true"></div>
     <p data-i18n="numbers.trains.legend" class="small">Each mark is one day between 15 May and 9 July 1944.</p>
-    <dl class="facts measure">
+    <dl class="facts">
       <div><dt data-i18n="numbers.trains.people">People deported</dt><dd id="trainPeople"></dd></div>
       <div><dt data-i18n="numbers.trains.days">Days</dt><dd id="trainDays"></dd></div>
       <div><dt data-i18n="numbers.trains.trains">Trains</dt><dd id="trainCount"></dd></div>
       <div><dt data-i18n="numbers.trains.perDay">People a day, on average</dt><dd id="trainPerDay"></dd></div>
     </dl>
   </section>
-  <p id="trainSources" class="small measure"></p>
+  <p id="trainSources" class="small"></p>
 </main>
 
 <footer class="site-footer">
+  <img src="assets/valencia-hub-logo-dark.png" width="58" height="50" alt="">
   <p data-i18n="common.footer">Size of Pain · Valencia Hub, Global Shapers Community · Map data © OpenStreetMap contributors</p>
 </footer>
 
-<script type="module" src="src/hungaryPage.js"></script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 
 import { $, el } from './dom.js';
 import { TIME } from './figures.js';
-import { formatNumber, initI18n, onLanguageChange, t } from './i18n.js';
+import { formatNumber, initI18n, onLanguageChange, showPage, t } from './i18n.js';
 
 const DAYS = (TIME.victims * TIME.secondsPerName) / 86400;
 const YEARS = TIME.victims / (60 * 24 * 365.25);
@@ -35,4 +35,4 @@ async function main() {
   onLanguageChange(renderTexts);
 }
 
-main().catch((err) => console.error(err));
+main().catch((err) => console.error(err)).finally(showPage);

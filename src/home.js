@@ -1,15 +1,15 @@
 // home.js - the main page: the camp list of the form, the example towns,
 // the plan of Birkenau and every camp's outline at the same scale.
 
-import { loadCamp, loadManifest } from './camps.js';
+import { loadCamp, loadOutlines } from './camps.js';
 import { $, el } from './dom.js';
 import {
-  formatNumber, homeCity, initI18n, onLanguageChange, pageUrl, t, translateCamp,
+  formatNumber, homeCity, initI18n, onLanguageChange, pageUrl, showPage, t, translateCamp,
 } from './i18n.js';
-import { createOutline, drawPlan, widest } from './plan.js';
+import { createOutline, drawPlan, longestSide } from './plan.js';
 
 const EXAMPLE_CITIES = ['valencia', 'krakow'];
-const OUTLINE_WIDTH = 94; // pixels, for the widest camp
+const OUTLINE_SIZE = 88; // pixels, for the longest side of any camp
 
 function mapUrl(params) {
   return pageUrl(`map.html?${new URLSearchParams(params)}`);
@@ -26,11 +26,11 @@ function updateLinks() {
   }));
 }
 
-function renderCampSelect(camps) {
+function renderCampSelect(entries) {
   const select = $('campSelect');
   const selected = select.value;
   select.replaceChildren(
-    ...camps.map((c) => el('option', { value: c.id }, translateCamp(c).name))
+    ...entries.map(({ camp }) => el('option', { value: camp.id }, translateCamp(camp).name))
   );
   select.value = selected;
 }
@@ -42,7 +42,7 @@ function renderPlan(data) {
 }
 
 function renderOutlines(entries) {
-  const scale = OUTLINE_WIDTH / widest(entries.map(({ data }) => data));
+  const scale = OUTLINE_SIZE / longestSide(entries.map(({ data }) => data));
   $('outlines').replaceChildren(...entries.map(({ camp, data }) => {
     const item = el('li');
     const link = el('a', { href: pageUrl(`camp.html?camp=${encodeURIComponent(camp.id)}`) });
@@ -56,35 +56,27 @@ async function main() {
   await initI18n();
   $('campSelect').addEventListener('change', updateLinks);
 
-  const { camps } = await loadManifest();
-  let entries = [];
+  const entries = await loadOutlines();
+  const { camp: birkenau } = entries.find(({ camp }) => camp.id === 'birkenau');
+  const plan = await loadCamp(birkenau);
 
   function render() {
-    renderCampSelect(camps);
+    renderCampSelect(entries);
     updateLinks();
-    if (!entries.length) return;
-    const birkenau = entries.find(({ camp }) => camp.id === 'birkenau');
-    if (birkenau) renderPlan(birkenau.data);
+    renderPlan(plan);
     renderOutlines(entries);
   }
-
-  // The form works before the outlines have loaded.
-  renderCampSelect(camps);
+  render();
   // The page of a camp links here with that camp chosen.
   const wanted = new URLSearchParams(location.search).get('camp');
-  if (camps.some((c) => c.id === wanted)) $('campSelect').value = wanted;
-  render();
+  if (entries.some(({ camp }) => camp.id === wanted)) {
+    $('campSelect').value = wanted;
+    updateLinks();
+  }
   onLanguageChange(render);
-
-  const datasets = await Promise.all(camps.map((c) => loadCamp(c).catch(() => null)));
-  entries = camps
-    .map((camp, i) => ({ camp, data: datasets[i] }))
-    .filter(({ data }) => data);
-  if (!entries.length) throw new Error('No camp outlines could be loaded');
-  render();
 }
 
 main().catch((err) => {
   console.error(err);
-  $('outlines').replaceChildren(el('li', { class: 'error' }, t('camps.error')));
-});
+  $('outlines').replaceChildren(el('li', {}, t('camps.error')));
+}).finally(showPage);

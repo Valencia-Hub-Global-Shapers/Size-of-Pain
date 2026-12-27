@@ -185,7 +185,7 @@ a { color: var(--accent-hover); }
 #mapActions {
   position: absolute;
   right: var(--gutter);
-  bottom: 40px;
+  bottom: calc(var(--gutter) + 36px);
   z-index: 400;
   display: flex;
   flex-direction: column;

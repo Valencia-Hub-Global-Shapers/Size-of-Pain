@@ -1,9 +1,9 @@
 // campPage.js - the page of one camp: camp.html?camp=<id>.
 
-import { loadCamp, loadManifest } from './camps.js';
+import { loadCamp, loadOutlines } from './camps.js';
 import { $, el, sourceLink } from './dom.js';
 import {
-  formatNumber, initI18n, onLanguageChange, pageUrl, t, translateCamp,
+  formatNumber, initI18n, onLanguageChange, pageUrl, showPage, t, translateCamp,
 } from './i18n.js';
 import { LAYER_ORDER } from './layers.js';
 import { createSwatch, drawPlan } from './plan.js';
@@ -31,7 +31,7 @@ function render(camp, data) {
   const { stats } = data;
   document.title = `${c.name} | Size of Pain`;
   $('campName').textContent = c.name;
-  $('campType').textContent = `${c.type}, ${c.years}`;
+  $('campType').replaceChildren(`${c.type}, `, el('span', { class: 'nowrap' }, c.years));
   $('campPlace').textContent = t('camp.siteToday', { place: c.place });
   $('campSummary').textContent = c.summary;
   $('campVictims').textContent = c.victims || '';
@@ -62,13 +62,18 @@ function render(camp, data) {
 
 async function main() {
   await initI18n();
-  const { camps } = await loadManifest();
   const id = new URLSearchParams(location.search).get('camp');
-  const camp = camps.find((c) => c.id === id);
-  if (!camp) throw new Error(`Unknown camp: ${id}`);
-  const data = await loadCamp(camp);
-  render(camp, data);
+  const entry = (await loadOutlines()).find(({ camp }) => camp.id === id);
+  if (!entry) throw new Error(`Unknown camp: ${id}`);
+  const { camp } = entry;
+  let { data } = entry;
   onLanguageChange(() => render(camp, data));
+
+  // The text and the outline come first; the buildings follow.
+  render(camp, data);
+  showPage();
+  data = await loadCamp(camp);
+  render(camp, data);
 }
 
 main().catch((err) => {
@@ -77,4 +82,4 @@ main().catch((err) => {
   showError();
   onLanguageChange(showError);
   $('campError').hidden = false;
-});
+}).finally(showPage);

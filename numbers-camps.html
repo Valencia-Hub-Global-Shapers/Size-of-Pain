@@ -1,21 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="loading">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta data-i18n-attr="content:numbers.camps.summary" name="description" content="What the size of a camp says, and does not say, about the people murdered there.">
-<meta name="theme-color" content="#f0f2f1">
+<meta name="theme-color" content="#15130f">
 <title data-i18n="numbers.camps.docTitle">Area and number of victims | Size of Pain</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="src/base.css">
 <link rel="stylesheet" href="src/site.css">
+<link rel="modulepreload" href="src/camps.js">
+<link rel="modulepreload" href="src/json.js">
+<link rel="modulepreload" href="src/dom.js">
+<link rel="modulepreload" href="src/i18n.js">
+<link rel="modulepreload" href="src/storage.js">
+<script type="module" src="src/campChartPage.js" blocking="render"></script>
+<script type="speculationrules">
+{"prerender": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"selector_matches": "[href^='map.html']"}}]}, "eagerness": "moderate"}]}
+</script>
 </head>
 <body>
 
 <header class="site-header">
-  <a class="brand" href="index.html">Size of Pain</a>
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">Size of Pain</span>
+  </a>
   <nav data-i18n-attr="aria-label:nav.pages" aria-label="Pages">
     <a data-i18n="nav.camps" href="camps.html">Camps</a>
     <a data-i18n="nav.numbers" href="numbers.html" aria-current="page">In numbers</a>
@@ -32,18 +44,20 @@
 
 <main>
   <p class="back"><a data-i18n="nav.numbers" href="numbers.html">In numbers</a></p>
-  <h1 data-i18n="numbers.camps.title">Area and number of victims</h1>
-  <p data-i18n="numbers.camps.intro" class="measure">A camp's size says little about how many people were murdered there. The camps built only for killing were small, because almost no one was kept alive.</p>
-  <p id="campCallout" class="measure"></p>
-  <div id="campChart"></div>
-  <p data-i18n="numbers.camps.note" class="small measure">Bars: victims, using the lower figure where sources give a range. Area: the outline drawn on the map, which for some camps is today's memorial grounds rather than the historical camp. Auschwitz is shown once, with the area of Birkenau; camps without a single documented figure are left out.</p>
-  <p data-i18n-html="numbers.camps.source" class="small measure">Sources: the memorials and the United States Holocaust Memorial Museum, listed for each camp on the <a href="camps.html">camp pages</a>.</p>
+  <div class="page-head">
+    <h1 data-i18n="numbers.camps.title">Area and number of victims</h1>
+    <p data-i18n="numbers.camps.intro" class="lede">A camp's size says little about how many people were murdered there. The camps built only for killing were small, because almost no one was kept alive.</p>
+    <p id="campCallout" class="dim"></p>
+  </div>
+  <div id="campChart" class="panel"></div>
+  <p data-i18n="numbers.camps.note" class="small">Bars: victims, using the lower figure where sources give a range. Area: the outline drawn on the map, which for some camps is today's memorial grounds rather than the historical camp. Auschwitz is shown once, with the area of Birkenau; camps without a single documented figure are left out.</p>
+  <p data-i18n-html="numbers.camps.source" class="small">Sources: the memorials and the United States Holocaust Memorial Museum, listed for each camp on the <a href="camps.html">camp pages</a>.</p>
 </main>
 
 <footer class="site-footer">
+  <img src="assets/valencia-hub-logo-dark.png" width="58" height="50" alt="">
   <p data-i18n="common.footer">Size of Pain · Valencia Hub, Global Shapers Community · Map data © OpenStreetMap contributors</p>
 </footer>
 
-<script type="module" src="src/campChartPage.js"></script>
 </body>
 </html>

@@ -5,7 +5,8 @@ import { $, el, sourceLink } from './dom.js';
 import { GENERAL_FIGURES, PRESET_CITIES } from './figures.js';
 import { nominatimHeaders, shortName } from './geocode.js';
 import {
-  formatNumber, homeCity, initI18n, ofPlace, onLanguageChange, pageUrl, t, translateCamp,
+  formatNumber, homeCity, initI18n, ofPlace, onLanguageChange, pageUrl, showPage, t,
+  translateCamp,
 } from './i18n.js';
 
 const MAX_TILES = 300;
@@ -310,4 +311,4 @@ async function main() {
 main().catch((err) => {
   console.error(err);
   $('cityStatus').textContent = t('numbers.loadError');
-});
+}).finally(showPage);

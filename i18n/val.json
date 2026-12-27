@@ -54,14 +54,6 @@
       "concentration": "Camps de concentració",
       "transit": "Camp de trànsit"
     },
-    "columns": {
-      "outline": "Contorn",
-      "camp": "Camp",
-      "place": "Lloc actual",
-      "years": "Anys",
-      "area": "Superfície",
-      "victims": "Víctimes"
-    },
     "error": "No s'ha pogut carregar la llista de camps."
   },
   "camp": {

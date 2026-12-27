@@ -1,9 +1,9 @@
 // campChartPage.js - each camp's area beside its number of victims.
 
-import { loadCamp, loadManifest } from './camps.js';
+import { loadOutlines } from './camps.js';
 import { $, el } from './dom.js';
 import {
-  formatNumber, initI18n, onLanguageChange, pageUrl, t, translateCamp,
+  formatNumber, initI18n, onLanguageChange, pageUrl, showPage, t, translateCamp,
 } from './i18n.js';
 
 /** Camps built only for killing; read from the original English type. */
@@ -62,11 +62,9 @@ function render(rows) {
 
 async function main() {
   await initI18n();
-  const manifest = await loadManifest();
-  const camps = manifest.camps.filter((c) => c.victims_count && c.id !== 'auschwitz-i');
-  const datasets = await Promise.all(camps.map(loadCamp));
-  const rows = camps
-    .map((camp, i) => ({ camp, stats: datasets[i].stats }))
+  const rows = (await loadOutlines())
+    .filter(({ camp }) => camp.victims_count && camp.id !== 'auschwitz-i')
+    .map(({ camp, data }) => ({ camp, stats: data.stats }))
     .sort((a, b) => b.camp.victims_count - a.camp.victims_count);
   render(rows);
   onLanguageChange(() => render(rows));
@@ -75,4 +73,4 @@ async function main() {
 main().catch((err) => {
   console.error(err);
   $('campChart').textContent = t('numbers.loadError');
-});
+}).finally(showPage);

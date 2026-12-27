@@ -10,6 +10,7 @@
 //   data-i18n-html="section.key"        same, for text with links or markup
 //   data-i18n-attr="title:section.key"  sets attributes (comma separated)
 
+import { loadJson } from './json.js';
 import { load, save } from './storage.js';
 
 const SUPPORTED_LANGS = ['es', 'en', 'val', 'pl'];
@@ -22,30 +23,18 @@ const GEOCODER_LANGS = { es: 'es', en: 'en', val: 'ca,es;q=0.8', pl: 'pl' };
 
 const PAGE_LINK = /^[\w-]+\.html/; // links to other pages of the site
 
-const requests = new Map();
 const listeners = [];
 let lang = FALLBACK_LANG;
 let dict = {};
 let campTexts = {};
 
-async function loadJson(path) {
-  const res = await fetch(new URL(`../i18n/${path}`, import.meta.url));
-  if (!res.ok) throw new Error(`Failed to load ${path}: ${res.status}`);
-  return res.json();
-}
-
 /** The interface texts and camp translations of a language. */
 function loadLanguage(code) {
-  if (!requests.has(code)) {
-    // English camp texts are the originals in data/camps.json.
-    const request = Promise.all([
-      loadJson(`${code}.json`),
-      code === 'en' ? {} : loadJson(`camps.${code}.json`),
-    ]);
-    requests.set(code, request);
-    request.catch(() => requests.delete(code));
-  }
-  return requests.get(code);
+  // English camp texts are the originals in data/camps.json.
+  return Promise.all([
+    loadJson(`i18n/${code}.json`),
+    code === 'en' ? {} : loadJson(`i18n/camps.${code}.json`),
+  ]);
 }
 
 function detectLang() {
@@ -140,8 +129,10 @@ async function setLanguage(code) {
   campTexts = camps;
   applyTexts();
   const url = new URL(location.href);
-  url.searchParams.set('lang', lang);
-  history.replaceState(null, '', url);
+  if (url.searchParams.get('lang') !== lang) {
+    url.searchParams.set('lang', lang);
+    history.replaceState(null, '', url);
+  }
   listeners.forEach((listener) => listener());
 }
 
@@ -167,4 +158,12 @@ export async function initI18n() {
     console.error(err);
     await setLanguage(FALLBACK_LANG);
   }
+}
+
+/**
+ * Shows the page. Every page starts hidden (see fonts.css), so that nobody
+ * sees it in English, or half drawn, before its own language is in place.
+ */
+export function showPage() {
+  document.documentElement.classList.remove('loading');
 }

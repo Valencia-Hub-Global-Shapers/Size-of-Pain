@@ -1,21 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="loading">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta data-i18n-attr="content:about.description" name="description" content="Why Size of Pain was made, how the outlines were drawn, what they leave out, and where the figures come from.">
-<meta name="theme-color" content="#f0f2f1">
+<meta name="theme-color" content="#15130f">
 <title data-i18n="about.title">About this project | Size of Pain</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="src/base.css">
 <link rel="stylesheet" href="src/site.css">
+<link rel="modulepreload" href="src/i18n.js">
+<link rel="modulepreload" href="src/json.js">
+<link rel="modulepreload" href="src/storage.js">
+<script type="module" src="src/staticPage.js" blocking="render"></script>
+<script type="speculationrules">
+{"prerender": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"selector_matches": "[href^='map.html']"}}]}, "eagerness": "moderate"}]}
+</script>
 </head>
 <body>
 
 <header class="site-header">
-  <a class="brand" href="index.html">Size of Pain</a>
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">Size of Pain</span>
+  </a>
   <nav data-i18n-attr="aria-label:nav.pages" aria-label="Pages">
     <a data-i18n="nav.camps" href="camps.html">Camps</a>
     <a data-i18n="nav.numbers" href="numbers.html">In numbers</a>
@@ -31,38 +41,24 @@
 </header>
 
 <main>
-  <h1 data-i18n="about.heading">About this project</h1>
-  <section class="about">
+  <div class="about">
+    <h1 data-i18n="about.heading">About this project</h1>
     <h2 data-i18n="about.purposeTitle">Purpose</h2>
-    <div>
-      <p data-i18n="about.purpose">A figure such as 1.69 km², or 236 football pitches, is easy to read but hard to picture. Seeing the outline of a camp across streets one knows can make its size, and the scale of the crimes committed there, easier to grasp. The project is intended for education and remembrance, for example in classrooms and in preparation for a visit to a memorial.</p>
-    </div>
-  </section>
-  <section class="about">
+    <p data-i18n="about.purpose">A figure such as 1.69 km², or 236 football pitches, is easy to read but hard to picture. Seeing the outline of a camp across streets one knows can make its size, and the scale of the crimes committed there, easier to grasp. The project is intended for education and remembrance, for example in classrooms and in preparation for a visit to a memorial.</p>
     <h2 data-i18n="about.scopeTitle">What an outline leaves out</h2>
-    <div>
-      <p data-i18n="about.scope">Scale cannot describe the human loss. This map is an educational spatial comparison and cannot represent the lives, suffering, and histories of the people persecuted and murdered by Nazi Germany. For the history of each site, please refer to the memorials and museums linked for every camp.</p>
-    </div>
-  </section>
-  <section class="about">
+    <p data-i18n="about.scope" class="scope">Scale cannot describe the human loss. This map is an educational spatial comparison and cannot represent the lives, suffering, and histories of the people persecuted and murdered by Nazi Germany. For the history of each site, please refer to the memorials and museums linked for every camp.</p>
     <h2 data-i18n="about.dataTitle">Data and method</h2>
-    <div>
-      <p data-i18n-html="about.data">Geometry © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, ODbL. Each shape is stored as metres from the camp's centre and re-projected around wherever you place it, the same idea <a href="https://thetruesize.com" target="_blank" rel="noopener">thetruesize.com</a> uses for countries. Victim figures come from the memorials and from the United States Holocaust Memorial Museum, listed for each camp. The code is open source on <a href="https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain" target="_blank" rel="noopener">GitHub</a>.</p>
-      <p data-i18n="about.fineprint">Outlines follow what is mapped today. Where the original perimeter does not survive, the outline is the memorial grounds, which may be smaller than the camp was. Each camp's page says which.</p>
-    </div>
-  </section>
-  <section class="about">
+    <p data-i18n-html="about.data">Geometry © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, ODbL. Each shape is stored as metres from the camp's centre and re-projected around wherever you place it, the same idea <a href="https://thetruesize.com" target="_blank" rel="noopener">thetruesize.com</a> uses for countries. Victim figures come from the memorials and from the United States Holocaust Memorial Museum, listed for each camp. The code is open source on <a href="https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain" target="_blank" rel="noopener">GitHub</a>.</p>
+    <p data-i18n="about.fineprint">Outlines follow what is mapped today. Where the original perimeter does not survive, the outline is the memorial grounds, which may be smaller than the camp was. Each camp's page says which.</p>
     <h2 data-i18n="about.creditsTitle">Credits</h2>
-    <div>
-      <p data-i18n-html="about.credits">Developed by the <a href="https://valencia-hub-global-shapers.github.io/?lang=en" target="_blank" rel="noopener">Valencia Hub</a> in collaboration with the Kraków Hub, both part of the World Economic Forum's <a href="https://www.globalshapers.org/" target="_blank" rel="noopener">Global Shapers Community</a>.</p>
-    </div>
-  </section>
+    <p data-i18n-html="about.credits">Developed by the <a href="https://valencia-hub-global-shapers.github.io/?lang=en" target="_blank" rel="noopener">Valencia Hub</a> in collaboration with the Kraków Hub, both part of the World Economic Forum's <a href="https://www.globalshapers.org/" target="_blank" rel="noopener">Global Shapers Community</a>.</p>
+  </div>
 </main>
 
 <footer class="site-footer">
+  <img src="assets/valencia-hub-logo-dark.png" width="58" height="50" alt="">
   <p data-i18n="common.footer">Size of Pain · Valencia Hub, Global Shapers Community · Map data © OpenStreetMap contributors</p>
 </footer>
 
-<script type="module" src="src/staticPage.js"></script>
 </body>
 </html>

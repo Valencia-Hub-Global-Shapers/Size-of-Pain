@@ -1,0 +1,21 @@
+/* base.css - shared by every page, the map included: fonts, and how a page
+   first appears. */
+
+@font-face { font-family: 'Fraunces'; src: url('../assets/fonts/fraunces-latin-ext.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+100-130, U+132-148, U+14A-151, U+154-17E, U+218-21B; }
+@font-face { font-family: 'Fraunces'; src: url('../assets/fonts/fraunces-latin.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2212; }
+@font-face { font-family: 'Inter'; src: url('../assets/fonts/inter-latin-ext.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+100-130, U+132-148, U+14A-151, U+154-17E, U+218-21B; }
+@font-face { font-family: 'Inter'; src: url('../assets/fonts/inter-latin.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2212; }
+
+html { background: #15130f; color-scheme: dark; }
+
+/* A page stays hidden until its script has written it in the reader's
+   language (showPage in i18n.js). If that fails, it appears by itself. */
+.loading body { visibility: hidden; animation: show-page 0s 4s forwards; }
+@keyframes show-page { to { visibility: visible; } }
+
+/* Moving between pages: a short fade, with the header standing still. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+.site-header { view-transition-name: site-header; }
+::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: 0.14s; }

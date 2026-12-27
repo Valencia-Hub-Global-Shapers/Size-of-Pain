@@ -2,7 +2,7 @@
 
 import { $, el, setSources } from './dom.js';
 import { HUNGARY, SOURCES } from './figures.js';
-import { formatNumber, initI18n, onLanguageChange, t } from './i18n.js';
+import { formatNumber, initI18n, onLanguageChange, showPage, t } from './i18n.js';
 
 const toHundreds = (n) => formatNumber(Math.round(n / 100) * 100);
 
@@ -31,4 +31,4 @@ async function main() {
   onLanguageChange(render);
 }
 
-main().catch((err) => console.error(err));
+main().catch((err) => console.error(err)).finally(showPage);

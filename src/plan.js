@@ -39,9 +39,12 @@ function pathData(features) {
   }).join('');
 }
 
-/** The width in metres of the widest camp, to choose a shared scale. */
-export function widest(datasets) {
-  return Math.max(...datasets.map((data) => boundsOf(data).w));
+/** The longest side in metres of any camp, to choose a shared scale. */
+export function longestSide(datasets) {
+  return Math.max(...datasets.flatMap((data) => {
+    const { w, h } = boundsOf(data);
+    return [w, h];
+  }));
 }
 
 /** A camp's outline as an SVG of its own, at a scale in pixels per metre. */
@@ -54,6 +57,18 @@ export function createOutline(data, scale) {
     viewBox: [x - pad, y - pad, w + 2 * pad, h + 2 * pad].join(' '),
     width: ((w + 2 * pad) * scale).toFixed(1),
     height: ((h + 2 * pad) * scale).toFixed(1),
+  });
+  svg.append(svgEl('path', { d: pathData(boundaries(data)) }));
+  return svg;
+}
+
+/** A camp's outline in the middle of a square with sides of `side` metres. */
+export function createTile(data, side) {
+  const { x, y, w, h } = boundsOf(data);
+  const svg = svgEl('svg', {
+    class: 'outline',
+    'aria-hidden': 'true',
+    viewBox: [x - (side - w) / 2, y - (side - h) / 2, side, side].join(' '),
   });
   svg.append(svgEl('path', { d: pathData(boundaries(data)) }));
   return svg;

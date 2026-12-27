@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="loading">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta data-i18n-attr="content:numbers.description" name="description" content="The scale of the Holocaust in comparisons you can picture: victims compared with the population of your city, the time it would take to read every name, and more.">
-<meta name="theme-color" content="#f0f2f1">
+<meta name="theme-color" content="#15130f">
 <script>
   // The comparisons used to be sections of this page. Keep old links working.
   const moved = { '#city': 'city', '#time': 'names', '#trains': 'hungary', '#camps-scale': 'camps' };
@@ -14,15 +14,25 @@
 </script>
 <title data-i18n="numbers.title">In numbers | Size of Pain</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="src/base.css">
 <link rel="stylesheet" href="src/site.css">
+<link rel="modulepreload" href="src/i18n.js">
+<link rel="modulepreload" href="src/json.js">
+<link rel="modulepreload" href="src/storage.js">
+<script type="module" src="src/staticPage.js" blocking="render"></script>
+<script type="speculationrules">
+{"prerender": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"selector_matches": "[href^='map.html']"}}]}, "eagerness": "moderate"}]}
+</script>
 </head>
 <body>
 
 <header class="site-header">
-  <a class="brand" href="index.html">Size of Pain</a>
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">Size of Pain</span>
+  </a>
   <nav data-i18n-attr="aria-label:nav.pages" aria-label="Pages">
     <a data-i18n="nav.camps" href="camps.html">Camps</a>
     <a data-i18n="nav.numbers" href="numbers.html" aria-current="page">In numbers</a>
@@ -38,32 +48,42 @@
 </header>
 
 <main>
-  <h1 data-i18n="nav.numbers">In numbers</h1>
-  <p data-i18n="numbers.intro" class="measure">Figures in the millions are hard to hold in mind. Each page sets one documented number beside something familiar and lists its sources. Every number stands for individual people, each with a name, a family and a life.</p>
-  <ul class="topics">
+  <div class="page-head">
+    <h1 data-i18n="nav.numbers">In numbers</h1>
+    <p data-i18n="numbers.intro" class="lede">Figures in the millions are hard to hold in mind. Each page sets one documented number beside something familiar and lists its sources. Every number stands for individual people, each with a name, a family and a life.</p>
+  </div>
+  <ul class="cards cards-wide section">
     <li>
-      <a data-i18n="numbers.city.title" href="numbers-city.html">The population of a city</a>
-      <p data-i18n="numbers.city.summary">The number of victims beside the number of people who live in a city today.</p>
+      <a class="card" href="numbers-city.html"><div class="card-body">
+        <h2 data-i18n="numbers.city.title">The population of a city</h2>
+        <p data-i18n="numbers.city.summary">The number of victims beside the number of people who live in a city today.</p>
+      </div></a>
     </li>
     <li>
-      <a data-i18n="numbers.time.title" href="numbers-names.html">The time to read the names</a>
-      <p data-i18n="numbers.time.summary">How long it would take to read six million names aloud, one after another.</p>
+      <a class="card" href="numbers-names.html"><div class="card-body">
+        <h2 data-i18n="numbers.time.title">The time to read the names</h2>
+        <p data-i18n="numbers.time.summary">How long it would take to read six million names aloud, one after another.</p>
+      </div></a>
     </li>
     <li>
-      <a data-i18n="numbers.trains.title" href="numbers-hungary.html">The deportations from Hungary, 1944</a>
-      <p data-i18n="numbers.trains.summary">The number of people deported in eight weeks, and the trains that carried them.</p>
+      <a class="card" href="numbers-hungary.html"><div class="card-body">
+        <h2 data-i18n="numbers.trains.title">The deportations from Hungary, 1944</h2>
+        <p data-i18n="numbers.trains.summary">The number of people deported in eight weeks, and the trains that carried them.</p>
+      </div></a>
     </li>
     <li>
-      <a data-i18n="numbers.camps.title" href="numbers-camps.html">Area and number of victims</a>
-      <p data-i18n="numbers.camps.summary">What the size of a camp says, and does not say, about the people murdered there.</p>
+      <a class="card" href="numbers-camps.html"><div class="card-body">
+        <h2 data-i18n="numbers.camps.title">Area and number of victims</h2>
+        <p data-i18n="numbers.camps.summary">What the size of a camp says, and does not say, about the people murdered there.</p>
+      </div></a>
     </li>
   </ul>
 </main>
 
 <footer class="site-footer">
+  <img src="assets/valencia-hub-logo-dark.png" width="58" height="50" alt="">
   <p data-i18n="common.footer">Size of Pain · Valencia Hub, Global Shapers Community · Map data © OpenStreetMap contributors</p>
 </footer>
 
-<script type="module" src="src/staticPage.js"></script>
 </body>
 </html>

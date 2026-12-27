@@ -54,14 +54,6 @@
       "concentration": "Concentration camps",
       "transit": "Transit camp"
     },
-    "columns": {
-      "outline": "Outline",
-      "camp": "Camp",
-      "place": "Place today",
-      "years": "Years",
-      "area": "Area",
-      "victims": "Victims"
-    },
     "error": "Could not load the camp list."
   },
   "camp": {

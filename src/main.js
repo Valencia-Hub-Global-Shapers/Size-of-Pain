@@ -2,7 +2,7 @@ import { createCampLayer, styleFor } from './campLayer.js';
 import { loadManifest, loadCamp } from './camps.js';
 import { reverseGeocode, searchPlaces } from './geocode.js';
 import {
-  formatNumber, initI18n, onLanguageChange, pageUrl, t, translateCamp,
+  formatNumber, initI18n, onLanguageChange, pageUrl, showPage, t, translateCamp,
 } from './i18n.js';
 import { LAYER_INFO, LAYER_ORDER } from './layers.js';
 import { load, save } from './storage.js';
@@ -562,6 +562,7 @@ async function main() {
   // --- Initial view ---
   const hash = readHash();
   await showCamp(entry);
+  showPage();
 
   onLanguageChange(() => {
     renderCampInfo();
@@ -598,4 +599,5 @@ main().catch((err) => {
   console.error(err);
   const status = document.getElementById('searchStatus');
   if (status) status.textContent = t('map.loadError');
+  showPage();
 });

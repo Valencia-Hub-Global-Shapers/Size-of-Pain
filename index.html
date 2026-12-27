@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="loading">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta data-i18n-attr="content:home.description" name="description" content="An educational map that shows the documented footprint of Nazi concentration and extermination camps, at true size, over a place you know.">
-<meta name="theme-color" content="#f0f2f1">
+<meta name="theme-color" content="#15130f">
 <meta property="og:title" content="Size of Pain">
 <meta data-i18n-attr="content:home.ogDescription" property="og:description" content="An educational map of the physical scale of the Nazi camps.">
 <script>
@@ -15,15 +15,28 @@
 </script>
 <title data-i18n="home.title">Size of Pain | Understanding the scale of the Nazi camps</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="src/base.css">
 <link rel="stylesheet" href="src/site.css">
+<link rel="modulepreload" href="src/camps.js">
+<link rel="modulepreload" href="src/json.js">
+<link rel="modulepreload" href="src/dom.js">
+<link rel="modulepreload" href="src/i18n.js">
+<link rel="modulepreload" href="src/storage.js">
+<link rel="modulepreload" href="src/plan.js">
+<script type="module" src="src/home.js" blocking="render"></script>
+<script type="speculationrules">
+{"prerender": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"selector_matches": "[href^='map.html']"}}]}, "eagerness": "moderate"}]}
+</script>
 </head>
 <body>
 
 <header class="site-header">
-  <a class="brand" href="index.html">Size of Pain</a>
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">Size of Pain</span>
+  </a>
   <nav data-i18n-attr="aria-label:nav.pages" aria-label="Pages">
     <a data-i18n="nav.camps" href="camps.html">Camps</a>
     <a data-i18n="nav.numbers" href="numbers.html">In numbers</a>
@@ -39,60 +52,64 @@
 </header>
 
 <main>
-  <section class="columns intro">
+  <section class="split">
     <div class="stack">
       <h1 data-i18n="home.heading">Understanding the scale of the camps</h1>
       <p data-i18n="home.lede" class="lede">Many people know that the concentration and extermination camps of Nazi Germany existed. Few have a sense of how large they were. This site draws the outline of a camp, at its true size, over a place you know.</p>
-      <form class="stack" action="map.html" method="get" role="search">
+      <form class="home-form" action="map.html" method="get" role="search">
         <input type="hidden" name="lang" value="en">
-        <div class="field">
-          <label data-i18n="home.form.place" for="place">Town or address</label>
-          <input id="place" name="q" type="search" enterkeyhint="go" autocomplete="off">
-          <p class="examples"><span data-i18n="home.form.examples">For example:</span> <span id="examples"></span></p>
-        </div>
         <div class="field">
           <label data-i18n="home.form.camp" for="campSelect">Camp</label>
           <select id="campSelect" name="camp"><option value="birkenau">Auschwitz II&ndash;Birkenau</option></select>
         </div>
-        <div class="actions">
-          <button data-i18n="home.form.submit" class="btn" type="submit">View on the map</button>
-          <a data-i18n="home.actualLocation" id="actualLink" href="map.html?camp=birkenau">See the camp where it stood</a>
+        <div class="field">
+          <label data-i18n="home.form.place" for="place">Town or address</label>
+          <div class="input-row">
+            <input id="place" name="q" type="search" enterkeyhint="go" autocomplete="off">
+            <button data-i18n="home.form.submit" class="btn" type="submit">View on the map</button>
+          </div>
         </div>
+        <p class="examples chips"><span data-i18n="home.form.examples">For example:</span> <span id="examples"></span></p>
       </form>
-      <p data-i18n="home.notice" class="small">An outline shows area and nothing more. It cannot represent the lives and suffering of the people imprisoned and murdered in these camps. The page of each camp lists sources on its history.</p>
+      <a data-i18n="home.actualLocation" id="actualLink" href="map.html?camp=birkenau">See the camp where it stood</a>
+      <p data-i18n="home.notice" class="notice">An outline shows area and nothing more. It cannot represent the lives and suffering of the people imprisoned and murdered in these camps. The page of each camp lists sources on its history.</p>
     </div>
-    <figure>
+    <figure class="paper">
       <svg id="plan" class="plan" viewBox="0 0 1600 1700" role="img" aria-labelledby="planCaption"></svg>
-      <figcaption id="planCaption" class="small"></figcaption>
+      <figcaption id="planCaption"></figcaption>
     </figure>
   </section>
 
-  <section id="camps" class="block">
-    <div class="block-head">
+  <section id="camps" class="section">
+    <div class="section-head">
       <h2 data-i18n="home.camps.title">The camps, drawn at the same scale</h2>
       <a data-i18n="home.camps.link" href="camps.html">List of camps</a>
     </div>
-    <ul id="outlines" class="outlines"></ul>
+    <ul id="outlines" class="outlines paper"></ul>
   </section>
 
-  <div class="columns">
-    <section id="numbers" class="block">
-      <h2 data-i18n="nav.numbers">In numbers</h2>
-      <p data-i18n="home.numbers.text">Documented figures set beside the population of a city, a span of time, and the area of each camp.</p>
-      <a data-i18n="home.numbers.link" href="numbers.html">See the figures</a>
-    </section>
-    <section id="about" class="block">
-      <h2 data-i18n="about.heading">About this project</h2>
-      <p data-i18n="home.about.text">Why it was made, how the outlines were drawn, what they leave out, and where the figures come from.</p>
-      <a data-i18n="home.about.link" href="about.html">Purpose, method and sources</a>
-    </section>
-  </div>
+  <ul class="cards cards-wide section">
+    <li id="numbers">
+      <a class="card" href="numbers.html"><div class="card-body">
+        <h2 data-i18n="nav.numbers">In numbers</h2>
+        <p data-i18n="home.numbers.text">Documented figures set beside the population of a city, a span of time, and the area of each camp.</p>
+        <span data-i18n="home.numbers.link" class="cta">See the figures</span>
+      </div></a>
+    </li>
+    <li id="about">
+      <a class="card" href="about.html"><div class="card-body">
+        <h2 data-i18n="about.heading">About this project</h2>
+        <p data-i18n="home.about.text">Why it was made, how the outlines were drawn, what they leave out, and where the figures come from.</p>
+        <span data-i18n="home.about.link" class="cta">Purpose, method and sources</span>
+      </div></a>
+    </li>
+  </ul>
 </main>
 
 <footer class="site-footer">
+  <img src="assets/valencia-hub-logo-dark.png" width="58" height="50" alt="">
   <p data-i18n="common.footer">Size of Pain · Valencia Hub, Global Shapers Community · Map data © OpenStreetMap contributors</p>
 </footer>
 
-<script type="module" src="src/home.js"></script>
 </body>
 </html>
