@@ -12,7 +12,7 @@
       "victims": "At least 1.1 million people were murdered at Auschwitz, about 1 million of them Jews, most of them here at Birkenau. Poles, Roma and Sinti, Soviet prisoners of war and people of other nationalities were also killed.",
       "victims_short": "At least 1.1 million murdered at Auschwitz",
       "victims_count": 1100000,
-      "boundary_note": "Outline: the fenced perimeter of sectors BI and BII. The unfinished BIII sector (“Mexico”) to the west would make the camp larger still.",
+      "boundary_note": "Outline: the present memorial grounds at Birkenau. They include sectors BI and BII, the crematoria and ground beyond the fenced sectors. The unfinished BIII sector (“Mexico”) lay to the north of BII.",
       "sources": [
         {
           "label": "Auschwitz-Birkenau Memorial and Museum: Auschwitz II-Birkenau",
@@ -21,14 +21,18 @@
         {
           "label": "Auschwitz-Birkenau Memorial and Museum: number of victims",
           "url": "https://www.auschwitz.org/en/history/the-number-of-victims/"
+        },
+        {
+          "label": "Auschwitz-Birkenau Memorial and Museum: the demolition of the gas chambers",
+          "url": "https://www.auschwitz.org/en/history/auschwitz-and-shoah/the-demolition-of-the-gas-chambers"
         }
       ],
       "layers": {
-        "boundary": "The perimeter of sectors BI and BII, the built-up core of Birkenau, enclosed by electrified barbed wire. The SS planned an even larger camp: the third sector, BIII, was under construction when the camp was evacuated and is not drawn here.",
-        "sector": "Birkenau was split into fenced sub-camps. BIa and BIb held men at first and later became the women's camp. In BII: BIIa was the quarantine camp, BIIb the “family camp” for Jews from Theresienstadt, BIIc a camp for Hungarian Jewish women, BIId the men's camp, BIIe the camp for Roma and Sinti families, and BIIf the prisoners' hospital.",
+        "boundary": "The present memorial grounds, which include sectors BI and BII, the crematoria and ground beyond the fenced sectors. The prisoner sectors were enclosed by electrified barbed wire. The SS planned an even larger camp: the third sector, BIII, to the north of BII, was never finished.",
+        "sector": "Birkenau was split into fenced sub-camps. BIb was the men's camp from March 1942. BIa was the women's camp from August 1942, and in July 1943 it took over BIb as well. In BII: BIIa was the quarantine camp, BIIb the “family camp” for Jews from Theresienstadt, BIIc a camp for Hungarian Jewish women, BIId the men's camp, BIIe the camp for Roma and Sinti families, and BIIf the prisoners' hospital.",
         "barracks": "Most prisoners lived in wooden barracks based on a standard army horse-stable design, each crowded with several hundred people, or in brick blocks in sector BI with three-tier bunks. Many wooden barracks were taken down after the war; often only chimneys and foundations remain.",
         "watchtower": "Wooden watchtowers lined the perimeter and the internal fences. Guards could see and shoot anyone approaching the wire.",
-        "crematoria": "Four large gas chamber and crematorium buildings (II to V) operated from 1943. Before them, two converted farmhouses were used as gas chambers. In late 1944 and January 1945 the SS blew the crematoria up to destroy the evidence; their ruins are preserved as they were left.",
+        "crematoria": "Four large gas chamber and crematorium buildings (II to V) operated from 1943. Before them, two converted farmhouses were used as gas chambers. Prisoners of the Sonderkommando, who were forced to work there, set fire to crematorium IV during their revolt on 7 October 1944, and it was later dismantled. The SS blew up the other three in January 1945 to destroy the evidence. Their ruins are preserved.",
         "railway": "In spring 1944 the railway line was extended through the main gate to a ramp inside the camp, between sectors BI and BII and close to crematoria II and III. Hundreds of thousands of Hungarian Jews deported that year arrived here, where SS doctors selected the few judged fit for work. The rest were sent directly to the gas chambers.",
         "other": "Buildings that kept the camp running: the “Sauna” where new arrivals were shaved, disinfected and registered, the “Kanada” warehouses where stolen belongings were sorted, kitchens, latrines, washrooms and guard buildings.",
         "memorial": "The International Monument to the Victims of the camp, unveiled in 1967, stands at the end of the railway ramp between the ruins of crematoria II and III."
@@ -77,8 +81,12 @@
       "victims": "At least 78,000 people were killed at Majdanek, about 60,000 of them Jews, according to the State Museum at Majdanek.",
       "victims_short": "At least 78,000 people killed",
       "victims_count": 78000,
-      "boundary_note": "Outline: the present memorial grounds, which cover most of the historical camp.",
+      "boundary_note": "Outline: the present memorial grounds, which cover only part of the historical camp.",
       "sources": [
+        {
+          "label": "Memorial Museums portal: State Museum at Majdanek, with victim figures",
+          "url": "https://www.memorialmuseums.org/eng/staettens/view/60/State-Museum-at-Majdanek"
+        },
         {
           "label": "State Museum at Majdanek",
           "url": "https://www.majdanek.eu/"
@@ -103,18 +111,18 @@
       "type": "Extermination camp",
       "data": "data/treblinka.geojson",
       "summary": "Treblinka II was built for one purpose: to murder Jews, above all from the Warsaw ghetto, as part of “Aktion Reinhardt”. Almost everyone who arrived was killed within hours. Prisoners revolted on 2 August 1943. The SS then dismantled the camp, ploughed the land and built a farm on it to hide what had happened.",
-      "victims": "Around 870,000 to 925,000 Jews were murdered at Treblinka, as well as an unknown number of Roma and Sinti.",
-      "victims_short": "About 870,000 to 925,000 people murdered",
-      "victims_count": 870000,
+      "victims": "Between about 800,000 (the figure used by the Treblinka Museum) and 925,000 (the estimate of the United States Holocaust Memorial Museum) Jews were murdered at Treblinka, as well as an unknown number of Roma and Sinti.",
+      "victims_short": "About 800,000 to 925,000 people murdered",
+      "victims_count": 800000,
       "boundary_note": "Outline: the memorial site over the former extermination camp. Almost nothing of the original camp survives; the memorial marks its layout symbolically.",
       "sources": [
         {
-          "label": "USHMM Holocaust Encyclopedia: Treblinka",
-          "url": "https://encyclopedia.ushmm.org/content/en/article/treblinka"
+          "label": "Treblinka Museum: number of victims",
+          "url": "https://muzeumtreblinka.eu/en/informacje/number-of-victims/"
         },
         {
-          "label": "Treblinka Museum",
-          "url": "https://treblinka-muzeum.eu/"
+          "label": "USHMM Holocaust Encyclopedia: Treblinka",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/treblinka"
         }
       ],
       "layers": {
@@ -138,6 +146,10 @@
       "victims_count": 167000,
       "boundary_note": "Outline: the present memorial site over the former camp.",
       "sources": [
+        {
+          "label": "USHMM Holocaust Encyclopedia: Sobibor",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/sobibor"
+        },
         {
           "label": "USHMM Holocaust Encyclopedia: Operation Reinhard",
           "url": "https://encyclopedia.ushmm.org/content/en/article/operation-reinhard-einsatz-reinhard"
@@ -199,6 +211,10 @@
       "boundary_note": "Outline: the present museum grounds, centred on the original “old camp”.",
       "sources": [
         {
+          "label": "Holocaust Educational Trust: Stutthof, with victim figures",
+          "url": "https://www.het.org.uk/stutthof"
+        },
+        {
           "label": "Stutthof Museum",
           "url": "https://stutthof.org/"
         }
@@ -227,8 +243,8 @@
       "boundary_note": "Outline: the present museum grounds over the main camp.",
       "sources": [
         {
-          "label": "Gross-Rosen Museum",
-          "url": "https://www.gross-rosen.eu/"
+          "label": "Gross-Rosen Museum: history of the camp",
+          "url": "https://en.gross-rosen.eu/historia-kl-gross-rosen/"
         }
       ],
       "layers": {
@@ -240,6 +256,9 @@
         "railway": "A narrow-gauge line used for transporting stone and materials.",
         "memorial": "The prisoners' mausoleum and other memorials.",
         "other": "Ruins of storerooms, the bathhouse, workshops of the Siemens company and other camp buildings."
+      },
+      "layer_labels": {
+        "crematoria": "Crematorium"
       }
     },
     {
@@ -257,8 +276,8 @@
       "boundary_note": "Outline: the memorial site, which covers the former prisoner camp. The SS area next to it was larger still and is not included.",
       "sources": [
         {
-          "label": "Dachau Concentration Camp Memorial Site",
-          "url": "https://www.kz-gedenkstaette-dachau.de/"
+          "label": "Dachau Concentration Camp Memorial Site: historical site",
+          "url": "https://www.kz-gedenkstaette-dachau.de/en/historical-site/"
         }
       ],
       "layers": {
@@ -284,8 +303,8 @@
       "boundary_note": "Outline: the present memorial grounds, which cover the triangular prisoner camp.",
       "sources": [
         {
-          "label": "Sachsenhausen Memorial and Museum",
-          "url": "https://www.sachsenhausen-sbg.de/"
+          "label": "Sachsenhausen Memorial and Museum: the camp, 1936 to 1945",
+          "url": "https://www.sachsenhausen-sbg.de/en/history/1936-1945-sachsenhausen-concentration-camp/"
         }
       ],
       "layers": {
@@ -312,6 +331,10 @@
       "boundary_note": "Outline: the memorial grounds, covering the prisoner camp, part of the SS area and the site of the later Soviet special camp.",
       "sources": [
         {
+          "label": "Buchenwald Memorial: guide to the memorial (PDF)",
+          "url": "https://www.buchenwald.de/dam/jcr:4d5f1db3-f247-472a-8f47-f14a417634f2/WW-EN-2019.pdf"
+        },
+        {
           "label": "Buchenwald Memorial",
           "url": "https://www.buchenwald.de/"
         }
@@ -325,6 +348,9 @@
         "railway": "The railway line built by prisoners in 1943 to link the camp with Weimar; deportation trains arrived at the camp station.",
         "memorial": "Memorials to the victims, including the memorial to Sinti and Roma and the memorial on the site of the Little Camp.",
         "other": "The gate building, the depot where prisoners' belongings were stored, the disinfection building, the canteen and ruins of SS facilities."
+      },
+      "layer_labels": {
+        "crematoria": "Crematorium"
       }
     },
     {
@@ -341,8 +367,8 @@
       "boundary_note": "Outline: the memorial grounds, covering the former camp, the SS housing area and the Siemens camp.",
       "sources": [
         {
-          "label": "Ravensbrück Memorial",
-          "url": "https://www.ravensbrueck-sbg.de/"
+          "label": "Ravensbrück Memorial: the camp, 1939 to 1945",
+          "url": "https://www.ravensbrueck-sbg.de/en/history/1939-1945/"
         }
       ],
       "layers": {
@@ -367,8 +393,8 @@
       "boundary_note": "Outline: the memorial grounds around the fortress-like main camp. The quarry and the sub-camps are not included.",
       "sources": [
         {
-          "label": "Mauthausen Memorial",
-          "url": "https://www.mauthausen-memorial.org/"
+          "label": "Mauthausen Memorial: the camp, 1938 to 1945",
+          "url": "https://mauthausen-memorial.org/en/History/The-Mauthausen-Concentration-Camp-19381945"
         }
       ],
       "layers": {
@@ -393,6 +419,10 @@
       "victims_count": 30000,
       "boundary_note": "Outline: the present memorial site. Much of the former camp was built over after the war.",
       "sources": [
+        {
+          "label": "Bavarian Memorial Foundation: Flossenbürg, with victim figures",
+          "url": "https://www.stiftung-bayerische-gedenkstaetten.de/en/flossenbuerg_concentration_camp_memorial_site"
+        },
         {
           "label": "Flossenbürg Concentration Camp Memorial",
           "url": "https://www.gedenkstaette-flossenbuerg.de/"
@@ -421,8 +451,8 @@
       "boundary_note": "Outline: the memorial site, which covers the prisoner camp, the brickworks and the SS area.",
       "sources": [
         {
-          "label": "Neuengamme Concentration Camp Memorial",
-          "url": "https://www.kz-gedenkstaette-neuengamme.de/"
+          "label": "Neuengamme Concentration Camp Memorial: the camp",
+          "url": "https://www.kz-gedenkstaette-neuengamme.de/en/history/concentration-camp/"
         }
       ],
       "layers": {
@@ -434,6 +464,9 @@
         "railway": "Sidings and the canal harbour connection used to move bricks and materials.",
         "memorial": "The House of Remembrance with the names of the dead, and other memorials.",
         "other": "The brickworks, the Walther arms factory halls, SS garages and other buildings."
+      },
+      "layer_labels": {
+        "crematoria": "Crematorium"
       }
     },
     {
@@ -445,14 +478,14 @@
       "type": "Concentration camp",
       "data": "data/natzweiler.geojson",
       "summary": "Natzweiler-Struthof, in the Vosges mountains of annexed Alsace, was the only concentration camp on present-day French territory. Many of its prisoners were resistance fighters from across Europe held under the “Night and Fog” decree. In its gas chamber, 86 Jewish men and women were murdered in 1943 for a skeleton collection at Strasbourg University.",
-      "victims": "About 52,000 people were deported to Natzweiler and its sub-camps; around 20,000 of them died.",
-      "victims_short": "Around 20,000 prisoners died",
-      "victims_count": 20000,
+      "victims": "More than 50,000 people were imprisoned in Natzweiler and its sub-camps. Between about 17,000 (according to the memorial) and 20,000 (according to the United States Holocaust Memorial Museum) of them died.",
+      "victims_short": "About 17,000 to 20,000 prisoners died",
+      "victims_count": 17000,
       "boundary_note": "Outline: the present memorial site over the main camp. The sub-camps on both sides of the Rhine are not included.",
       "sources": [
         {
-          "label": "European Centre of Deported Resistance Members (Struthof)",
-          "url": "https://www.struthof.fr/"
+          "label": "Natzweiler-Struthof Memorial: history of the camp, in French",
+          "url": "https://natzweiler-struthof.onacvg.fr/lhistoire-du-camp/"
         },
         {
           "label": "USHMM Holocaust Encyclopedia: Natzweiler-Struthof",
@@ -482,6 +515,10 @@
       "boundary_note": "Outline: the memorial grounds, covering the prisoner camp. The tunnel system inside the hill is not shown.",
       "sources": [
         {
+          "label": "City of Nordhausen: Mittelbau-Dora, with victim figures",
+          "url": "https://www.nordhausen-im-ns.de/en/konzentrationslager-und-zwangsarbeit/mittelbau-dora"
+        },
+        {
           "label": "Mittelbau-Dora Concentration Camp Memorial",
           "url": "https://www.dora.de/"
         },
@@ -498,6 +535,9 @@
         "railway": "Sidings into the tunnel entrances, used to move rocket parts and material.",
         "memorial": "The memorial square with its sculpture.",
         "other": "Other buildings, including the fire station, the camp prison and the camp station."
+      },
+      "layer_labels": {
+        "crematoria": "Crematorium"
       }
     },
     {
@@ -509,13 +549,13 @@
       "type": "Transit camp",
       "data": "data/westerbork.geojson",
       "summary": "Westerbork had been a camp for Jewish refugees from Germany before the occupation authorities turned it into the main transit camp in the Netherlands. Every week, usually on a Tuesday, a train left for Auschwitz, Sobibór, Theresienstadt or Bergen-Belsen. Anne Frank and her family were deported from here in September 1944.",
-      "victims": "Almost 107,000 Jews and around 250 Sinti and Roma were deported from Westerbork. Only about 5,000 of them survived.",
-      "victims_short": "Almost 107,000 people deported",
+      "victims": "More than 100,000 Jews, and 245 Sinti and Roma, were deported from Westerbork. Only about 5,000 of the deportees survived.",
+      "victims_short": "More than 100,000 people deported",
       "boundary_note": "Outline: the former camp grounds as mapped today.",
       "sources": [
         {
-          "label": "Herinneringscentrum Kamp Westerbork",
-          "url": "https://kampwesterbork.nl/"
+          "label": "Herinneringscentrum Kamp Westerbork: the historic site",
+          "url": "https://www.kampwesterbork.nl/en/historic-site"
         }
       ],
       "layers": {

@@ -44,7 +44,7 @@ export const LAYER_INFO = {
   },
   crematoria: {
     label: 'Gas chambers and crematoria',
-    general: 'Places of mass murder and the destruction of bodies. Most were blown up or dismantled by the SS to hide the crimes, so what you see are mainly ruins or reconstructed outlines.',
+    general: 'Places of mass murder and the destruction of bodies. Not every camp had a gas chamber. At the killing centres the SS destroyed most of these buildings to hide the crimes, so what you see there are ruins or marked outlines. At several concentration camps they survive.',
     sources: [SRC.killing],
   },
   railway: {

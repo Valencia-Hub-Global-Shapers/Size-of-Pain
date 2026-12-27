@@ -172,13 +172,17 @@ async function main() {
     return `<svg class="swatch" viewBox="0 0 24 16" aria-hidden="true"><rect x="2" y="2" width="20" height="12" rx="2" fill="${fill}" fill-opacity="${isLine ? 0 : st.fillOpacity}" stroke="${st.color}" stroke-width="${Math.max(st.weight, 1.5)}" ${dash}/></svg>`;
   }
 
+  // A camp can name a layer more precisely than the general label.
+  const layerLabel = (kind) => (entry.layer_labels && entry.layer_labels[kind])
+    || LAYER_INFO[kind].label;
+
   function renderLayers() {
     const counts = camp.getCounts();
     const kinds = LAYER_ORDER.filter((k) => counts[k]);
     const fs = $('layerControls');
     fs.innerHTML = '<legend class="sr-only">Map layers</legend>';
     kinds.forEach((k) => {
-      const info = LAYER_INFO[k];
+      const label = layerLabel(k);
       const row = document.createElement('div');
       row.className = 'layer-row';
       const n = counts[k];
@@ -186,10 +190,10 @@ async function main() {
         <label>
           <input type="checkbox" data-layer="${k}" ${hidden.has(k) ? '' : 'checked'}>
           ${swatch(k)}
-          <span class="layer-name">${info.label}</span>
+          <span class="layer-name">${label}</span>
           <span class="layer-count">${k === 'boundary' ? '' : n}</span>
         </label>
-        <button type="button" class="info-btn" data-learn="${k}" aria-label="Learn more about ${info.label}">i</button>`;
+        <button type="button" class="info-btn" data-learn="${k}" aria-label="Learn more about ${label}">i</button>`;
       fs.appendChild(row);
       camp.setLayerVisibility(k, !hidden.has(k));
     });
@@ -213,7 +217,7 @@ async function main() {
     const raw = entry.layers && entry.layers[kind];
     const specific = raw && typeof raw === 'object' ? raw.text : raw;
     const count = camp.getCounts()[kind] || 0;
-    $('layerDialogTitle').innerHTML = `${swatch(kind)} ${escapeHtml(info.label)}`;
+    $('layerDialogTitle').innerHTML = `${swatch(kind)} ${escapeHtml(layerLabel(kind))}`;
     let html = '';
     if (specific) {
       html += `<h3>At ${escapeHtml(entry.short || entry.name)}</h3><p>${escapeHtml(specific)}</p>`;

@@ -1,10 +1,10 @@
 // numbers.js - fills the "In numbers" page: the city comparison, the
-// time, poison and train sections, and the camp size / death toll chart.
+// time and train sections, and the camp size / death toll chart.
 
 import { loadCamp, loadManifest } from './camps.js';
 import { shortName } from './geocode.js';
 import {
-  GENERAL_FIGURES, HUNGARY, PRESET_CITIES, SOURCES, TIME, ZYKLON,
+  GENERAL_FIGURES, HUNGARY, PRESET_CITIES, SOURCES, TIME,
 } from './figures.js';
 
 const $ = (id) => document.getElementById(id);
@@ -40,11 +40,14 @@ function setSources(node, sources, prefix = 'Sources: ') {
 function campFigure(c) {
   const victimSource = (c.sources || []).find((s) => /victim|number/i.test(s.label))
     || (c.sources || [])[0];
-  const isAuschwitz = c.id === 'birkenau';
+  const name = c.id === 'birkenau' ? 'Auschwitz' : (c.short || c.name);
+  // Concentration camp totals also count deaths from hunger, disease and
+  // exhaustion, so only camps used for extermination say "Murdered".
+  const verb = /extermination/i.test(c.type) ? 'Murdered' : 'Deaths';
   return {
     id: c.id,
     value: c.victims_count,
-    label: isAuschwitz ? 'Murdered at Auschwitz' : `Murdered at ${c.short || c.name}`,
+    label: `${verb} at ${name}`,
     caption: c.victims,
     source: victimSource,
     campId: c.id,
@@ -279,51 +282,7 @@ function setupTime() {
 }
 
 // ---------------------------------------------------------------------------
-// 03 Poison
-// ---------------------------------------------------------------------------
-
-function setupPoison() {
-  const grams = (ZYKLON.kgPerGassing * 1000) / ZYKLON.peoplePerGassing;
-  $('perPerson').textContent = `${grams} g`;
-  $('perPersonText').textContent = `of Zyklon B for each person. According to the camp commandant, `
-    + `about ${ZYKLON.kgPerGassing} kg, ${ZYKLON.kgPerGassing} one-kilogram tins, was used to kill `
-    + `${fmt(ZYKLON.peoplePerGassing)} people in one gas chamber. That is about the weight of a sugar cube per person.`;
-  const tins = $('tins');
-  for (let i = 0; i < ZYKLON.kgPerGassing; i += 1) tins.appendChild(el('span', { class: 'tin' }));
-  const people = $('people');
-  for (let i = 0; i < ZYKLON.peoplePerGassing; i += 1) people.appendChild(el('span', { class: 'dot' }));
-  people.setAttribute('aria-label', `${ZYKLON.kgPerGassing} tins of Zyklon B beside ${fmt(ZYKLON.peoplePerGassing)} dots, one for each person`);
-  $('poisonLegend').textContent = `Six tins, and ${fmt(ZYKLON.peoplePerGassing)} dots: one for each person.`;
-
-  const share = ZYKLON.deliveredTonnes / ZYKLON.lorryPayloadTonnes;
-  $('delivered').textContent = `${ZYKLON.deliveredTonnes} t`;
-  $('deliveredText').textContent = 'of Zyklon B was delivered to Auschwitz between 1942 and 1944. '
-    + 'By weight, all of it would fit on a single articulated lorry.';
-  drawLorry($('lorry'), share);
-  $('lorry').setAttribute('aria-label', `A lorry loaded to ${Math.round(share * 100)}% of its capacity of about ${ZYKLON.lorryPayloadTonnes} tonnes`);
-  $('deliveredNote').textContent = 'Part of it was used to disinfest clothing and barracks against the lice '
-    + 'that spread typhus; the rest was used in the gas chambers. Weights are of the cyanide content.';
-  setSources($('poisonSources'), [SOURCES.auschwitzZyklon, SOURCES.hoess, SOURCES.hayes, SOURCES.lorry]);
-}
-
-function drawLorry(svg, share) {
-  const loadW = 210 * Math.min(share, 1);
-  svg.innerHTML = `
-    <rect class="lorry-body" x="8" y="14" width="214" height="62" rx="4"/>
-    <rect class="lorry-load" x="10" y="16" width="${loadW.toFixed(1)}" height="58" rx="2"/>
-    <path class="lorry-cab" d="M230 34h44l26 22v20h-70z"/>
-    <path class="lorry-window" d="M276 40l18 16h-18z"/>
-    <circle class="lorry-wheel" cx="44" cy="84" r="11"/>
-    <circle class="lorry-wheel" cx="72" cy="84" r="11"/>
-    <circle class="lorry-wheel" cx="186" cy="84" r="11"/>
-    <circle class="lorry-wheel" cx="272" cy="84" r="11"/>
-    <text class="lorry-label" x="${(10 + loadW / 2).toFixed(1)}" y="50" text-anchor="middle">${ZYKLON.deliveredTonnes} t</text>
-    <text class="lorry-cap" x="8" y="108">Capacity about ${ZYKLON.lorryPayloadTonnes} t</text>`;
-  svg.setAttribute('xmlns', SVG_NS);
-}
-
-// ---------------------------------------------------------------------------
-// 04 Trains
+// 03 Trains
 // ---------------------------------------------------------------------------
 
 function setupTrains() {
@@ -343,7 +302,7 @@ function setupTrains() {
 }
 
 // ---------------------------------------------------------------------------
-// 05 Camps: size and death toll
+// 04 Camps: size and death toll
 // ---------------------------------------------------------------------------
 
 async function setupCampChart(manifest) {
@@ -394,7 +353,6 @@ async function setupCampChart(manifest) {
 
 async function main() {
   setupTime();
-  setupPoison();
   setupTrains();
   const manifest = await loadManifest();
   await setupCity(manifest);

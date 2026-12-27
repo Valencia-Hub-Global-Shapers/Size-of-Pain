@@ -40,9 +40,8 @@ explaining what it was at that camp.
 
 A third page, **In numbers** (`numbers.html`), sets documented figures
 beside familiar things: the victims compared with the population of your
-own city, the time it would take to read every name, the quantity of
-Zyklon B compared with a lorry load, the pace of the 1944 deportations
-from Hungary, and each camp's death toll against its size. Every figure
+own city, the time it would take to read every name, the pace of the
+1944 deportations from Hungary, and each camp's death toll against its size. Every figure
 lives in `src/figures.js` or `data/camps.json` (`victims_count`) with its
 source, and the landing page and map link to it. See [Adding another camp](#adding-another-camp)
 to add more.

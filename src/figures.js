@@ -19,22 +19,6 @@ export const SOURCES = {
     label: 'USHMM: Deportation of Hungarian Jews, 15 May 1944',
     url: 'https://www.ushmm.org/learn/timeline-of-events/1942-1945/deportation-of-hungarian-jews',
   },
-  auschwitzZyklon: {
-    label: 'Auschwitz-Birkenau Memorial and Museum: Zyklon B',
-    url: 'https://www.auschwitz.org/en/stop-denial/zyklon-b/',
-  },
-  hoess: {
-    label: 'J.-C. Pressac, Auschwitz: Technique and Operation of the Gas Chambers (1989), quoting Rudolf Höss',
-    url: 'https://phdn.org/archives/holocaust-history.org/auschwitz/pressac/technique-and-operation/pressac0471.shtml',
-  },
-  hayes: {
-    label: 'P. Hayes, From Cooperation to Complicity: Degussa in the Third Reich (2004), as summarised on Wikipedia',
-    url: 'https://en.wikipedia.org/wiki/Zyklon_B',
-  },
-  lorry: {
-    label: 'EU Directive 96/53/EC: maximum weight of 40 tonnes for an articulated lorry',
-    url: 'https://eur-lex.europa.eu/eli/dir/1996/53/oj',
-  },
 };
 
 /** Figures that are not tied to a single camp. */
@@ -49,8 +33,8 @@ export const GENERAL_FIGURES = [
   {
     id: 'children',
     value: 1500000,
-    label: 'Children murdered',
-    caption: 'As many as 1.5 million children were murdered, more than one million of them Jewish.',
+    label: 'Jewish children murdered',
+    caption: 'About 1.5 million Jewish children were murdered, along with tens of thousands of Romani children and many others.',
     source: SOURCES.ushmmChildren,
   },
   {
@@ -79,14 +63,6 @@ export const PRESET_CITIES = [
 export const TIME = {
   victims: 6000000,
   secondsPerName: 3,
-};
-
-/** Zyklon B figures. */
-export const ZYKLON = {
-  kgPerGassing: 6,
-  peoplePerGassing: 1500,
-  deliveredTonnes: 23.8,
-  lorryPayloadTonnes: 25,
 };
 
 /** Deportations from Hungary, 15 May to 9 July 1944. */
