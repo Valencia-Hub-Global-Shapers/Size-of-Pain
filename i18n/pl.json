@@ -198,7 +198,7 @@
       "readLegend": "Kwadraty to dni jednego roku.",
       "silence": "Uczczenie każdej ofiary minutą ciszy, jednej po drugiej, trwałoby {n} roku.",
       "silenceLegend": "Każdy pasek to jeden rok.",
-      "source": "Obliczono na podstawie liczby około sześciu milionów żydowskich ofiar (<a href=\"https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution\" target=\"_blank\" rel=\"noopener\">USHMM</a>). W <a href=\"https://collections.yadvashem.org/en/names\" target=\"_blank\" rel=\"noopener\">bazie nazwisk</a> Yad Vashem udało się odtworzyć większość nazwisk, ale ponad milion ofiar wciąż pozostaje bezimiennych."
+      "source": "Obliczono na podstawie liczby około sześciu milionów żydowskich ofiar (<a href=\"https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution\" target=\"_blank\" rel=\"noopener\">USHMM</a>). W <a href=\"https://collections.yadvashem.org/en/names\" target=\"_blank\" rel=\"noopener\">bazie nazwisk</a> Yad Vashem udało się odtworzyć większość nazwisk, ale około miliona ofiar wciąż pozostaje bezimiennych."
     },
     "trains": {
       "docTitle": "Deportacje z Węgier, 1944 | Size of Pain",
@@ -211,8 +211,7 @@
       "days": "Dni",
       "trains": "Pociągi",
       "perDay": "Osoby dziennie, średnio",
-      "about": "około {n}",
-      "atLeast": "co najmniej {n}"
+      "about": "około {n}"
     },
     "camps": {
       "docTitle": "Powierzchnia i liczba ofiar | Size of Pain",

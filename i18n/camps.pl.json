@@ -8,7 +8,7 @@
     "boundary_note": "Obrys: obecny teren miejsca pamięci w Birkenau. Obejmuje odcinki BI i BII, krematoria oraz teren poza ogrodzonymi odcinkami. Nieukończony odcinek BIII („Meksyk”) leżał na północ od BII.",
     "layers": {
       "boundary": "Obecny teren miejsca pamięci, obejmujący odcinki BI i BII, krematoria oraz teren poza ogrodzonymi odcinkami. Odcinki więźniarskie otaczał drut kolczasty pod napięciem. SS planowało jeszcze większy obóz: trzeciego odcinka, BIII, na północ od BII, nigdy nie ukończono.",
-      "sector": "Birkenau było podzielone na ogrodzone podobozy wewnętrzne. BIb był obozem męskim od marca 1942 roku. BIa był obozem kobiecym od sierpnia 1942 roku, a w lipcu 1943 roku obóz kobiecy objął także BIb. Na odcinku BII: BIIa był obozem kwarantanny, BIIb „obozem rodzinnym” dla Żydów z Theresienstadt, BIIc obozem dla Żydówek z Węgier, BIId obozem męskim, BIIe obozem dla rodzin Romów i Sinti, a BIIf szpitalem dla więźniów.",
+      "sector": "Birkenau było podzielone na ogrodzone podobozy wewnętrzne. BIb był obozem męskim od marca 1942 roku. BIa był obozem kobiecym od sierpnia 1942 roku, a w lipcu 1943 roku obóz kobiecy objął także BIb. Na odcinku BII: BIIa był obozem kwarantanny, BIIb „obozem rodzinnym” dla Żydów z Theresienstadt, BIIc obozem przejściowym dla Żydówek, BIId obozem męskim, BIIe obozem dla rodzin Romów i Sinti, a BIIf szpitalem dla więźniów.",
       "barracks": "Większość więźniów mieszkała w drewnianych barakach opartych na typowym projekcie stajni wojskowej, w których stłaczano po kilkaset osób, albo w murowanych blokach na odcinku BI z trzypoziomowymi pryczami. Wiele drewnianych baraków rozebrano po wojnie; często pozostały tylko kominy i fundamenty.",
       "watchtower": "Drewniane wieże strażnicze stały wzdłuż granicy obozu i ogrodzeń wewnętrznych. Strażnicy widzieli każdego, kto zbliżał się do drutów, i mogli do niego strzelać.",
       "crematoria": "Cztery duże budynki z komorami gazowymi i krematoriami (od II do V) działały od 1943 roku. Wcześniej jako komór gazowych używano dwóch przebudowanych domów wiejskich. Więźniowie Sonderkommando, zmuszani do pracy w tym miejscu, podpalili krematorium IV podczas buntu 7 października 1944 roku; później je rozebrano. Pozostałe trzy SS wysadziło w styczniu 1945 roku, aby zniszczyć dowody. Ich ruiny się zachowały.",
@@ -30,7 +30,7 @@
       "fence": "Zachowane linie ogrodzeń i mury. Między blokami 10 i 11, na otoczonym murem dziedzińcu, znajdowała się „Ściana Śmierci”, pod którą SS rozstrzelało tysiące więźniów.",
       "barracks": "Murowane bloki dwu- i trzykondygnacyjne, pierwotnie koszary Wojska Polskiego. W każdym przetrzymywano setki więźniów. Niektóre miały szczególne przeznaczenie: w bloku 10 prowadzono eksperymenty medyczne na kobietach, a blok 11 był więzieniem obozowym. W większości bloków mieszczą się dziś wystawy, w tym wystawy narodowe poświęcone ofiarom.",
       "watchtower": "Wieże strażnicze wzdłuż ogrodzenia.",
-      "other": "Budynki służące obozowi i SS: kuchnia obozowa, wartownia, szpital SS, administracja i biuro komendanta. Krematorium I, z pierwszą komorą gazową, stało tuż za ogrodzeniem części więźniarskiej."
+      "other": "Budynki służące obozowi i SS: kuchnia obozowa, wartownia, szpital SS, administracja i biuro komendanta. Krematorium I z komorą gazową znajduje się tuż za ogrodzeniem części więźniarskiej. Pierwsze masowe zagazowanie, we wrześniu 1941 roku, odbyło się w piwnicach bloku 11."
     }
   },
   "majdanek": {
@@ -95,8 +95,8 @@
   "stutthof": {
     "place": "Sztutowo, Polska",
     "type": "Obóz koncentracyjny",
-    "summary": "Stutthof, niedaleko Gdańska, utworzono dzień po niemieckiej napaści na Polskę. Był to pierwszy obóz poza przedwojennymi granicami Niemiec. Początkowo więziono w nim polskich cywilów; od 1944 roku przywieziono tu dziesiątki tysięcy Żydów, w tym wiele kobiet z krajów bałtyckich i Węgier. Wiele osób zginęło podczas marszów ewakuacyjnych w 1945 roku.",
-    "victims": "Z około 110 000 więźniów zmarło około 65 000, w tym około 28 000 Żydów.",
+    "summary": "Stutthof, niedaleko Gdańska, przyjął pierwszych więźniów 2 września 1939 roku, dzień po rozpoczęciu niemieckiej napaści na Polskę. Początkowo więziono w nim polskich cywilów; od 1944 roku przywieziono tu dziesiątki tysięcy Żydów, w tym wiele kobiet z krajów bałtyckich i Węgier. Wiele osób zginęło podczas marszów ewakuacyjnych w 1945 roku.",
+    "victims": "Z około 110 000 więźniów zmarło około 65 000, w tym około 27 000 Żydów.",
     "victims_short": "Zmarło około 65 000 więźniów",
     "boundary_note": "Obrys: obecny teren muzeum, z pierwotnym „starym obozem” w centrum.",
     "layers": {
@@ -186,7 +186,7 @@
     "place": "Fürstenberg/Havel, Niemcy",
     "type": "Obóz koncentracyjny dla kobiet",
     "summary": "Ravensbrück był największym obozem koncentracyjnym dla kobiet w Rzeszy Niemieckiej. Więziono tu kobiety z ponad 30 krajów; później dodano obóz męski oraz obóz dla dziewcząt i młodych kobiet. Więźniarki zmuszano do pracy, między innymi dla firmy Siemens, a wiele z nich poddano eksperymentom medycznym. Na początku 1945 roku SS zbudowało tu komorę gazową.",
-    "victims": "Więziono tu około 120 000 kobiet, 20 000 mężczyzn oraz 1200 dziewcząt i młodych kobiet. Dziesiątki tysięcy zmarły lub zostały zamordowane; ponieważ dokumenty zniszczono, szacunki znacznie się różnią.",
+    "victims": "Więziono tu około 120 000 kobiet i dzieci, 20 000 mężczyzn oraz 1200 dziewcząt i młodych kobiet. Dziesiątki tysięcy zmarły lub zostały zamordowane; ponieważ dokumenty zniszczono, szacunki znacznie się różnią.",
     "victims_short": "Zmarły dziesiątki tysięcy uwięzionych osób",
     "boundary_note": "Obrys: teren miejsca pamięci, obejmujący dawny obóz, osiedle SS i obóz Siemensa.",
     "layers": {
@@ -199,9 +199,9 @@
   "mauthausen": {
     "place": "Mauthausen, Austria",
     "type": "Obóz koncentracyjny",
-    "summary": "Mauthausen utworzono po aneksji Austrii, obok kamieniołomu granitu Wiener Graben. Więźniowie musieli wnosić ciężkie kamienie po 186 stopniach z kamieniołomu, zwanych „Schodami Śmierci”. Obóz był ośrodkiem sieci około 40 podobozów, wśród nich Gusen.",
-    "victims": "W Mauthausen i jego podobozach więziono co najmniej 190 000 osób; ponad 90 000 z nich zmarło.",
-    "victims_short": "Zmarło ponad 90 000 więźniów",
+    "summary": "Mauthausen utworzono po aneksji Austrii, obok kamieniołomu granitu Wiener Graben. Więźniowie musieli wnosić ciężkie kamienie po 186 stopniach z kamieniołomu, zwanych „Schodami Śmierci”. Obóz był ośrodkiem sieci ponad 40 podobozów, wśród nich Gusen.",
+    "victims": "W Mauthausen i jego podobozach więziono około 190 000 osób; co najmniej 90 000 z nich zmarło.",
+    "victims_short": "Zmarło co najmniej 90 000 więźniów",
     "boundary_note": "Obrys: teren miejsca pamięci wokół przypominającego twierdzę obozu głównego. Nie obejmuje kamieniołomu ani podobozów.",
     "layers": {
       "boundary": "Teren miejsca pamięci wokół obozu głównego, któremu granitowe mury nadawały wygląd twierdzy.",
@@ -230,8 +230,8 @@
     "place": "Hamburg, Niemcy",
     "type": "Obóz koncentracyjny",
     "summary": "Neuengamme, na południowo-wschodnim skraju Hamburga, zbudowano wokół cegielni prowadzonej przez przedsiębiorstwo SS DEST. Stał się największym obozem koncentracyjnym w północno-zachodnich Niemczech, z ponad 80 podobozami. Po wojnie na tym terenie zbudowano więzienia, które usunięto dopiero po 2000 roku.",
-    "victims": "W Neuengamme i jego podobozach więziono ponad 100 000 osób; ponad 42 900 z nich zmarło.",
-    "victims_short": "Zmarło ponad 42 900 więźniów",
+    "victims": "W Neuengamme i jego podobozach więziono ponad 100 000 osób; co najmniej 42 900 z nich zmarło.",
+    "victims_short": "Zmarło co najmniej 42 900 więźniów",
     "boundary_note": "Obrys: miejsce pamięci, obejmujące obóz więźniarski, cegielnię i teren SS.",
     "layers": {
       "boundary": "Miejsce pamięci, obejmujące obóz więźniarski, cegielnię i glinianki, w których więźniów zmuszano do pracy.",
@@ -286,7 +286,7 @@
   "westerbork": {
     "place": "Hooghalen, Holandia",
     "type": "Obóz przejściowy",
-    "summary": "Westerbork był obozem dla żydowskich uchodźców z Niemiec, zanim władze okupacyjne przekształciły go w główny obóz przejściowy w Holandii. Co tydzień, zwykle we wtorek, odjeżdżał stąd pociąg do Auschwitz, Sobiboru, Theresienstadt lub Bergen-Belsen. We wrześniu 1944 roku deportowano stąd Anne Frank i jej rodzinę.",
+    "summary": "Westerbork był obozem dla żydowskich uchodźców z Niemiec, zanim władze okupacyjne przekształciły go w główny obóz przejściowy w Holandii. Od lipca 1942 roku odjeżdżały stąd pociągi do Auschwitz, Sobiboru, Theresienstadt lub Bergen-Belsen, od 1943 roku zwykle we wtorki. We wrześniu 1944 roku deportowano stąd Anne Frank i jej rodzinę.",
     "victims": "Z Westerbork deportowano ponad 100 000 Żydów oraz 245 Sinti i Romów. Przeżyło tylko około 5000 deportowanych.",
     "victims_short": "Deportowano ponad 100 000 osób",
     "boundary_note": "Obrys: teren dawnego obozu według dzisiejszej mapy.",

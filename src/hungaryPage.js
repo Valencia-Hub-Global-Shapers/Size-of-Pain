@@ -13,7 +13,7 @@ function render() {
   $('trainSentence').textContent = t('numbers.trains.sentence', { perDay, perTrain });
   $('trainPeople').textContent = about(formatNumber(HUNGARY.people));
   $('trainDays').textContent = formatNumber(HUNGARY.days);
-  $('trainCount').textContent = t('numbers.trains.atLeast', { n: formatNumber(HUNGARY.trains) });
+  $('trainCount').textContent = formatNumber(HUNGARY.trains);
   $('trainPerDay').textContent = about(perDay);
   setSources(
     $('trainSources'),
