@@ -223,7 +223,8 @@ details p { max-width: 50em; padding: 0 20px 20px 62px; color: var(--ink-dim); }
 .tiles .mark { width: 26px; height: 26px; }
 .tiles-few { gap: 8px; }
 .tiles-few .mark { width: clamp(56px, 8vw, 88px); height: clamp(56px, 8vw, 88px); border-radius: 6px; }
-.tiles-grid { display: grid; grid-template-columns: repeat(10, 26px); }
+.tiles-grid { display: grid; grid-template-columns: repeat(10, minmax(0, 26px)); }
+.tiles-grid .mark { width: auto; height: auto; aspect-ratio: 1; }
 .days { display: grid; grid-template-columns: repeat(auto-fill, minmax(14px, 1fr)); gap: 3px; }
 .days .mark { aspect-ratio: 1; border-radius: 2px; }
 .years { display: flex; gap: 6px; }

@@ -3,7 +3,7 @@
 
 import { loadManifest } from './camps.js';
 import { $, el, listSources } from './dom.js';
-import { SOURCES } from './figures.js';
+import { PRESET_CITIES, SOURCES } from './figures.js';
 import {
   initI18n, onLanguageChange, pageUrl, showPage, t, translateCamp,
 } from './i18n.js';
@@ -39,6 +39,7 @@ function renderCamps(camps) {
 async function main() {
   listSources($('generalSources'), Object.values(SOURCES));
   listSources($('layerSources'), CAMP_SYSTEM_SOURCES);
+  listSources($('citySources'), [...new Set(PRESET_CITIES.map((c) => c.source))]);
   listSources($('mapSources'), MAP_SOURCES);
   await initI18n();
   const { camps } = await loadManifest();

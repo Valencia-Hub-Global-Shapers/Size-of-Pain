@@ -121,9 +121,8 @@ function renderCityResult(figure, city, population) {
     const pct = ratio * 100;
     params.percent = fixed(pct, pct < 1 ? 2 : Number(pct < 10));
     headline = t('numbers.city.share', params);
-    // "One in every 1" says nothing, so it is left out for large shares.
-    const oneIn = Math.round(1 / ratio);
-    if (oneIn > 1) headline += ` ${t('numbers.city.oneIn', { n: fmt(oneIn) })}`;
+    // Above one half, "one in every 2" would be too far from the share.
+    if (ratio <= 0.5) headline += ` ${t('numbers.city.oneIn', { n: fmt(1 / ratio) })}`;
   }
   $('cityHeadline').textContent = headline;
   const legend = renderTiles($('cityTiles'), ratio, city);
@@ -151,11 +150,11 @@ function setupCity(manifest) {
   let preset = null; // the built-in city shown, if any
   let chosen = false; // false while the page still shows its own example
   let population = NaN;
-  let note = () => ''; // writes the status line in the current language
+  let note = () => []; // the parts of the status line, in the current language
 
   function setNote(writeNote) {
     note = writeNote;
-    status.textContent = note();
+    status.replaceChildren(...[note()].flat());
   }
 
   function renderSelect() {
@@ -207,11 +206,11 @@ function setupCity(manifest) {
   }
 
   function usePreset(p) {
-    useCity(t(`cities.${p.id}`), p.population, () => t('numbers.city.approx', {
-      city: t(`cities.${p.id}`),
-      ofCity: ofPlace(t(`cities.${p.id}`)),
-      n: fmt(p.population),
-    }));
+    useCity(t(`cities.${p.id}`), p.population, () => {
+      const name = t(`cities.${p.id}`);
+      const params = { city: name, ofCity: ofPlace(name), n: fmt(p.population) };
+      return [`${t('numbers.city.official', params)} `, sourceLink(p.source), '.'];
+    });
     preset = p;
   }
 
