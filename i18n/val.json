@@ -198,7 +198,7 @@
       "readLegend": "Els quadrats són els dies d'un any.",
       "silence": "Guardar un minut de silenci per cada víctima, una darrere d'una altra, portaria {n} anys.",
       "silenceLegend": "Cada barra és un any.",
-      "source": "Calculat a partir de la xifra d'uns sis milions de víctimes jueves (<a href=\"https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution\" target=\"_blank\" rel=\"noopener\">USHMM</a>). La <a href=\"https://collections.yadvashem.org/en/names\" target=\"_blank\" rel=\"noopener\">base de dades de noms</a> de Yad Vashem ha recuperat la majoria dels noms, però més d'un milió de víctimes continuen sense nom."
+      "source": "Calculat a partir de la xifra d'uns sis milions de víctimes jueves (<a href=\"https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution\" target=\"_blank\" rel=\"noopener\">USHMM</a>). La <a href=\"https://collections.yadvashem.org/en/names\" target=\"_blank\" rel=\"noopener\">base de dades de noms</a> de Yad Vashem ha recuperat la majoria dels noms, però al voltant d'un milió de víctimes continuen sense nom."
     },
     "trains": {
       "docTitle": "Les deportacions des d'Hongria, 1944 | Size of Pain",
@@ -211,8 +211,7 @@
       "days": "Dies",
       "trains": "Trens",
       "perDay": "Persones al dia, de mitjana",
-      "about": "unes {n}",
-      "atLeast": "almenys {n}"
+      "about": "unes {n}"
     },
     "camps": {
       "docTitle": "Superfície i nombre de víctimes | Size of Pain",

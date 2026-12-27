@@ -25,11 +25,15 @@
         {
           "label": "Auschwitz-Birkenau Memorial and Museum: the demolition of the gas chambers",
           "url": "https://www.auschwitz.org/en/history/auschwitz-and-shoah/the-demolition-of-the-gas-chambers"
+        },
+        {
+          "label": "Auschwitz-Birkenau Memorial and Museum: organisation of Birkenau",
+          "url": "https://www.auschwitz.org/en/history/auschwitz-ii/the-organizational-structure"
         }
       ],
       "layers": {
         "boundary": "The present memorial grounds, which include sectors BI and BII, the crematoria and ground beyond the fenced sectors. The prisoner sectors were enclosed by electrified barbed wire. The SS planned an even larger camp: the third sector, BIII, to the north of BII, was never finished.",
-        "sector": "Birkenau was split into fenced sub-camps. BIb was the men's camp from March 1942. BIa was the women's camp from August 1942, and in July 1943 it took over BIb as well. In BII: BIIa was the quarantine camp, BIIb the “family camp” for Jews from Theresienstadt, BIIc a camp for Hungarian Jewish women, BIId the men's camp, BIIe the camp for Roma and Sinti families, and BIIf the prisoners' hospital.",
+        "sector": "Birkenau was split into fenced sub-camps. BIb was the men's camp from March 1942. BIa was the women's camp from August 1942, and in July 1943 it took over BIb as well. In BII: BIIa was the quarantine camp, BIIb the “family camp” for Jews from Theresienstadt, BIIc a transit camp for Jewish women, BIId the men's camp, BIIe the camp for Roma and Sinti families, and BIIf the prisoners' hospital.",
         "barracks": "Most prisoners lived in wooden barracks based on a standard army horse-stable design, each crowded with several hundred people, or in brick blocks in sector BI with three-tier bunks. Many wooden barracks were taken down after the war; often only chimneys and foundations remain.",
         "watchtower": "Wooden watchtowers lined the perimeter and the internal fences. Guards could see and shoot anyone approaching the wire.",
         "crematoria": "Four large gas chamber and crematorium buildings (II to V) operated from 1943. Before them, two converted farmhouses were used as gas chambers. Prisoners of the Sonderkommando, who were forced to work there, set fire to crematorium IV during their revolt on 7 October 1944, and it was later dismantled. The SS blew up the other three in January 1945 to destroy the evidence. Their ruins are preserved.",
@@ -59,6 +63,10 @@
         {
           "label": "Auschwitz-Birkenau Memorial and Museum: number of victims",
           "url": "https://www.auschwitz.org/en/history/the-number-of-victims/"
+        },
+        {
+          "label": "Auschwitz-Birkenau Memorial and Museum: gas chambers",
+          "url": "https://www.auschwitz.org/en/history/auschwitz-and-shoah/gas-chambers"
         }
       ],
       "layers": {
@@ -66,7 +74,7 @@
         "fence": "The surviving fence lines and walls. Between Blocks 10 and 11 a walled courtyard enclosed the “Death Wall”, where the SS shot thousands of prisoners.",
         "barracks": "Two- and three-storey brick blocks, originally Polish army barracks. Each held hundreds of prisoners. Some had special functions: Block 10 was used for medical experiments on women and Block 11 was the camp prison. Most blocks now house exhibitions, including national exhibitions about the victims.",
         "watchtower": "Guard towers along the perimeter fence.",
-        "other": "Buildings that served the camp and the SS: the camp kitchen, the guardhouse, the SS hospital, administration and the commandant's office. Crematorium I, with the first gas chamber, stood just outside the prisoner compound."
+        "other": "Buildings that served the camp and the SS: the camp kitchen, the guardhouse, the SS hospital, administration and the commandant's office. Crematorium I and its gas chamber are just outside the prisoner compound. The first mass gassing, in September 1941, took place in the cellars of Block 11."
       }
     },
     {
@@ -90,6 +98,10 @@
         {
           "label": "State Museum at Majdanek",
           "url": "https://www.majdanek.eu/"
+        },
+        {
+          "label": "Institute of National Remembrance: German camps in Poland",
+          "url": "https://eng.ipn.gov.pl/en/digital-resources/articles/7300,German-camps-in-Poland-1939-1945.html"
         }
       ],
       "layers": {
@@ -123,6 +135,10 @@
         {
           "label": "USHMM Holocaust Encyclopedia: Treblinka",
           "url": "https://encyclopedia.ushmm.org/content/en/article/treblinka"
+        },
+        {
+          "label": "Treblinka Museum: commemoration",
+          "url": "https://muzeumtreblinka.eu/en/commemoration/"
         }
       ],
       "layers": {
@@ -157,6 +173,10 @@
         {
           "label": "State Museum at Majdanek (Sobibór branch)",
           "url": "https://www.majdanek.eu/"
+        },
+        {
+          "label": "USHMM Holocaust Encyclopedia: Westerbork, with deportations to Sobibor",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/westerbork"
         }
       ],
       "layers": {
@@ -204,19 +224,27 @@
       "years": "1939–1945",
       "type": "Concentration camp",
       "data": "data/stutthof.geojson",
-      "summary": "Stutthof, near Gdańsk, was set up the day after the German invasion of Poland and was the first camp outside Germany's pre-war borders. It first held Polish civilians; from 1944 tens of thousands of Jews, many of them women from the Baltic states and Hungary, were brought here. Many died on the evacuation marches of 1945.",
-      "victims": "Of about 110,000 prisoners, around 65,000 died, including about 28,000 Jews.",
+      "summary": "Stutthof, near Gdańsk, received its first prisoners on 2 September 1939, the day after the German invasion of Poland began. It first held Polish civilians; from 1944 tens of thousands of Jews, many of them women from the Baltic states and Hungary, were brought here. Many died on the evacuation marches of 1945.",
+      "victims": "Of about 110,000 prisoners, around 65,000 died, including about 27,000 Jews.",
       "victims_short": "About 65,000 prisoners died",
       "victims_count": 65000,
       "boundary_note": "Outline: the present museum grounds, centred on the original “old camp”.",
       "sources": [
         {
-          "label": "Holocaust Educational Trust: Stutthof, with victim figures",
-          "url": "https://www.het.org.uk/stutthof"
-        },
-        {
           "label": "Stutthof Museum",
           "url": "https://stutthof.org/"
+        },
+        {
+          "label": "Memorial Museums portal: Stutthof Museum, with victim figures",
+          "url": "https://www.memorialmuseums.org/eng/staettens/view/395/Stutthof-Museum-and-Memorial"
+        },
+        {
+          "label": "Stutthof Museum: history of the camp, in Polish",
+          "url": "https://stutthof.org/historia-obozu/"
+        },
+        {
+          "label": "USHMM Holocaust Encyclopedia: Stutthof",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/stutthof"
         }
       ],
       "layers": {
@@ -362,7 +390,7 @@
       "type": "Concentration camp for women",
       "data": "data/ravensbrueck.geojson",
       "summary": "Ravensbrück was the largest concentration camp for women in the German Reich. Women from more than 30 countries were held here; a men's camp and a camp for girls and young women were added later. Prisoners were forced to work, among others for Siemens, and many were subjected to medical experiments. In early 1945 the SS built a gas chamber here.",
-      "victims": "About 120,000 women, 20,000 men and 1,200 girls and young women were imprisoned here. Tens of thousands died or were murdered; because records were destroyed, estimates vary widely.",
+      "victims": "About 120,000 women and children, 20,000 men and 1,200 girls and young women were imprisoned here. Tens of thousands died or were murdered; because records were destroyed, estimates vary widely.",
       "victims_short": "Tens of thousands of prisoners died",
       "boundary_note": "Outline: the memorial grounds, covering the former camp, the SS housing area and the Siemens camp.",
       "sources": [
@@ -386,9 +414,9 @@
       "years": "1938–1945",
       "type": "Concentration camp",
       "data": "data/mauthausen.geojson",
-      "summary": "Mauthausen was set up after the annexation of Austria, next to the Wiener Graben granite quarry. Prisoners had to carry heavy stones up the 186 steps from the quarry, known as the “Stairs of Death”. It was the centre of a network of about 40 sub-camps, among them Gusen.",
-      "victims": "At least 190,000 people were imprisoned in Mauthausen and its sub-camps; more than 90,000 of them died.",
-      "victims_short": "More than 90,000 prisoners died",
+      "summary": "Mauthausen was set up after the annexation of Austria, next to the Wiener Graben granite quarry. Prisoners had to carry heavy stones up the 186 steps from the quarry, known as the “Stairs of Death”. It was the centre of a network of more than 40 sub-camps, among them Gusen.",
+      "victims": "Around 190,000 people were imprisoned in Mauthausen and its sub-camps; at least 90,000 of them died.",
+      "victims_short": "At least 90,000 prisoners died",
       "victims_count": 90000,
       "boundary_note": "Outline: the memorial grounds around the fortress-like main camp. The quarry and the sub-camps are not included.",
       "sources": [
@@ -426,6 +454,14 @@
         {
           "label": "Flossenbürg Concentration Camp Memorial",
           "url": "https://www.gedenkstaette-flossenbuerg.de/"
+        },
+        {
+          "label": "Flossenbürg Concentration Camp Memorial: history of the camp",
+          "url": "https://www.gedenkstaette-flossenbuerg.de/en/history/flossenbuerg"
+        },
+        {
+          "label": "USHMM Holocaust Encyclopedia: Flossenbürg",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/flossenbuerg"
         }
       ],
       "layers": {
@@ -445,14 +481,18 @@
       "type": "Concentration camp",
       "data": "data/neuengamme.geojson",
       "summary": "Neuengamme, on the south-eastern edge of Hamburg, was built around a brickworks run by the SS company DEST. It became the largest concentration camp in north-western Germany, with more than 80 sub-camps. After the war, prisons were built on the site; they were only removed in the 2000s.",
-      "victims": "More than 100,000 people were imprisoned in Neuengamme and its sub-camps; more than 42,900 of them died.",
-      "victims_short": "More than 42,900 prisoners died",
+      "victims": "More than 100,000 people were imprisoned in Neuengamme and its sub-camps; at least 42,900 of them died.",
+      "victims_short": "At least 42,900 prisoners died",
       "victims_count": 42900,
       "boundary_note": "Outline: the memorial site, which covers the prisoner camp, the brickworks and the SS area.",
       "sources": [
         {
           "label": "Neuengamme Concentration Camp Memorial: the camp",
           "url": "https://www.kz-gedenkstaette-neuengamme.de/en/history/concentration-camp/"
+        },
+        {
+          "label": "Neuengamme Concentration Camp Memorial: short guide (PDF)",
+          "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2018/82890/pdf/NG_Kurzf_Engl_RZ_zus.pdf"
         }
       ],
       "layers": {
@@ -548,7 +588,7 @@
       "years": "1942–1945",
       "type": "Transit camp",
       "data": "data/westerbork.geojson",
-      "summary": "Westerbork had been a camp for Jewish refugees from Germany before the occupation authorities turned it into the main transit camp in the Netherlands. Every week, usually on a Tuesday, a train left for Auschwitz, Sobibór, Theresienstadt or Bergen-Belsen. Anne Frank and her family were deported from here in September 1944.",
+      "summary": "Westerbork had been a camp for Jewish refugees from Germany before the occupation authorities turned it into the main transit camp in the Netherlands. From July 1942 trains left for Auschwitz, Sobibór, Theresienstadt or Bergen-Belsen, from 1943 usually on a Tuesday. Anne Frank and her family were deported from here in September 1944.",
       "victims": "More than 100,000 Jews, and 245 Sinti and Roma, were deported from Westerbork. Only about 5,000 of the deportees survived.",
       "victims_short": "More than 100,000 people deported",
       "boundary_note": "Outline: the former camp grounds as mapped today.",
@@ -556,6 +596,10 @@
         {
           "label": "Herinneringscentrum Kamp Westerbork: the historic site",
           "url": "https://www.kampwesterbork.nl/en/historic-site"
+        },
+        {
+          "label": "USHMM Holocaust Encyclopedia: Westerbork",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/westerbork"
         }
       ],
       "layers": {

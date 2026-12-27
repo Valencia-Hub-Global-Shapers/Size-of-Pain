@@ -150,6 +150,6 @@ export const TIME = {
 /** Deportations from Hungary, 15 May to 9 July 1944. */
 export const HUNGARY = {
   people: 440000,
-  trains: 145,
+  trains: 147,
   days: 56,
 };

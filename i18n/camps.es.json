@@ -8,7 +8,7 @@
     "boundary_note": "Contorno: el recinto actual del memorial en Birkenau. Incluye los sectores BI y BII, los crematorios y terrenos situados más allá de los sectores vallados. El sector inacabado BIII («México») estaba al norte de BII.",
     "layers": {
       "boundary": "El recinto actual del memorial, que incluye los sectores BI y BII, los crematorios y terrenos situados más allá de los sectores vallados. Los sectores de los prisioneros estaban cercados con alambre de púas electrificado. Las SS planeaban un campo aún mayor: el tercer sector, BIII, al norte de BII, nunca se terminó.",
-      "sector": "Birkenau estaba dividido en subcampos vallados. BIb fue el campo de hombres desde marzo de 1942. BIa fue el campo de mujeres desde agosto de 1942, y en julio de 1943 pasó a ocupar también BIb. En BII: BIIa era el campo de cuarentena, BIIb el «campo de familias» para judíos de Theresienstadt, BIIc un campo para judías húngaras, BIId el campo de hombres, BIIe el campo para familias romaníes y sinti, y BIIf el hospital de prisioneros.",
+      "sector": "Birkenau estaba dividido en subcampos vallados. BIb fue el campo de hombres desde marzo de 1942. BIa fue el campo de mujeres desde agosto de 1942, y en julio de 1943 pasó a ocupar también BIb. En BII: BIIa era el campo de cuarentena, BIIb el «campo de familias» para judíos de Theresienstadt, BIIc un campo de tránsito para mujeres judías, BIId el campo de hombres, BIIe el campo para familias romaníes y sinti, y BIIf el hospital de prisioneros.",
       "barracks": "La mayoría de los prisioneros vivía en barracones de madera basados en un modelo estándar de establo militar, con varios cientos de personas hacinadas en cada uno, o en bloques de ladrillo del sector BI con literas de tres niveles. Muchos barracones de madera se desmontaron después de la guerra; a menudo solo quedan las chimeneas y los cimientos.",
       "watchtower": "Torres de vigilancia de madera bordeaban el perímetro y las vallas interiores. Los guardias podían ver y disparar a cualquiera que se acercara a la alambrada.",
       "crematoria": "Cuatro grandes edificios con cámaras de gas y crematorio (del II al V) funcionaron desde 1943. Antes se usaron como cámaras de gas dos casas de labranza adaptadas. Los prisioneros del Sonderkommando, obligados a trabajar allí, incendiaron el crematorio IV durante su sublevación del 7 de octubre de 1944, y después fue desmantelado. Las SS volaron los otros tres en enero de 1945 para destruir las pruebas. Sus ruinas se conservan.",
@@ -30,7 +30,7 @@
       "fence": "Las líneas de vallas y los muros que se conservan. Entre los bloques 10 y 11, un patio amurallado encerraba el «Muro de la Muerte», donde las SS fusilaron a miles de prisioneros.",
       "barracks": "Bloques de ladrillo de dos y tres plantas, en origen cuarteles del ejército polaco. Cada uno albergaba a cientos de prisioneros. Algunos tenían funciones especiales: el bloque 10 se usó para experimentos médicos con mujeres y el bloque 11 era la prisión del campo. La mayoría acoge hoy exposiciones, entre ellas las exposiciones nacionales sobre las víctimas.",
       "watchtower": "Torres de guardia a lo largo de la valla perimetral.",
-      "other": "Edificios al servicio del campo y de las SS: la cocina, el puesto de guardia, el hospital de las SS, la administración y la oficina del comandante. El crematorio I, con la primera cámara de gas, estaba justo fuera del recinto de los prisioneros."
+      "other": "Edificios al servicio del campo y de las SS: la cocina, el puesto de guardia, el hospital de las SS, la administración y la oficina del comandante. El crematorio I y su cámara de gas están justo fuera del recinto de los prisioneros. El primer asesinato masivo con gas, en septiembre de 1941, tuvo lugar en los sótanos del bloque 11."
     }
   },
   "majdanek": {
@@ -95,8 +95,8 @@
   "stutthof": {
     "place": "Sztutowo, Polonia",
     "type": "Campo de concentración",
-    "summary": "Stutthof, cerca de Gdansk, se creó al día siguiente de la invasión alemana de Polonia y fue el primer campo fuera de las fronteras alemanas anteriores a la guerra. Al principio encerró a civiles polacos; desde 1944 fueron traídos aquí decenas de miles de judíos, muchos de ellos mujeres de los países bálticos y de Hungría. Muchas personas murieron en las marchas de evacuación de 1945.",
-    "victims": "De unos 110.000 prisioneros, murieron alrededor de 65.000, entre ellos unos 28.000 judíos.",
+    "summary": "Stutthof, cerca de Gdansk, recibió a sus primeros prisioneros el 2 de septiembre de 1939, al día siguiente de comenzar la invasión alemana de Polonia. Al principio encerró a civiles polacos; desde 1944 fueron traídos aquí decenas de miles de judíos, muchos de ellos mujeres de los países bálticos y de Hungría. Muchas personas murieron en las marchas de evacuación de 1945.",
+    "victims": "De unos 110.000 prisioneros, murieron alrededor de 65.000, entre ellos unos 27.000 judíos.",
     "victims_short": "Murieron unos 65.000 prisioneros",
     "boundary_note": "Contorno: el recinto actual del museo, centrado en el «campo antiguo» original.",
     "layers": {
@@ -186,7 +186,7 @@
     "place": "Fürstenberg/Havel, Alemania",
     "type": "Campo de concentración para mujeres",
     "summary": "Ravensbrück fue el mayor campo de concentración para mujeres del Reich alemán. Aquí estuvieron presas mujeres de más de 30 países; más tarde se añadieron un campo de hombres y un campo para niñas y mujeres jóvenes. Las prisioneras fueron obligadas a trabajar, entre otras empresas para Siemens, y muchas fueron sometidas a experimentos médicos. A principios de 1945 las SS construyeron aquí una cámara de gas.",
-    "victims": "Unas 120.000 mujeres, 20.000 hombres y 1200 niñas y mujeres jóvenes estuvieron presos aquí. Decenas de miles murieron o fueron asesinados; como los registros fueron destruidos, las estimaciones varían mucho.",
+    "victims": "Unas 120.000 mujeres y niños, 20.000 hombres y 1200 niñas y mujeres jóvenes estuvieron presos aquí. Decenas de miles murieron o fueron asesinados; como los registros fueron destruidos, las estimaciones varían mucho.",
     "victims_short": "Murieron decenas de miles de personas presas",
     "boundary_note": "Contorno: el recinto del memorial, que abarca el antiguo campo, la zona residencial de las SS y el campo de Siemens.",
     "layers": {
@@ -199,9 +199,9 @@
   "mauthausen": {
     "place": "Mauthausen, Austria",
     "type": "Campo de concentración",
-    "summary": "Mauthausen se creó tras la anexión de Austria, junto a la cantera de granito Wiener Graben. Los prisioneros tenían que subir pesadas piedras por los 186 escalones de la cantera, conocidos como la «Escalera de la Muerte». Fue el centro de una red de unos 40 subcampos, entre ellos Gusen.",
-    "victims": "Al menos 190.000 personas estuvieron presas en Mauthausen y sus subcampos; más de 90.000 murieron.",
-    "victims_short": "Murieron más de 90.000 prisioneros",
+    "summary": "Mauthausen se creó tras la anexión de Austria, junto a la cantera de granito Wiener Graben. Los prisioneros tenían que subir pesadas piedras por los 186 escalones de la cantera, conocidos como la «Escalera de la Muerte». Fue el centro de una red de más de 40 subcampos, entre ellos Gusen.",
+    "victims": "Unas 190.000 personas estuvieron presas en Mauthausen y sus subcampos; al menos 90.000 murieron.",
+    "victims_short": "Murieron al menos 90.000 prisioneros",
     "boundary_note": "Contorno: el recinto del memorial en torno al campo principal, semejante a una fortaleza. La cantera y los subcampos no están incluidos.",
     "layers": {
       "boundary": "El recinto del memorial en torno al campo principal, cuyos muros de granito le daban aspecto de fortaleza.",
@@ -230,8 +230,8 @@
     "place": "Hamburgo, Alemania",
     "type": "Campo de concentración",
     "summary": "Neuengamme, en el extremo sureste de Hamburgo, se construyó en torno a una fábrica de ladrillos explotada por DEST, empresa de las SS. Llegó a ser el mayor campo de concentración del noroeste de Alemania, con más de 80 subcampos. Después de la guerra se construyeron cárceles en el lugar, que no se retiraron hasta la década de 2000.",
-    "victims": "Más de 100.000 personas estuvieron presas en Neuengamme y sus subcampos; más de 42.900 murieron.",
-    "victims_short": "Murieron más de 42.900 prisioneros",
+    "victims": "Más de 100.000 personas estuvieron presas en Neuengamme y sus subcampos; al menos 42.900 murieron.",
+    "victims_short": "Murieron al menos 42.900 prisioneros",
     "boundary_note": "Contorno: el memorial, que abarca el campo de prisioneros, la fábrica de ladrillos y la zona de las SS.",
     "layers": {
       "boundary": "El memorial, que incluye el campo de prisioneros, la fábrica de ladrillos y los pozos de arcilla donde los prisioneros eran obligados a trabajar.",
@@ -286,7 +286,7 @@
   "westerbork": {
     "place": "Hooghalen, Países Bajos",
     "type": "Campo de tránsito",
-    "summary": "Westerbork había sido un campo para refugiados judíos de Alemania antes de que las autoridades de ocupación lo convirtieran en el principal campo de tránsito de los Países Bajos. Cada semana, normalmente los martes, salía un tren hacia Auschwitz, Sobibór, Theresienstadt o Bergen-Belsen. Anne Frank y su familia fueron deportados desde aquí en septiembre de 1944.",
+    "summary": "Westerbork había sido un campo para refugiados judíos de Alemania antes de que las autoridades de ocupación lo convirtieran en el principal campo de tránsito de los Países Bajos. Desde julio de 1942 salieron trenes hacia Auschwitz, Sobibór, Theresienstadt o Bergen-Belsen, a partir de 1943 normalmente los martes. Anne Frank y su familia fueron deportados desde aquí en septiembre de 1944.",
     "victims": "Más de 100.000 judíos y 245 sinti y romaníes fueron deportados desde Westerbork. Solo sobrevivieron unos 5000 de los deportados.",
     "victims_short": "Más de 100.000 personas deportadas",
     "boundary_note": "Contorno: el recinto del antiguo campo tal como está cartografiado hoy.",

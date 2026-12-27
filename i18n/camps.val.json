@@ -8,7 +8,7 @@
     "boundary_note": "Contorn: el recinte actual del memorial a Birkenau. Inclou els sectors BI i BII, els crematoris i terrenys situats més enllà dels sectors tancats. El sector inacabat BIII («Mèxic») estava al nord de BII.",
     "layers": {
       "boundary": "El recinte actual del memorial, que inclou els sectors BI i BII, els crematoris i terrenys situats més enllà dels sectors tancats. Els sectors dels presoners estaven envoltats de filferro de pues electrificat. Les SS planejaven un camp encara més gran: el tercer sector, BIII, al nord de BII, no es va acabar mai.",
-      "sector": "Birkenau estava dividit en subcamps tancats. BIb va ser el camp d'homes des de març de 1942. BIa va ser el camp de dones des d'agost de 1942, i al juliol de 1943 va passar a ocupar també BIb. En BII: BIIa era el camp de quarantena, BIIb el «camp de famílies» per a jueus de Theresienstadt, BIIc un camp per a jueves hongareses, BIId el camp d'homes, BIIe el camp per a famílies romanís i sinti, i BIIf l'hospital de presoners.",
+      "sector": "Birkenau estava dividit en subcamps tancats. BIb va ser el camp d'homes des de març de 1942. BIa va ser el camp de dones des d'agost de 1942, i al juliol de 1943 va passar a ocupar també BIb. En BII: BIIa era el camp de quarantena, BIIb el «camp de famílies» per a jueus de Theresienstadt, BIIc un camp de trànsit per a dones jueves, BIId el camp d'homes, BIIe el camp per a famílies romanís i sinti, i BIIf l'hospital de presoners.",
       "barracks": "La majoria dels presoners vivia en barracots de fusta basats en un model estàndard d'estable militar, amb diversos centenars de persones amuntegades en cada un, o en blocs de rajola del sector BI amb lliteres de tres nivells. Molts barracots de fusta es van desmuntar després de la guerra; sovint només queden les xemeneies i els fonaments.",
       "watchtower": "Torres de vigilància de fusta vorejaven el perímetre i les tanques interiors. Els guardes podien veure i disparar a qualsevol persona que s'acostara al filferro.",
       "crematoria": "Quatre grans edificis amb cambres de gas i crematori (del II al V) van funcionar des de 1943. Abans es van usar com a cambres de gas dues cases de camp adaptades. Els presoners del Sonderkommando, obligats a treballar-hi, van incendiar el crematori IV durant la seua revolta del 7 d'octubre de 1944, i després va ser desmantellat. Les SS van volar els altres tres al gener de 1945 per a destruir les proves. Les ruïnes es conserven.",
@@ -30,7 +30,7 @@
       "fence": "Les línies de tanques i els murs que es conserven. Entre els blocs 10 i 11, un pati emmurallat tancava el «Mur de la Mort», on les SS van afusellar milers de presoners.",
       "barracks": "Blocs de rajola de dues i tres plantes, en origen casernes de l'exèrcit polonés. Cada un albergava centenars de presoners. Alguns tenien funcions especials: el bloc 10 es va usar per a experiments mèdics amb dones i el bloc 11 era la presó del camp. La majoria acull hui exposicions, entre elles les exposicions nacionals sobre les víctimes.",
       "watchtower": "Torres de guàrdia al llarg de la tanca perimetral.",
-      "other": "Edificis al servei del camp i de les SS: la cuina, el lloc de guàrdia, l'hospital de les SS, l'administració i l'oficina del comandant. El crematori I, amb la primera cambra de gas, estava just fora del recinte dels presoners."
+      "other": "Edificis al servei del camp i de les SS: la cuina, el lloc de guàrdia, l'hospital de les SS, l'administració i l'oficina del comandant. El crematori I i la seua cambra de gas estan just fora del recinte dels presoners. El primer assassinat massiu amb gas, al setembre de 1941, va tindre lloc als soterranis del bloc 11."
     }
   },
   "majdanek": {
@@ -95,8 +95,8 @@
   "stutthof": {
     "place": "Sztutowo, Polònia",
     "type": "Camp de concentració",
-    "summary": "Stutthof, prop de Gdansk, es va crear l'endemà de la invasió alemanya de Polònia i va ser el primer camp fora de les fronteres alemanyes anteriors a la guerra. Al principi va tancar civils polonesos; des de 1944 hi van ser portats desenes de milers de jueus, molts d'ells dones dels països bàltics i d'Hongria. Moltes persones van morir en les marxes d'evacuació de 1945.",
-    "victims": "D'uns 110.000 presoners, en van morir al voltant de 65.000, entre ells uns 28.000 jueus.",
+    "summary": "Stutthof, prop de Gdansk, va rebre els primers presoners el 2 de setembre de 1939, l'endemà de començar la invasió alemanya de Polònia. Al principi va tancar civils polonesos; des de 1944 hi van ser portats desenes de milers de jueus, molts d'ells dones dels països bàltics i d'Hongria. Moltes persones van morir en les marxes d'evacuació de 1945.",
+    "victims": "D'uns 110.000 presoners, en van morir al voltant de 65.000, entre ells uns 27.000 jueus.",
     "victims_short": "Van morir uns 65.000 presoners",
     "boundary_note": "Contorn: el recinte actual del museu, centrat en el «camp antic» original.",
     "layers": {
@@ -186,7 +186,7 @@
     "place": "Fürstenberg/Havel, Alemanya",
     "type": "Camp de concentració per a dones",
     "summary": "Ravensbrück va ser el camp de concentració per a dones més gran del Reich alemany. Ací van estar preses dones de més de 30 països; més tard s'hi van afegir un camp d'homes i un camp per a xiquetes i dones joves. Les presoneres van ser obligades a treballar, entre altres empreses per a Siemens, i moltes van ser sotmeses a experiments mèdics. A principis de 1945 les SS van construir ací una cambra de gas.",
-    "victims": "Unes 120.000 dones, 20.000 homes i 1.200 xiquetes i dones joves van estar presos ací. Desenes de milers van morir o van ser assassinats; com que els registres van ser destruïts, les estimacions varien molt.",
+    "victims": "Unes 120.000 dones i xiquets, 20.000 homes i 1.200 xiquetes i dones joves van estar presos ací. Desenes de milers van morir o van ser assassinats; com que els registres van ser destruïts, les estimacions varien molt.",
     "victims_short": "Van morir desenes de milers de persones preses",
     "boundary_note": "Contorn: el recinte del memorial, que comprén l'antic camp, la zona residencial de les SS i el camp de Siemens.",
     "layers": {
@@ -199,9 +199,9 @@
   "mauthausen": {
     "place": "Mauthausen, Àustria",
     "type": "Camp de concentració",
-    "summary": "Mauthausen es va crear després de l'annexió d'Àustria, al costat de la pedrera de granit Wiener Graben. Els presoners havien de pujar pesades pedres pels 186 escalons de la pedrera, coneguts com l'«Escala de la Mort». Va ser el centre d'una xarxa d'uns 40 subcamps, entre ells Gusen.",
-    "victims": "Almenys 190.000 persones van estar preses a Mauthausen i els seus subcamps; més de 90.000 van morir.",
-    "victims_short": "Van morir més de 90.000 presoners",
+    "summary": "Mauthausen es va crear després de l'annexió d'Àustria, al costat de la pedrera de granit Wiener Graben. Els presoners havien de pujar pesades pedres pels 186 escalons de la pedrera, coneguts com l'«Escala de la Mort». Va ser el centre d'una xarxa d'més de 40 subcamps, entre ells Gusen.",
+    "victims": "Unes 190.000 persones van estar preses a Mauthausen i els seus subcamps; almenys 90.000 van morir.",
+    "victims_short": "Van morir almenys 90.000 presoners",
     "boundary_note": "Contorn: el recinte del memorial al voltant del camp principal, semblant a una fortalesa. La pedrera i els subcamps no hi estan inclosos.",
     "layers": {
       "boundary": "El recinte del memorial al voltant del camp principal, els murs de granit del qual li donaven aspecte de fortalesa.",
@@ -230,8 +230,8 @@
     "place": "Hamburg, Alemanya",
     "type": "Camp de concentració",
     "summary": "Neuengamme, a l'extrem sud-est d'Hamburg, es va construir al voltant d'una fàbrica de rajoles explotada per DEST, empresa de les SS. Va arribar a ser el camp de concentració més gran del nord-oest d'Alemanya, amb més de 80 subcamps. Després de la guerra es van construir presons en el lloc, que no es van retirar fins a la dècada de 2000.",
-    "victims": "Més de 100.000 persones van estar preses a Neuengamme i els seus subcamps; més de 42.900 van morir.",
-    "victims_short": "Van morir més de 42.900 presoners",
+    "victims": "Més de 100.000 persones van estar preses a Neuengamme i els seus subcamps; almenys 42.900 van morir.",
+    "victims_short": "Van morir almenys 42.900 presoners",
     "boundary_note": "Contorn: el memorial, que comprén el camp de presoners, la fàbrica de rajoles i la zona de les SS.",
     "layers": {
       "boundary": "El memorial, que inclou el camp de presoners, la fàbrica de rajoles i les argileres on els presoners eren obligats a treballar.",
@@ -286,7 +286,7 @@
   "westerbork": {
     "place": "Hooghalen, Països Baixos",
     "type": "Camp de trànsit",
-    "summary": "Westerbork havia sigut un camp per a refugiats jueus d'Alemanya abans que les autoritats d'ocupació el convertiren en el principal camp de trànsit dels Països Baixos. Cada setmana, normalment els dimarts, eixia un tren cap a Auschwitz, Sobibór, Theresienstadt o Bergen-Belsen. Anne Frank i la seua família van ser deportats des d'ací al setembre de 1944.",
+    "summary": "Westerbork havia sigut un camp per a refugiats jueus d'Alemanya abans que les autoritats d'ocupació el convertiren en el principal camp de trànsit dels Països Baixos. Des de juliol de 1942 van eixir trens cap a Auschwitz, Sobibór, Theresienstadt o Bergen-Belsen, a partir de 1943 normalment els dimarts. Anne Frank i la seua família van ser deportats des d'ací al setembre de 1944.",
     "victims": "Més de 100.000 jueus i 245 sinti i romanís van ser deportats des de Westerbork. Només van sobreviure uns 5.000 dels deportats.",
     "victims_short": "Més de 100.000 persones deportades",
     "boundary_note": "Contorn: el recinte de l'antic camp tal com està cartografiat hui.",
