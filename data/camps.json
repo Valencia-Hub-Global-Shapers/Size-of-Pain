@@ -306,11 +306,15 @@
         {
           "label": "Dachau Concentration Camp Memorial Site: historical site",
           "url": "https://www.kz-gedenkstaette-dachau.de/en/historical-site/"
+        },
+        {
+          "label": "Dachau Concentration Camp Memorial Site: the barracks",
+          "url": "https://www.kz-gedenkstaette-dachau.de/en/historical-site/virtual-tour/barracks/"
         }
       ],
       "layers": {
         "boundary": "The prisoner camp, enclosed by a ditch, an electrified fence and a wall. Prisoners had to pass through the gate of the Jourhaus, with its slogan “Arbeit macht frei”.",
-        "barracks": "Thirty-four barracks lined the camp road, built for about 200 people each and later crammed with many more. Their foundations are marked in concrete; two have been reconstructed.",
+        "barracks": "Thirty-four barracks lined the camp road. Thirty of them housed prisoners; each was built for 200 people, and some later held up to 2,000. Two replicas stand today, and concrete marks the foundations of the other 32.",
         "watchtower": "Watchtowers along the perimeter, from which guards fired on prisoners near the fence.",
         "fence": "The perimeter ditch, fences and walls.",
         "memorial": "The International Monument (1968) on the roll-call square and the Catholic, Protestant, Jewish and Russian Orthodox memorials at the north end of the camp.",
