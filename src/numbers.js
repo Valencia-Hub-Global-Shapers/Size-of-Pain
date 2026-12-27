@@ -2,13 +2,19 @@
 // time, poison and train sections, and the camp size / death toll chart.
 
 import { loadCamp, loadManifest } from './camps.js';
-import { shortName } from './geocode.js';
+import { nominatimHeaders, shortName } from './geocode.js';
 import {
   GENERAL_FIGURES, HUNGARY, PRESET_CITIES, SOURCES, TIME, ZYKLON,
 } from './figures.js';
+import {
+  formatNumber, homeCity, initI18n, ofPlace, onLanguageChange, pageUrl, t, translateCamp,
+} from './i18n.js';
 
 const $ = (id) => document.getElementById(id);
-const fmt = (n) => Math.round(n).toLocaleString('en');
+const fmt = (n) => formatNumber(Math.round(n));
+const fixed = (n, digits) => formatNumber(n, {
+  minimumFractionDigits: digits, maximumFractionDigits: digits,
+});
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const MAX_TILES = 300;
 
@@ -24,8 +30,8 @@ function sourceLink(src) {
   return a;
 }
 
-function setSources(node, sources, prefix = 'Sources: ') {
-  node.textContent = prefix;
+function setSources(node, sources) {
+  node.textContent = `${t('numbers.sources')} `;
   sources.forEach((src, i) => {
     if (i) node.append('; ');
     node.append(sourceLink(src));
@@ -37,6 +43,19 @@ function setSources(node, sources, prefix = 'Sources: ') {
 // 01 City comparison
 // ---------------------------------------------------------------------------
 
+/** The entries of the figure list, in the current language. */
+function buildFigures(manifest) {
+  const general = GENERAL_FIGURES.map((f) => ({
+    ...f,
+    label: t(`figures.${f.id}.label`),
+    caption: t(`figures.${f.id}.caption`),
+  }));
+  const camps = manifest.camps
+    .filter((c) => c.victims_count && c.id !== 'auschwitz-i')
+    .map((c) => campFigure(translateCamp(c)));
+  return { general, camps };
+}
+
 function campFigure(c) {
   const victimSource = (c.sources || []).find((s) => /victim|number/i.test(s.label))
     || (c.sources || [])[0];
@@ -44,11 +63,19 @@ function campFigure(c) {
   return {
     id: c.id,
     value: c.victims_count,
-    label: isAuschwitz ? 'Murdered at Auschwitz' : `Murdered at ${c.short || c.name}`,
+    label: isAuschwitz
+      ? t('numbers.city.murderedAuschwitz')
+      : t('numbers.city.murderedAt', { camp: c.short || c.name }),
     caption: c.victims,
     source: victimSource,
     campId: c.id,
   };
+}
+
+/** "6,000,000 people"; some languages word round millions differently. */
+function people(n) {
+  const key = n % 1000000 === 0 ? 'numbers.city.peopleMillions' : 'numbers.city.people';
+  return t(key, { n: fmt(n) });
 }
 
 function parsePopulation(text) {
@@ -61,7 +88,7 @@ async function lookupPopulation(query) {
   const url = 'https://nominatim.openstreetmap.org/search?format=json&limit=5'
     + `&extratags=1&q=${encodeURIComponent(query)}`;
   const res = await fetch(url, {
-    headers: { Accept: 'application/json', 'Accept-Language': 'en' },
+    headers: nominatimHeaders(),
   });
   if (!res.ok) throw new Error('search failed');
   const results = await res.json();
@@ -92,9 +119,9 @@ function renderTiles(container, ratio, city) {
       t.style.setProperty('--fill', `${(frac * 100).toFixed(1)}%`);
       container.appendChild(t);
     }
-    let legend = `Each square is the entire population of ${city}.`;
+    let legend = t('numbers.city.squares', { city, ofCity: ofPlace(city) });
     if (whole > MAX_TILES) {
-      legend += ` Only the first ${MAX_TILES} are drawn; ${fmt(whole - MAX_TILES)} more are not shown.`;
+      legend += ` ${t('numbers.city.squaresCut', { shown: MAX_TILES, rest: fmt(whole - MAX_TILES) })}`;
     }
     return legend;
   }
@@ -104,24 +131,24 @@ function renderTiles(container, ratio, city) {
   for (let i = 0; i < 100; i += 1) {
     container.appendChild(el('span', { class: i < filled ? 'cell cell-on' : 'cell' }));
   }
-  return `The grid is the population of ${city}; each small square is 1% of it.`
-    + (ratio < 0.005 ? ' The marked square is larger than the true share.' : '');
+  const legend = t('numbers.city.grid', { city, ofCity: ofPlace(city) });
+  return ratio < 0.005 ? `${legend} ${t('numbers.city.gridSmall')}` : legend;
 }
 
 function renderCityResult(figure, city, population) {
   const ratio = figure.value / population;
+  const params = { people: people(figure.value), city, ofCity: ofPlace(city) };
   let headline;
   if (ratio >= 1) {
-    const times = ratio < 10 ? ratio.toFixed(1).replace(/\.0$/, '') : fmt(ratio);
-    headline = ratio < 1.05
-      ? `${fmt(figure.value)} people. As many as everyone living in ${city}.`
-      : `${fmt(figure.value)} people. That is everyone living in ${city}, ${times} times over.`;
+    params.times = ratio < 10 ? formatNumber(ratio, { maximumFractionDigits: 1 }) : fmt(ratio);
+    headline = t(ratio < 1.05 ? 'numbers.city.same' : 'numbers.city.times', params);
   } else {
     const pct = ratio * 100;
-    const pctText = pct < 1 ? pct.toFixed(2) : pct.toFixed(pct < 10 ? 1 : 0);
+    params.percent = fixed(pct, pct < 1 ? 2 : Number(pct < 10));
+    headline = t('numbers.city.share', params);
+    // "One in every 1" says nothing, so it is left out for large shares.
     const oneIn = Math.round(1 / ratio);
-    headline = `${fmt(figure.value)} people: ${pctText}% of the population of ${city}. `
-      + `One in every ${fmt(oneIn)} residents.`;
+    if (oneIn > 1) headline += ` ${t('numbers.city.oneIn', { n: fmt(oneIn) })}`;
   }
   $('cityHeadline').textContent = headline;
   const legend = renderTiles($('cityTiles'), ratio, city);
@@ -131,83 +158,128 @@ function renderCityResult(figure, city, population) {
   $('cityResult').hidden = false;
 }
 
-async function setupCity(manifest) {
+/** The built-in city with this name, in the current language or in English. */
+function findPreset(name) {
+  const wanted = name.toLowerCase();
+  return PRESET_CITIES.find((p) => (
+    [t(`cities.${p.id}`), p.name].some((n) => n.toLowerCase() === wanted)
+  ));
+}
+
+function setupCity(manifest) {
   const select = $('figureSelect');
-  const figures = new Map();
-  GENERAL_FIGURES.forEach((f) => {
-    figures.set(f.id, f);
-    select.appendChild(el('option', { value: f.id }, `${f.label} (${fmt(f.value)})`));
-  });
-  const group = el('optgroup', { label: 'By camp' });
-  manifest.camps
-    .filter((c) => c.victims_count && c.id !== 'auschwitz-i')
-    .forEach((c) => {
-      const f = campFigure(c);
-      figures.set(f.id, f);
-      group.appendChild(el('option', { value: f.id }, `${f.label} (${fmt(f.value)})`));
-    });
-  select.appendChild(group);
-
-  const params = new URLSearchParams(location.search);
-  const wanted = params.get('figure') === 'auschwitz-i' ? 'birkenau' : params.get('figure');
-  if (wanted && figures.has(wanted)) select.value = wanted;
-
-  let city = '';
-  let population = NaN;
   const status = $('cityStatus');
   const popInput = $('popInput');
   const cityInput = $('cityInput');
+  const figures = new Map();
+
+  let city = '';
+  let preset = null; // the built-in city shown, if any
+  let chosen = false; // false while the page still shows its own example
+  let population = NaN;
+  let note = () => ''; // writes the status line in the current language
+
+  function setNote(writeNote) {
+    note = writeNote;
+    status.textContent = note();
+  }
+
+  function renderSelect() {
+    const selected = select.value;
+    const { general, camps } = buildFigures(manifest);
+    const option = (f) => {
+      figures.set(f.id, f);
+      return el('option', { value: f.id }, `${f.label} (${fmt(f.value)})`);
+    };
+    const group = el('optgroup', { label: t('numbers.city.byCamp') });
+    group.append(...camps.map(option));
+    select.replaceChildren(...general.map(option), group);
+    if (figures.has(selected)) select.value = selected;
+  }
+
+  function renderPresets() {
+    const home = PRESET_CITIES.find((p) => p.id === homeCity());
+    const cities = [home, ...PRESET_CITIES.filter((p) => p !== home)];
+    $('presetRow').replaceChildren(...cities.map((p) => {
+      const b = el('button', { type: 'button', class: 'preset' }, t(`cities.${p.id}`));
+      b.addEventListener('click', () => {
+        chosen = true;
+        usePreset(p);
+      });
+      return b;
+    }));
+  }
 
   function update() {
     const figure = figures.get(select.value);
-    $('citySource').replaceChildren(figure.source ? sourceLink(figure.source) : 'see the camp page');
-    const cta = $('mapCta');
+    $('citySource').replaceChildren(
+      figure.source ? sourceLink(figure.source) : t('numbers.city.seeCamp')
+    );
     const mapParams = new URLSearchParams();
     mapParams.set('camp', figure.campId || 'birkenau');
     if (city) mapParams.set('q', city);
-    cta.href = `map.html?${mapParams}`;
+    $('mapCta').href = pageUrl(`map.html?${mapParams}`);
     if (city && population > 0) renderCityResult(figure, city, population);
   }
 
-  function useCity(name, pop, note = '') {
+  function useCity(name, pop, writeNote) {
     city = name;
+    preset = null;
     population = pop;
     cityInput.value = name;
-    popInput.value = pop > 0 ? fmt(pop) : '';
-    status.textContent = note;
+    popInput.value = fmt(pop);
+    setNote(writeNote);
     update();
+  }
+
+  function usePreset(p) {
+    useCity(t(`cities.${p.id}`), p.population, () => t('numbers.city.approx', {
+      city: t(`cities.${p.id}`),
+      ofCity: ofPlace(t(`cities.${p.id}`)),
+      n: fmt(p.population),
+    }));
+    preset = p;
+  }
+
+  function useHomeCity() {
+    usePreset(PRESET_CITIES.find((p) => p.id === homeCity()));
   }
 
   let request = 0;
   async function search(query) {
     const q = query.trim();
     if (!q) return;
-    const preset = PRESET_CITIES.find((p) => p.name.toLowerCase() === q.toLowerCase());
-    if (preset) {
-      useCity(preset.name, preset.population, `Approximate population of ${preset.name}: ${fmt(preset.population)}.`);
+    chosen = true;
+    const known = findPreset(q);
+    if (known) {
+      usePreset(known);
       return;
     }
     const req = ++request;
-    status.textContent = 'Looking up the population…';
+    setNote(() => t('numbers.city.lookingUp'));
     try {
       const r = await lookupPopulation(q);
       if (req !== request) return;
       if (!r.found) {
-        status.textContent = 'Place not found. Try another spelling, or type a population.';
+        setNote(() => t('numbers.city.notFound'));
       } else if (!r.population) {
         city = r.name;
+        preset = null;
         population = NaN;
         $('cityResult').hidden = true;
-        status.textContent = `No population recorded for ${r.name}. Type it in the Population box.`;
+        setNote(() => t('numbers.city.noPopulation', { city: r.name, ofCity: ofPlace(r.name) }));
         popInput.focus();
       } else {
-        const when = r.date ? ` (${r.date})` : '';
-        useCity(r.name, r.population, `Population of ${r.name} from OpenStreetMap: ${fmt(r.population)}${when}.`);
+        useCity(r.name, r.population, () => {
+          const n = fmt(r.population) + (r.date ? ` (${r.date})` : '');
+          return t('numbers.city.found', { city: r.name, ofCity: ofPlace(r.name), n });
+        });
       }
     } catch {
       if (req === request) {
         city = q;
-        status.textContent = 'Could not look up the population. Type it in the Population box.';
+        preset = null;
+        setNote(() => t('numbers.city.lookupFailed'));
         popInput.focus();
       }
     }
@@ -220,30 +292,41 @@ async function setupCity(manifest) {
   popInput.addEventListener('input', () => {
     const p = parsePopulation(popInput.value);
     if (p > 0) {
+      chosen = true;
       population = p;
-      if (!city) city = cityInput.value.trim() || 'your town';
+      if (!city) city = cityInput.value.trim() || t('numbers.city.yourTown');
       update();
     }
   });
   select.addEventListener('change', update);
 
-  const presets = $('presetRow');
-  PRESET_CITIES.forEach((p) => {
-    const b = el('button', { type: 'button', class: 'preset' }, p.name);
-    b.addEventListener('click', () => {
-      useCity(p.name, p.population, `Approximate population of ${p.name}: ${fmt(p.population)}.`);
-    });
-    presets.appendChild(b);
+  renderSelect();
+  renderPresets();
+
+  const params = new URLSearchParams(location.search);
+  const wanted = params.get('figure') === 'auschwitz-i' ? 'birkenau' : params.get('figure');
+  if (wanted && figures.has(wanted)) select.value = wanted;
+
+  onLanguageChange(() => {
+    renderSelect();
+    renderPresets();
+    if (!chosen) {
+      useHomeCity();
+      return;
+    }
+    if (preset) {
+      city = t(`cities.${preset.id}`);
+      cityInput.value = city;
+    }
+    if (population > 0) popInput.value = fmt(population);
+    setNote(note);
+    update();
   });
 
   update();
   const place = params.get('place');
-  if (place) {
-    search(place.split(',')[0]);
-  } else {
-    useCity(PRESET_CITIES[0].name, PRESET_CITIES[0].population,
-      `Approximate population of ${PRESET_CITIES[0].name}: ${fmt(PRESET_CITIES[0].population)}.`);
-  }
+  if (place) search(place.split(',')[0]);
+  else useHomeCity();
 }
 
 // ---------------------------------------------------------------------------
@@ -261,48 +344,51 @@ function renderStrip(container, total, filled, cls) {
   }
 }
 
-function setupTime() {
+function renderTime() {
   const seconds = TIME.victims * TIME.secondsPerName;
   const days = seconds / 86400;
-  $('readDays').textContent = `${Math.round(days)} days`;
-  $('readText').textContent = `to read six million names aloud, at ${TIME.secondsPerName} seconds `
-    + 'each, without stopping day or night. Almost seven months.';
+  const n = Math.round(days);
+  $('readDays').textContent = t('numbers.time.readDays', { n });
+  $('readText').textContent = t('numbers.time.readText', { seconds: TIME.secondsPerName });
   renderStrip($('readStrip'), 365, days, 'day');
-  $('readStrip').setAttribute('aria-label', `${Math.round(days)} of 365 days of a year`);
+  $('readStrip').setAttribute('aria-label', t('numbers.time.readStrip', { n }));
   $('readStrip').classList.add('year-days');
 
   const years = TIME.victims / (60 * 24 * 365.25);
-  $('silenceYears').textContent = `${years.toFixed(1)} years`;
-  $('silenceText').textContent = 'to keep one minute of silence for each victim, one after another.';
+  const yearsText = t('numbers.time.silenceYears', { n: fixed(years, 1) });
+  $('silenceYears').textContent = yearsText;
+  $('silenceText').textContent = t('numbers.time.silenceText');
   renderStrip($('silenceStrip'), 12, years, 'year');
-  $('silenceStrip').setAttribute('aria-label', `${years.toFixed(1)} years, shown as bars of one year each`);
+  $('silenceStrip').setAttribute('aria-label', t('numbers.time.silenceStrip', { years: yearsText }));
 }
 
 // ---------------------------------------------------------------------------
 // 03 Poison
 // ---------------------------------------------------------------------------
 
-function setupPoison() {
+function renderPoison() {
   const grams = (ZYKLON.kgPerGassing * 1000) / ZYKLON.peoplePerGassing;
-  $('perPerson').textContent = `${grams} g`;
-  $('perPersonText').textContent = `of Zyklon B for each person. According to the camp commandant, `
-    + `about ${ZYKLON.kgPerGassing} kg, ${ZYKLON.kgPerGassing} one-kilogram tins, was used to kill `
-    + `${fmt(ZYKLON.peoplePerGassing)} people in one gas chamber. That is about the weight of a sugar cube per person.`;
-  const tins = $('tins');
-  for (let i = 0; i < ZYKLON.kgPerGassing; i += 1) tins.appendChild(el('span', { class: 'tin' }));
-  const people = $('people');
-  for (let i = 0; i < ZYKLON.peoplePerGassing; i += 1) people.appendChild(el('span', { class: 'dot' }));
-  people.setAttribute('aria-label', `${ZYKLON.kgPerGassing} tins of Zyklon B beside ${fmt(ZYKLON.peoplePerGassing)} dots, one for each person`);
-  $('poisonLegend').textContent = `Six tins, and ${fmt(ZYKLON.peoplePerGassing)} dots: one for each person.`;
+  const params = { kg: ZYKLON.kgPerGassing, people: fmt(ZYKLON.peoplePerGassing) };
+  $('perPerson').textContent = `${formatNumber(grams)} g`;
+  $('perPersonText').textContent = t('numbers.poison.perPerson', params);
+  $('tins').replaceChildren(
+    ...Array.from({ length: ZYKLON.kgPerGassing }, () => el('span', { class: 'tin' }))
+  );
+  $('people').replaceChildren(
+    ...Array.from({ length: ZYKLON.peoplePerGassing }, () => el('span', { class: 'dot' }))
+  );
+  $('people').setAttribute('aria-label', t('numbers.poison.dots', params));
+  $('poisonLegend').textContent = t('numbers.poison.legend', params);
 
   const share = ZYKLON.deliveredTonnes / ZYKLON.lorryPayloadTonnes;
-  $('delivered').textContent = `${ZYKLON.deliveredTonnes} t`;
-  $('deliveredText').textContent = 'of Zyklon B was delivered to Auschwitz between 1942 and 1944. '
-    + 'By weight, all of it would fit on a single articulated lorry.';
+  $('delivered').textContent = `${formatNumber(ZYKLON.deliveredTonnes)} t`;
+  $('deliveredText').textContent = t('numbers.poison.delivered');
   drawLorry($('lorry'), share);
-  $('lorry').setAttribute('aria-label', `A lorry loaded to ${Math.round(share * 100)}% of its capacity of about ${ZYKLON.lorryPayloadTonnes} tonnes`);
-  $('deliveredNote').textContent = 'Part of it was used to disinfest clothing and barracks against the lice '
-    + 'that spread typhus; the rest was used in the gas chambers. Weights are of the cyanide content.';
+  $('lorry').setAttribute('aria-label', t('numbers.poison.lorry', {
+    percent: Math.round(share * 100),
+    tonnes: ZYKLON.lorryPayloadTonnes,
+  }));
+  $('deliveredNote').textContent = t('numbers.poison.deliveredNote');
   setSources($('poisonSources'), [SOURCES.auschwitzZyklon, SOURCES.hoess, SOURCES.hayes, SOURCES.lorry]);
 }
 
@@ -317,8 +403,8 @@ function drawLorry(svg, share) {
     <circle class="lorry-wheel" cx="72" cy="84" r="11"/>
     <circle class="lorry-wheel" cx="186" cy="84" r="11"/>
     <circle class="lorry-wheel" cx="272" cy="84" r="11"/>
-    <text class="lorry-label" x="${(10 + loadW / 2).toFixed(1)}" y="50" text-anchor="middle">${ZYKLON.deliveredTonnes} t</text>
-    <text class="lorry-cap" x="8" y="108">Capacity about ${ZYKLON.lorryPayloadTonnes} t</text>`;
+    <text class="lorry-label" x="${(10 + loadW / 2).toFixed(1)}" y="50" text-anchor="middle">${formatNumber(ZYKLON.deliveredTonnes)} t</text>
+    <text class="lorry-cap" x="8" y="108">${t('numbers.poison.capacity', { tonnes: ZYKLON.lorryPayloadTonnes })}</text>`;
   svg.setAttribute('xmlns', SVG_NS);
 }
 
@@ -326,25 +412,28 @@ function drawLorry(svg, share) {
 // 04 Trains
 // ---------------------------------------------------------------------------
 
-function setupTrains() {
-  const perDay = HUNGARY.people / HUNGARY.days;
-  const perTrain = HUNGARY.people / HUNGARY.trains;
+function renderTrains() {
+  const perDay = fmt(Math.round(HUNGARY.people / HUNGARY.days / 100) * 100);
+  const perTrain = fmt(Math.round(HUNGARY.people / HUNGARY.trains / 100) * 100);
   $('trainPeople').textContent = `~${fmt(HUNGARY.people)}`;
   $('trainDays').textContent = String(HUNGARY.days);
   $('trainCount').textContent = `${HUNGARY.trains}+`;
-  $('trainPerDay').textContent = `~${fmt(Math.round(perDay / 100) * 100)}`;
+  $('trainPerDay').textContent = `~${perDay}`;
   const strip = $('dayStrip');
-  for (let i = 0; i < HUNGARY.days; i += 1) strip.appendChild(el('span', { class: 'daymark' }));
-  strip.setAttribute('aria-label', `${HUNGARY.days} days`);
-  $('trainSentence').textContent = `Every day for eight weeks, on average, a town of about `
-    + `${fmt(Math.round(perDay / 100) * 100)} people was forced onto trains, around `
-    + `${fmt(Math.round(perTrain / 100) * 100)} people to each train. Most were murdered on arrival at Auschwitz.`;
+  strip.replaceChildren(
+    ...Array.from({ length: HUNGARY.days }, () => el('span', { class: 'daymark' }))
+  );
+  strip.setAttribute('aria-label', t('numbers.trains.strip', { n: HUNGARY.days }));
+  $('trainSentence').textContent = t('numbers.trains.sentence', { perDay, perTrain });
   setSources($('trainSources'), [SOURCES.ushmmHungaryTimeline, SOURCES.ushmmHungary]);
 }
 
 // ---------------------------------------------------------------------------
 // 05 Camps: size and death toll
 // ---------------------------------------------------------------------------
+
+/** Camps built only for killing; read from the original English type. */
+const isKillingCentre = (c) => /extermination camp$/i.test(c.type) && !/concentration/i.test(c.type);
 
 async function setupCampChart(manifest) {
   const camps = manifest.camps.filter((c) => c.victims_count && c.id !== 'auschwitz-i');
@@ -353,19 +442,33 @@ async function setupCampChart(manifest) {
     .map((c, i) => ({ c, stats: data[i] && data[i].stats }))
     .filter((r) => r.stats)
     .sort((a, b) => b.c.victims_count - a.c.victims_count);
+  renderCampChart(rows);
+  onLanguageChange(() => renderCampChart(rows));
+}
+
+function renderCampChart(rows) {
   const max = Math.max(...rows.map((r) => r.c.victims_count));
   const chart = $('campChart');
+  chart.innerHTML = '';
 
   const head = el('div', { class: 'bar-row bar-head', 'aria-hidden': 'true' });
-  head.append(el('span', {}, 'Camp'), el('span', {}, 'Victims'), el('span', { class: 'bar-area' }, 'Area'));
+  head.append(
+    el('span', {}, t('numbers.camps.camp')),
+    el('span', {}, t('numbers.camps.victims')),
+    el('span', { class: 'bar-area' }, t('numbers.camps.area'))
+  );
   chart.appendChild(head);
 
-  rows.forEach(({ c, stats }) => {
+  rows.forEach(({ c: original, stats }) => {
+    const c = translateCamp(original);
+    const area = formatNumber(stats.area_km2);
     const name = c.id === 'birkenau' ? 'Auschwitz' : (c.short || c.name);
     const row = el('a', {
-      class: `bar-row${/extermination camp$/i.test(c.type) && !/concentration/i.test(c.type) ? ' is-killing' : ''}`,
-      href: `map.html?camp=${encodeURIComponent(c.id)}`,
-      title: `${c.victims_short}. Outline area ${stats.area_km2} km², about ${fmt(stats.pitches)} football pitches.`,
+      class: `bar-row${isKillingCentre(original) ? ' is-killing' : ''}`,
+      href: pageUrl(`map.html?camp=${encodeURIComponent(c.id)}`),
+      title: t('numbers.camps.rowTitle', {
+        victims: c.victims_short, area, pitches: fmt(stats.pitches),
+      }),
     });
     row.appendChild(el('span', { class: 'bar-name' }, name));
     const track = el('span', { class: 'bar-track' });
@@ -374,34 +477,43 @@ async function setupCampChart(manifest) {
     track.appendChild(bar);
     track.appendChild(el('span', { class: 'bar-value' }, fmt(c.victims_count)));
     row.appendChild(track);
-    row.appendChild(el('span', { class: 'bar-area' }, `${stats.area_km2} km²`));
+    row.appendChild(el('span', { class: 'bar-area' }, `${area} km²`));
     chart.appendChild(row);
   });
 
   const legend = el('p', { class: 'tiles-legend' });
-  legend.innerHTML = '<span class="key key-killing"></span> Camps built only for killing &nbsp; '
-    + '<span class="key"></span> Concentration camps, some with gas chambers';
+  legend.innerHTML = `<span class="key key-killing"></span> ${t('numbers.camps.legendKilling')} &nbsp; `
+    + `<span class="key"></span> ${t('numbers.camps.legendOther')}`;
   chart.appendChild(legend);
 
   const belzec = rows.find((r) => r.c.id === 'belzec');
   const birkenau = rows.find((r) => r.c.id === 'birkenau');
   if (belzec && birkenau) {
-    $('campCallout').textContent = `At Bełżec, at least ${fmt(belzec.c.victims_count)} people were murdered `
-      + `on grounds that today cover ${belzec.stats.area_km2} km², about ${fmt(belzec.stats.pitches)} football pitches. `
-      + `Birkenau's outline alone is ${Math.round(birkenau.stats.area_km2 / belzec.stats.area_km2)} times larger.`;
+    $('campCallout').textContent = t('numbers.camps.callout', {
+      victims: fmt(belzec.c.victims_count),
+      area: formatNumber(belzec.stats.area_km2),
+      pitches: fmt(belzec.stats.pitches),
+      times: Math.round(birkenau.stats.area_km2 / belzec.stats.area_km2),
+    });
   }
 }
 
+function renderFixedSections() {
+  renderTime();
+  renderPoison();
+  renderTrains();
+}
+
 async function main() {
-  setupTime();
-  setupPoison();
-  setupTrains();
+  await initI18n();
+  renderFixedSections();
+  onLanguageChange(renderFixedSections);
   const manifest = await loadManifest();
-  await setupCity(manifest);
+  setupCity(manifest);
   await setupCampChart(manifest);
 }
 
 main().catch((err) => {
   console.error(err);
-  $('cityStatus').textContent = 'Could not load the data for this page.';
+  $('cityStatus').textContent = t('numbers.loadError');
 });

@@ -1,0 +1,289 @@
+{
+  "birkenau": {
+    "place": "Oświęcim (Brzezinka), Polonia",
+    "type": "Campo de concentración y exterminio",
+    "summary": "Construido por la Alemania nazi en la Polonia ocupada, Birkenau llegó a ser el mayor de los campos de Auschwitz y el principal lugar del asesinato de los judíos de Europa. La mayoría de los deportados fueron enviados directamente de los trenes a las cámaras de gas; otros fueron sometidos a trabajo esclavo en condiciones pensadas para matar.",
+    "victims": "Al menos 1,1 millones de personas fueron asesinadas en Auschwitz, cerca de 1 millón de ellas judías, la mayoría aquí, en Birkenau. También fueron asesinados polacos, romaníes y sinti, prisioneros de guerra soviéticos y personas de otras nacionalidades.",
+    "victims_short": "Al menos 1,1 millones de personas asesinadas en Auschwitz",
+    "boundary_note": "Contorno: el perímetro vallado de los sectores BI y BII. El sector inacabado BIII («México»), al oeste, haría el campo aún mayor.",
+    "layers": {
+      "boundary": "El perímetro de los sectores BI y BII, el núcleo construido de Birkenau, cercado con alambre de púas electrificado. Las SS planeaban un campo aún mayor: el tercer sector, BIII, estaba en construcción cuando se evacuó el campo y no se dibuja aquí.",
+      "sector": "Birkenau estaba dividido en subcampos vallados. BIa y BIb albergaron al principio a hombres y después pasaron a ser el campo de mujeres. En BII: BIIa era el campo de cuarentena, BIIb el «campo de familias» para judíos de Theresienstadt, BIIc un campo para judías húngaras, BIId el campo de hombres, BIIe el campo para familias romaníes y sinti, y BIIf el hospital de prisioneros.",
+      "barracks": "La mayoría de los prisioneros vivía en barracones de madera basados en un modelo estándar de establo militar, con varios cientos de personas hacinadas en cada uno, o en bloques de ladrillo del sector BI con literas de tres niveles. Muchos barracones de madera se desmontaron después de la guerra; a menudo solo quedan las chimeneas y los cimientos.",
+      "watchtower": "Torres de vigilancia de madera bordeaban el perímetro y las vallas interiores. Los guardias podían ver y disparar a cualquiera que se acercara a la alambrada.",
+      "crematoria": "Cuatro grandes edificios con cámaras de gas y crematorio (del II al V) funcionaron desde 1943. Antes se usaron como cámaras de gas dos casas de labranza adaptadas. A finales de 1944 y en enero de 1945 las SS volaron los crematorios para destruir las pruebas; sus ruinas se conservan tal como quedaron.",
+      "railway": "En la primavera de 1944 la vía férrea se prolongó a través de la puerta principal hasta una rampa dentro del campo, entre los sectores BI y BII y cerca de los crematorios II y III. Aquí llegaron cientos de miles de judíos húngaros deportados ese año, y médicos de las SS seleccionaban a los pocos que consideraban aptos para el trabajo. Los demás eran enviados directamente a las cámaras de gas.",
+      "other": "Edificios que mantenían el campo en funcionamiento: la «Sauna», donde se rapaba, desinfectaba y registraba a los recién llegados; los almacenes «Kanada», donde se clasificaban las pertenencias robadas; cocinas, letrinas, lavabos y edificios de la guardia.",
+      "memorial": "El Monumento Internacional a las Víctimas del campo, inaugurado en 1967, se encuentra al final de la rampa ferroviaria, entre las ruinas de los crematorios II y III."
+    }
+  },
+  "auschwitz-i": {
+    "name": "Auschwitz I (campo principal)",
+    "place": "Oświęcim, Polonia",
+    "type": "Campo de concentración",
+    "summary": "El primer campo y el principal del complejo de Auschwitz, instalado en antiguos cuarteles del ejército polaco. Sus primeros prisioneros fueron presos políticos polacos; después encerró a personas de toda Europa y fue el centro administrativo de Birkenau y de decenas de subcampos. Los primeros experimentos con el gas Zyklon B se realizaron aquí en 1941.",
+    "victims": "Parte del complejo de Auschwitz, donde al menos 1,1 millones de personas fueron asesinadas, cerca de 1 millón de ellas judías.",
+    "victims_short": "Parte de Auschwitz, donde fueron asesinadas al menos 1,1 millones de personas",
+    "boundary_note": "Contorno: el recinto vallado de los prisioneros tal como está cartografiado hoy. El campo en sentido amplio, con los edificios de las SS, los talleres y la zona circundante, era bastante mayor.",
+    "layers": {
+      "boundary": "La doble valla de alambre de púas electrificado en torno a los bloques de los prisioneros, con un muro de hormigón en una parte.",
+      "fence": "Las líneas de vallas y los muros que se conservan. Entre los bloques 10 y 11, un patio amurallado encerraba el «Muro de la Muerte», donde las SS fusilaron a miles de prisioneros.",
+      "barracks": "Bloques de ladrillo de dos y tres plantas, en origen cuarteles del ejército polaco. Cada uno albergaba a cientos de prisioneros. Algunos tenían funciones especiales: el bloque 10 se usó para experimentos médicos con mujeres y el bloque 11 era la prisión del campo. La mayoría acoge hoy exposiciones, entre ellas las exposiciones nacionales sobre las víctimas.",
+      "watchtower": "Torres de guardia a lo largo de la valla perimetral.",
+      "other": "Edificios al servicio del campo y de las SS: la cocina, el puesto de guardia, el hospital de las SS, la administración y la oficina del comandante. El crematorio I, con la primera cámara de gas, estaba justo fuera del recinto de los prisioneros."
+    }
+  },
+  "majdanek": {
+    "place": "Lublin, Polonia",
+    "type": "Campo de concentración y exterminio",
+    "summary": "Construido en las afueras de Lublin, Majdanek encerró a prisioneros de unos 30 países y se usó también para asesinar a judíos durante la «Aktion Reinhardt». El 3 de noviembre de 1943, en la operación que las SS llamaron «Fiesta de la Cosecha», unos 18.000 judíos fueron fusilados aquí en un solo día. El Ejército Rojo llegó al campo en julio de 1944, y este se conserva en gran parte.",
+    "victims": "Al menos 78.000 personas fueron asesinadas en Majdanek, unas 60.000 de ellas judías, según el Museo Estatal de Majdanek.",
+    "victims_short": "Al menos 78.000 personas asesinadas",
+    "boundary_note": "Contorno: el recinto actual del memorial, que abarca la mayor parte del campo histórico.",
+    "layers": {
+      "boundary": "El recinto del memorial, que incluye los campos de prisioneros, la zona de las SS y el lugar de los fusilamientos masivos.",
+      "fence": "El campo estaba dividido en cinco «campos» de prisioneros, cada uno cercado con alambre de púas y separado por pasillos de guardia. Partes de las vallas se han reconstruido.",
+      "barracks": "En cada campo se alineaban barracones de madera, muchos de un modelo prefabricado de establo. Algunos se conservan o se reconstruyeron; en otros lugares están señalados los cimientos.",
+      "watchtower": "Torres de vigilancia a lo largo de la doble valla y entre los campos.",
+      "crematoria": "Las cámaras de gas junto a los baños, el crematorio antiguo de 1942 y el crematorio nuevo de 1943. Detrás del crematorio nuevo estaban las zanjas de ejecución usadas en noviembre de 1943.",
+      "memorial": "El Monumento a la Lucha y al Martirio, en la entrada, y el Mausoleo con cúpula, construido en 1969 sobre un túmulo de cenizas humanas.",
+      "other": "Baños y cámaras de desinfección, cocinas, puestos de guardia y edificios de las SS. Varios barracones acogen hoy exposiciones, que incluyen miles de zapatos arrebatados a las víctimas."
+    }
+  },
+  "treblinka": {
+    "place": "cerca de Małkinia, Polonia",
+    "type": "Campo de exterminio",
+    "summary": "Treblinka II se construyó con un solo propósito: asesinar a judíos, sobre todo del gueto de Varsovia, como parte de la «Aktion Reinhardt». Casi todas las personas que llegaban eran asesinadas en pocas horas. Los prisioneros se sublevaron el 2 de agosto de 1943. Después, las SS desmantelaron el campo, araron el terreno y construyeron en él una granja para ocultar lo ocurrido.",
+    "victims": "Entre unos 870.000 y 925.000 judíos fueron asesinados en Treblinka, así como un número desconocido de romaníes y sinti.",
+    "victims_short": "Entre unas 870.000 y 925.000 personas asesinadas",
+    "boundary_note": "Contorno: el memorial situado sobre el antiguo campo de exterminio. Casi nada del campo original se conserva; el memorial señala su trazado de forma simbólica.",
+    "layers": {
+      "boundary": "La superficie del campo de exterminio según la señala el memorial. El campo era pequeño: las SS necesitaban poco espacio porque no se mantenía a las personas con vida.",
+      "railway": "Un ramal llevaba desde la línea principal hasta el interior del campo, donde se construyó una estación falsa para engañar a los deportados que llegaban. Hoy unas traviesas de hormigón señalan la vía.",
+      "crematoria": "El memorial se alza donde estaban las cámaras de gas. Primero los cuerpos se enterraron en fosas; desde 1943 fueron exhumados y quemados en piras al aire libre.",
+      "memorial": "El memorial de Franciszek Duszeńko y Adam Haupt, inaugurado en 1964: unas 17.000 piedras, muchas con los nombres de las localidades y los países desde los que se deportó a los judíos, en torno a un monumento central y una fosa de cremación simbólica."
+    }
+  },
+  "sobibor": {
+    "place": "Sobibór, Polonia",
+    "type": "Campo de exterminio",
+    "summary": "Sobibór fue uno de los tres campos de exterminio de la «Aktion Reinhardt». Aquí fueron deportados judíos de Polonia, los Países Bajos, Eslovaquia, Francia y otros lugares, y la mayoría fueron asesinados al llegar. El 14 de octubre de 1943 los prisioneros se sublevaron y unos 300 escaparon. Después, las SS cerraron el campo y borraron sus huellas.",
+    "victims": "Al menos 167.000 personas fueron asesinadas en Sobibór, casi todas judías, entre ellas más de 34.000 deportadas desde los Países Bajos. Algunas estimaciones son bastante más altas.",
+    "victims_short": "Al menos 167.000 personas asesinadas",
+    "boundary_note": "Contorno: el memorial actual situado sobre el antiguo campo.",
+    "layers": {
+      "boundary": "La superficie del antiguo campo según la señala el memorial.",
+      "fence": "Vallas y muros del memorial, incluido el Muro de la Memoria.",
+      "crematoria": "Los restos de las cámaras de gas, localizados por arqueólogos en 2014.",
+      "memorial": "El Claro de las Tumbas (fosas comunes) con el túmulo de cenizas, parte del memorial.",
+      "other": "Otras estructuras del lugar, incluidos edificios del memorial y del museo."
+    }
+  },
+  "belzec": {
+    "place": "Bełżec, Polonia",
+    "type": "Campo de exterminio",
+    "summary": "Bełżec fue el primero de los campos de exterminio de la «Aktion Reinhardt». Durante unos nueve meses se utilizó para asesinar a los judíos del sur y el este de Polonia, incluida gran parte de los de Leópolis y Cracovia. Muy pocas personas sobrevivieron. Las SS desmantelaron el campo en 1943 y plantaron árboles en el terreno.",
+    "victims": "Al menos 434.000 judíos fueron asesinados en Bełżec, según los registros alemanes, y posiblemente más.",
+    "victims_short": "Al menos 434.000 personas asesinadas",
+    "boundary_note": "Contorno: el memorial creado en 2004, que abarca la superficie del antiguo campo.",
+    "layers": {
+      "boundary": "La superficie del antiguo campo. Hoy el memorial la cubre por completo: un campo de escoria oscura sobre las fosas comunes, atravesado por un camino excavado en el terreno.",
+      "fence": "Vallas y muros del memorial.",
+      "railway": "La vía férrea desde la que se hacía entrar en el campo a los trenes de deportación."
+    }
+  },
+  "stutthof": {
+    "place": "Sztutowo, Polonia",
+    "type": "Campo de concentración",
+    "summary": "Stutthof, cerca de Gdansk, se creó al día siguiente de la invasión alemana de Polonia y fue el primer campo fuera de las fronteras alemanas anteriores a la guerra. Al principio encerró a civiles polacos; desde 1944 fueron traídos aquí decenas de miles de judíos, muchos de ellos mujeres de los países bálticos y de Hungría. Muchas personas murieron en las marchas de evacuación de 1945.",
+    "victims": "De unos 110.000 prisioneros, murieron alrededor de 65.000, entre ellos unos 28.000 judíos.",
+    "victims_short": "Murieron unos 65.000 prisioneros",
+    "boundary_note": "Contorno: el recinto actual del museo, centrado en el «campo antiguo» original.",
+    "layers": {
+      "boundary": "El recinto del museo, que abarca el campo original y parte del posterior «campo nuevo».",
+      "fence": "Líneas de vallas del campo y de sus recintos.",
+      "watchtower": "Torres de guardia a lo largo del perímetro.",
+      "crematoria": "La pequeña cámara de gas, en uso desde 1944, y el crematorio contiguo.",
+      "railway": "El ferrocarril de vía estrecha que traía prisioneros y suministros.",
+      "other": "Otros edificios del campo: la villa del comandante, la cocina, restos de barracones y las naves de la fábrica alemana de armamento donde se obligaba a trabajar a los prisioneros."
+    }
+  },
+  "gross-rosen": {
+    "place": "Rogoźnica, Polonia",
+    "type": "Campo de concentración",
+    "summary": "Gross-Rosen se estableció junto a una cantera de granito propiedad de DEST, empresa de las SS, donde se hacía trabajar a los prisioneros hasta la muerte. Creció hasta formar una red de unos 100 subcampos por toda la Baja Silesia, muchos de ellos para mujeres y hombres judíos obligados a trabajar para la industria alemana.",
+    "victims": "Unas 125.000 personas pasaron por Gross-Rosen y sus subcampos; se calcula que murieron 40.000.",
+    "victims_short": "Se calcula que murieron 40.000 prisioneros",
+    "boundary_note": "Contorno: el recinto actual del museo sobre el campo principal.",
+    "layers": {
+      "boundary": "El recinto del museo, que abarca el campo principal.",
+      "fence": "Líneas de vallas y muros del campo.",
+      "barracks": "Bloques de prisioneros, hoy señalados en su mayoría por los cimientos. El bloque 7 se ha reconstruido.",
+      "watchtower": "Torre de guardia.",
+      "crematoria": "Las ruinas del crematorio.",
+      "railway": "Una línea de vía estrecha usada para transportar piedra y materiales.",
+      "memorial": "El mausoleo de los prisioneros y otros monumentos.",
+      "other": "Ruinas de almacenes, los baños, talleres de la empresa Siemens y otros edificios del campo."
+    }
+  },
+  "dachau": {
+    "place": "Dachau, Alemania",
+    "type": "Campo de concentración",
+    "summary": "Abierto en marzo de 1933, semanas después de que Hitler llegara al poder, Dachau fue el primer campo de concentración regular y el modelo del sistema de campos posterior. Encerró a opositores políticos, judíos, romaníes y sinti, clérigos, hombres homosexuales y personas de toda la Europa ocupada. Las tropas estadounidenses lo liberaron el 29 de abril de 1945.",
+    "victims": "Más de 200.000 personas de más de 40 países estuvieron presas en Dachau y sus subcampos; al menos 41.500 murieron.",
+    "victims_short": "Murieron al menos 41.500 prisioneros",
+    "boundary_note": "Contorno: el memorial, que abarca el antiguo campo de prisioneros. La zona contigua de las SS era aún mayor y no está incluida.",
+    "layers": {
+      "boundary": "El campo de prisioneros, cercado por un foso, una valla electrificada y un muro. Los prisioneros tenían que pasar por la puerta de la Jourhaus, con el lema «Arbeit macht frei» («El trabajo hace libre»).",
+      "barracks": "Treinta y cuatro barracones se alineaban en la calle del campo, construidos para unas 200 personas cada uno y ocupados después por muchas más. Sus cimientos están señalados en hormigón; dos se han reconstruido.",
+      "watchtower": "Torres de vigilancia a lo largo del perímetro, desde las que los guardias disparaban a los prisioneros que estaban cerca de la valla.",
+      "fence": "El foso, las vallas y los muros del perímetro.",
+      "memorial": "El Monumento Internacional (1968), en la plaza de recuento, y los memoriales católico, protestante, judío y ortodoxo ruso, en el extremo norte del campo.",
+      "other": "El edificio de servicios (hoy la exposición principal), la prisión del campo, conocida como el «Búnker», y otros edificios. La zona del crematorio está al noroeste del campo de prisioneros."
+    }
+  },
+  "sachsenhausen": {
+    "place": "Oranienburg, Alemania",
+    "type": "Campo de concentración",
+    "summary": "Construido cerca de Berlín y diseñado por arquitectos de las SS como campo «modelo», Sachsenhausen se trazó en forma de triángulo para que los guardias de la Torre A pudieran vigilar toda la plaza de recuento. Fue también el centro de formación de los guardias de los campos de las SS. En otoño de 1941 fueron fusilados aquí más de 10.000 prisioneros de guerra soviéticos.",
+    "victims": "Más de 200.000 personas estuvieron presas en Sachsenhausen; decenas de miles murieron de hambre, enfermedad, trabajo forzado o malos tratos, o fueron asesinadas.",
+    "victims_short": "Murieron decenas de miles de prisioneros",
+    "boundary_note": "Contorno: el recinto actual del memorial, que abarca el campo de prisioneros triangular.",
+    "layers": {
+      "boundary": "El recinto del memorial en torno al campo de prisioneros triangular.",
+      "barracks": "Los barracones estaban dispuestos en abanico alrededor de la plaza de recuento semicircular, de modo que todos se vieran desde la Torre A. La mayoría fueron demolidos; algunos se conservan, como los barracones de la enfermería.",
+      "fence": "Muros y vallas del perímetro. Una franja de grava en el interior de la valla era una «zona neutral» donde los guardias disparaban a cualquiera que la pisara.",
+      "watchtower": "La Torre A, en la entrada, y las demás torres (de la B a la H) a lo largo del muro.",
+      "memorial": "El obelisco del Memorial Nacional, inaugurado en 1961.",
+      "other": "La prisión del campo (Zellenbau), la cocina y la lavandería, la casa del comandante y otros edificios. Fuera del triángulo estaba la «Estación Z», el lugar de ejecución, con una cámara de gas y un crematorio."
+    }
+  },
+  "buchenwald": {
+    "place": "cerca de Weimar, Alemania",
+    "type": "Campo de concentración",
+    "summary": "Buchenwald se construyó en la colina de Ettersberg, sobre Weimar. Encerró a presos políticos, judíos, romaníes y sinti, testigos de Jehová, hombres homosexuales y muchas otras personas, y desde 1942 creció hasta ser uno de los mayores campos, con más de 130 subcampos. Las tropas estadounidenses llegaron el 11 de abril de 1945.",
+    "victims": "Casi 280.000 personas estuvieron presas en Buchenwald y sus subcampos; unas 56.000 murieron.",
+    "victims_short": "Murieron unos 56.000 prisioneros",
+    "boundary_note": "Contorno: el recinto del memorial, que abarca el campo de prisioneros, parte de la zona de las SS y el lugar del posterior campo especial soviético.",
+    "layers": {
+      "boundary": "El recinto del memorial en el Ettersberg, que incluye el campo de prisioneros y parte de la zona de las SS.",
+      "barracks": "Los barracones de los prisioneros se alineaban en la ladera. Hoy su lugar está señalado con superficies de piedras negras. El «Campo Pequeño», al norte, con barracones de tipo establo, fue la parte más hacinada y mortífera del campo en 1944 y 1945.",
+      "fence": "La valla electrificada y los muros del campo.",
+      "watchtower": "Torres de vigilancia a lo largo de la valla, algunas de las cuales se conservan.",
+      "crematoria": "El crematorio, donde se quemaban los cuerpos y donde también se asesinó a prisioneros.",
+      "railway": "La vía férrea construida por prisioneros en 1943 para unir el campo con Weimar; los trenes de deportación llegaban a la estación del campo.",
+      "memorial": "Memoriales a las víctimas, entre ellos el dedicado a los sinti y romaníes y el situado en el lugar del Campo Pequeño.",
+      "other": "El edificio de la puerta, el depósito donde se guardaban las pertenencias de los prisioneros, el edificio de desinfección, la cantina y ruinas de instalaciones de las SS."
+    }
+  },
+  "ravensbrueck": {
+    "place": "Fürstenberg/Havel, Alemania",
+    "type": "Campo de concentración para mujeres",
+    "summary": "Ravensbrück fue el mayor campo de concentración para mujeres del Reich alemán. Aquí estuvieron presas mujeres de más de 30 países; más tarde se añadieron un campo de hombres y un campo para niñas y mujeres jóvenes. Las prisioneras fueron obligadas a trabajar, entre otras empresas para Siemens, y muchas fueron sometidas a experimentos médicos. A principios de 1945 las SS construyeron aquí una cámara de gas.",
+    "victims": "Unas 120.000 mujeres, 20.000 hombres y 1200 niñas y mujeres jóvenes estuvieron presos aquí. Decenas de miles murieron o fueron asesinados; como los registros fueron destruidos, las estimaciones varían mucho.",
+    "victims_short": "Murieron decenas de miles de personas presas",
+    "boundary_note": "Contorno: el recinto del memorial, que abarca el antiguo campo, la zona residencial de las SS y el campo de Siemens.",
+    "layers": {
+      "boundary": "El recinto del memorial, que incluye el antiguo campo de prisioneras, la zona de las SS y el campo de Siemens.",
+      "fence": "Muros y vallas del campo.",
+      "railway": "Vías férreas al servicio del campo y de su zona industrial.",
+      "other": "Edificios del campo que se conservan, entre ellos las casas donde vivían las guardianas de las SS (hoy albergue juvenil y centro de encuentro), la comandancia y las ruinas del campo de Siemens, donde las prisioneras fabricaban componentes eléctricos."
+    }
+  },
+  "mauthausen": {
+    "place": "Mauthausen, Austria",
+    "type": "Campo de concentración",
+    "summary": "Mauthausen se creó tras la anexión de Austria, junto a la cantera de granito Wiener Graben. Los prisioneros tenían que subir pesadas piedras por los 186 escalones de la cantera, conocidos como la «Escalera de la Muerte». Fue el centro de una red de unos 40 subcampos, entre ellos Gusen.",
+    "victims": "Al menos 190.000 personas estuvieron presas en Mauthausen y sus subcampos; más de 90.000 murieron.",
+    "victims_short": "Murieron más de 90.000 prisioneros",
+    "boundary_note": "Contorno: el recinto del memorial en torno al campo principal, semejante a una fortaleza. La cantera y los subcampos no están incluidos.",
+    "layers": {
+      "boundary": "El recinto del memorial en torno al campo principal, cuyos muros de granito le daban aspecto de fortaleza.",
+      "barracks": "Barracones de madera dentro de los muros; se conservan unos pocos, entre ellos el de la lavandería.",
+      "fence": "Los muros de piedra y las vallas del campo.",
+      "memorial": "El Muro de las Lamentaciones y los monumentos nacionales en la antigua zona de las SS, erigidos después de la guerra por los países de los supervivientes.",
+      "other": "La prisión del campo, la enfermería y otros edificios. La cámara de gas y los crematorios estaban en el sótano del edificio de la enfermería."
+    }
+  },
+  "flossenbuerg": {
+    "place": "Flossenbürg, Alemania",
+    "type": "Campo de concentración",
+    "summary": "Flossenbürg, en los bosques del Alto Palatinado, se construyó junto a canteras de granito donde los prisioneros eran obligados a trabajar. Desde 1943 creció hasta formar una red de unos 80 subcampos que suministraban trabajo forzado a la industria de armamento. Miembros de la resistencia, entre ellos Dietrich Bonhoeffer, fueron ejecutados aquí en abril de 1945.",
+    "victims": "Unas 100.000 personas estuvieron presas en Flossenbürg y sus subcampos; al menos 30.000 murieron.",
+    "victims_short": "Murieron al menos 30.000 prisioneros",
+    "boundary_note": "Contorno: el memorial actual. Gran parte del antiguo campo se edificó después de la guerra.",
+    "layers": {
+      "boundary": "El memorial, una parte del antiguo campo.",
+      "fence": "Líneas de vallas y muros.",
+      "watchtower": "Torres de guardia que se conservan.",
+      "memorial": "La Pirámide de Cenizas, la capilla construida entre 1946 y 1947 con las piedras de torres de vigilancia demolidas, y el memorial judío.",
+      "other": "Edificios del campo que se conservan, entre ellos la lavandería, la cocina y la puerta del campo."
+    }
+  },
+  "neuengamme": {
+    "place": "Hamburgo, Alemania",
+    "type": "Campo de concentración",
+    "summary": "Neuengamme, en el extremo sureste de Hamburgo, se construyó en torno a una fábrica de ladrillos explotada por DEST, empresa de las SS. Llegó a ser el mayor campo de concentración del noroeste de Alemania, con más de 80 subcampos. Después de la guerra se construyeron cárceles en el lugar, que no se retiraron hasta la década de 2000.",
+    "victims": "Más de 100.000 personas estuvieron presas en Neuengamme y sus subcampos; más de 42.900 murieron.",
+    "victims_short": "Murieron más de 42.900 prisioneros",
+    "boundary_note": "Contorno: el memorial, que abarca el campo de prisioneros, la fábrica de ladrillos y la zona de las SS.",
+    "layers": {
+      "boundary": "El memorial, que incluye el campo de prisioneros, la fábrica de ladrillos y los pozos de arcilla donde los prisioneros eran obligados a trabajar.",
+      "barracks": "Los bloques de madera de los prisioneros, cuyos contornos se señalan hoy con marcos llenos de piedras, y los dos bloques de ladrillo que se conservan.",
+      "fence": "Líneas de vallas y muros.",
+      "watchtower": "Antiguas torres de vigilancia, señaladas sobre el terreno.",
+      "crematoria": "El lugar del crematorio.",
+      "railway": "Apartaderos y la conexión con el puerto del canal, usados para mover ladrillos y materiales.",
+      "memorial": "La Casa del Recuerdo, con los nombres de los muertos, y otros memoriales.",
+      "other": "La fábrica de ladrillos, las naves de la fábrica de armas Walther, los garajes de las SS y otros edificios."
+    }
+  },
+  "natzweiler": {
+    "place": "Natzwiller, Francia",
+    "type": "Campo de concentración",
+    "summary": "Natzweiler-Struthof, en los Vosgos de la Alsacia anexionada, fue el único campo de concentración en el actual territorio francés. Muchos de sus prisioneros eran miembros de la resistencia de toda Europa detenidos en virtud del decreto «Noche y Niebla». En su cámara de gas, 86 hombres y mujeres judíos fueron asesinados en 1943 para una colección de esqueletos de la Universidad de Estrasburgo.",
+    "victims": "Unas 52.000 personas fueron deportadas a Natzweiler y sus subcampos; alrededor de 20.000 murieron.",
+    "victims_short": "Murieron alrededor de 20.000 prisioneros",
+    "boundary_note": "Contorno: el memorial actual sobre el campo principal. Los subcampos a ambos lados del Rin no están incluidos.",
+    "layers": {
+      "boundary": "El memorial, en la ladera de la montaña.",
+      "barracks": "Los barracones de los prisioneros estaban sobre terrazas excavadas en la ladera. Sus contornos están señalados; quedan unos pocos.",
+      "fence": "La doble valla de alambre de púas y los muros.",
+      "watchtower": "Torres de vigilancia a lo largo de la valla.",
+      "memorial": "El Memorial a los Héroes y Mártires de la Deportación (1960) y la fosa de cenizas.",
+      "other": "La cocina, el bloque de celdas, el bloque del crematorio y el museo. La cámara de gas estaba fuera del campo, en un antiguo edificio de hotel situado más abajo."
+    }
+  },
+  "mittelbau-dora": {
+    "place": "Nordhausen, Alemania",
+    "type": "Campo de concentración",
+    "summary": "Mittelbau-Dora se creó para proporcionar trabajo forzado a la producción subterránea de cohetes V-2 en túneles bajo la colina de Kohnstein. Durante los primeros meses los prisioneros vivieron dentro de los propios túneles, entre la oscuridad y el polvo. En 1944 pasó a ser un campo independiente, con decenas de subcampos.",
+    "victims": "Más de 60.000 personas estuvieron presas en el complejo de campos de Mittelbau-Dora; murió alrededor de una de cada tres.",
+    "victims_short": "Murió alrededor de uno de cada tres prisioneros",
+    "boundary_note": "Contorno: el recinto del memorial, que abarca el campo de prisioneros. No se muestra el sistema de túneles del interior de la colina.",
+    "layers": {
+      "boundary": "El recinto del memorial al pie del Kohnstein, en torno al antiguo campo de prisioneros.",
+      "barracks": "Barracones de prisioneros, hoy señalados por los cimientos; uno se ha reconstruido.",
+      "fence": "Muros y líneas de vallas del campo.",
+      "crematoria": "El crematorio, que se conserva.",
+      "railway": "Apartaderos hacia las entradas de los túneles, usados para mover piezas de cohetes y material.",
+      "memorial": "La plaza conmemorativa con su escultura.",
+      "other": "Otros edificios, entre ellos el parque de bomberos, la prisión y la estación del campo."
+    }
+  },
+  "westerbork": {
+    "place": "Hooghalen, Países Bajos",
+    "type": "Campo de tránsito",
+    "summary": "Westerbork había sido un campo para refugiados judíos de Alemania antes de que las autoridades de ocupación lo convirtieran en el principal campo de tránsito de los Países Bajos. Cada semana, normalmente los martes, salía un tren hacia Auschwitz, Sobibór, Theresienstadt o Bergen-Belsen. Anne Frank y su familia fueron deportados desde aquí en septiembre de 1944.",
+    "victims": "Casi 107.000 judíos y alrededor de 250 sinti y romaníes fueron deportados desde Westerbork. Solo sobrevivieron unos 5000.",
+    "victims_short": "Casi 107.000 personas deportadas",
+    "boundary_note": "Contorno: el recinto del antiguo campo tal como está cartografiado hoy.",
+    "layers": {
+      "boundary": "El recinto del antiguo campo.",
+      "barracks": "Barracones de vivienda, los barracones de castigo y otros edificios, señalados hoy por sus contornos en relieve.",
+      "fence": "Líneas de vallas del campo.",
+      "railway": "La vía férrea construida hasta el interior del campo en 1942, desde la que salían los trenes de deportación. El final de la vía es hoy un memorial.",
+      "other": "Otras estructuras del campo, incluida la casa del comandante."
+    }
+  }
+}

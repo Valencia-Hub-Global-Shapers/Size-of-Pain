@@ -3,7 +3,10 @@
 
 import { styleFor } from './campLayer.js';
 import { loadCamp, loadManifest } from './camps.js';
-import { LAYER_INFO, LAYER_ORDER } from './layers.js';
+import {
+  formatNumber, initI18n, onLanguageChange, pageUrl, t, translateCamp,
+} from './i18n.js';
+import { LAYER_ORDER } from './layers.js';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
 
@@ -79,36 +82,36 @@ function swatch(kind) {
 
 function renderLayerGlossary() {
   const grid = document.getElementById('layerGrid');
+  grid.innerHTML = '';
   LAYER_ORDER.forEach((k) => {
-    const info = LAYER_INFO[k];
     const card = el('article', { class: 'layer-card' });
-    card.innerHTML = `<h3>${swatch(k)} ${info.label}</h3><p>${info.general}</p>`;
+    card.innerHTML = `<h3>${swatch(k)} ${t(`layers.${k}.label`)}</h3><p>${t(`layers.${k}.general`)}</p>`;
     grid.appendChild(card);
   });
 }
 
-async function renderCamps() {
-  const manifest = await loadManifest();
-  const grid = document.getElementById('campGrid');
+function renderCampSelect(camps) {
   const select = document.getElementById('heroCamp');
+  const selected = select.value;
   select.innerHTML = '';
-  manifest.camps.forEach((c) => select.appendChild(el('option', { value: c.id }, c.name)));
+  camps.forEach((c) => select.appendChild(el('option', { value: c.id }, translateCamp(c).name)));
+  if (camps.some((c) => c.id === selected)) select.value = selected;
+}
 
-  const datasets = await Promise.all(manifest.camps.map((c) => loadCamp(c).catch(() => null)));
-  const birkenau = datasets[manifest.camps.findIndex((c) => c.id === 'birkenau')];
-  if (birkenau) drawHero(birkenau);
-
+function renderCampCards(camps, datasets) {
+  const grid = document.getElementById('campGrid');
+  grid.innerHTML = '';
   // One scale for every card: the largest camp fills its box.
   const exts = datasets.map((d) => (d ? extent(d.features.filter((f) => f.k === 'boundary')) : null));
   const maxSpan = Math.max(...exts.filter(Boolean).map((e) => Math.max(e.w, e.h)));
   const size = 200;
   const scale = (size * 0.92) / maxSpan;
 
-  manifest.camps.forEach((c, i) => {
+  camps.map(translateCamp).forEach((c, i) => {
     const data = datasets[i];
     if (!data) return;
     const s = data.stats;
-    const card = el('a', { class: 'camp-card', href: `map.html?camp=${encodeURIComponent(c.id)}` });
+    const card = el('a', { class: 'camp-card', href: pageUrl(`map.html?camp=${encodeURIComponent(c.id)}`) });
     const svg = document.createElementNS(SVG_NS, 'svg');
     svg.setAttribute('viewBox', `0 0 ${size} ${size}`);
     svg.setAttribute('aria-hidden', 'true');
@@ -120,17 +123,34 @@ async function renderCamps() {
     body.appendChild(el('p', { class: 'camp-meta' }, `${c.place} · ${c.years}`));
     body.appendChild(el('p', { class: 'camp-type' }, c.type));
     const stats = el('p', { class: 'camp-stats' });
-    stats.innerHTML = `<strong>${s.area_km2} km²</strong> · ${s.pitches.toLocaleString('en')} pitches · ${s.walk_min} min walk around`;
+    const pitches = t('home.camps.pitches', { n: formatNumber(s.pitches) });
+    const walk = t('home.camps.walk', { n: s.walk_min });
+    stats.innerHTML = `<strong>${formatNumber(s.area_km2)} km²</strong> · ${pitches} · ${walk}`;
     body.appendChild(stats);
     if (c.victims_short) body.appendChild(el('p', { class: 'camp-victims' }, c.victims_short));
-    body.appendChild(el('span', { class: 'camp-cta' }, 'View on the map'));
+    body.appendChild(el('span', { class: 'camp-cta' }, t('home.camps.cta')));
     card.appendChild(body);
     grid.appendChild(card);
   });
 }
 
-renderLayerGlossary();
-renderCamps().catch((err) => {
+async function main() {
+  await initI18n();
+  renderLayerGlossary();
+  onLanguageChange(renderLayerGlossary);
+
+  const { camps } = await loadManifest();
+  renderCampSelect(camps);
+  onLanguageChange(() => renderCampSelect(camps));
+
+  const datasets = await Promise.all(camps.map((c) => loadCamp(c).catch(() => null)));
+  const birkenau = datasets[camps.findIndex((c) => c.id === 'birkenau')];
+  if (birkenau) drawHero(birkenau);
+  renderCampCards(camps, datasets);
+  onLanguageChange(() => renderCampCards(camps, datasets));
+}
+
+main().catch((err) => {
   console.error(err);
-  document.getElementById('campGrid').textContent = 'Could not load the camp list.';
+  document.getElementById('campGrid').textContent = t('home.camps.error');
 });

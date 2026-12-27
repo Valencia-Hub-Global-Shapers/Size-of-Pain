@@ -1,0 +1,329 @@
+{
+  "common": {
+    "language": "Język",
+    "footer": "Size of Pain · Hub Walencja, Global Shapers Community · Dane mapy © autorzy OpenStreetMap",
+    "loading": "Wczytywanie…",
+    "close": "Zamknij"
+  },
+  "nav": {
+    "sections": "Sekcje",
+    "how": "Jak to działa",
+    "camps": "Obozy",
+    "numbers": "W liczbach",
+    "layers": "Warstwy",
+    "about": "O projekcie",
+    "map": "Mapa",
+    "pages": "Strony",
+    "introduction": "Wprowadzenie"
+  },
+  "home": {
+    "description": "Mapa edukacyjna, która pokazuje udokumentowany obszar niemieckich nazistowskich obozów koncentracyjnych i zagłady w rzeczywistej wielkości, na tle miejsca, które znasz.",
+    "ogDescription": "Mapa edukacyjna ukazująca fizyczną skalę niemieckich nazistowskich obozów.",
+    "title": "Size of Pain | Zrozumieć skalę niemieckich nazistowskich obozów",
+    "kicker": "Projekt edukacyjny opracowany przez <a href=\"https://valencia-hub-global-shapers.github.io/?lang=en\" target=\"_blank\" rel=\"noopener\">Global Shapers Valencia</a>",
+    "heading": "Zrozumieć skalę obozów",
+    "lede": "Wiele osób wie, że istniały niemieckie nazistowskie obozy koncentracyjne i zagłady, ale niewiele zdaje sobie sprawę z ich fizycznych rozmiarów. Ta mapa umieszcza udokumentowany obszar obozu, w rzeczywistej wielkości, na tle miejsca, które znasz, na przykład Twojej miejscowości, aby jego skalę można było odnieść do czegoś znajomego.",
+    "notice": "Żadna mapa nie odda cierpienia ludzi więzionych i zamordowanych w tych obozach. Obrysy mają pomagać w nauce i pamięci, obok historii, którą przechowują miejsca pamięci na terenie każdego z obozów.",
+    "form": {
+      "label": "Porównaj z miejscem, które znasz",
+      "place": "Miejscowość lub adres",
+      "camp": "Obóz",
+      "submit": "Pokaż na mapie"
+    },
+    "actualLocation": "Możesz też <a href=\"map.html\">zobaczyć obóz w jego rzeczywistym położeniu</a>.",
+    "figureLabel": "Obrys Auschwitz II-Birkenau",
+    "figureCaption": "Granica obozu Auschwitz II–Birkenau, odwzorowana na podstawie OpenStreetMap.",
+    "how": {
+      "title": "Jak to działa",
+      "step1Title": "Wybierz obóz",
+      "step1": "Każdy obóz jest narysowany na podstawie udokumentowanej granicy oraz baraków, ruin, linii kolejowych i wież strażniczych zapisanych w OpenStreetMap.",
+      "step2Title": "Umieść go w znajomym miejscu",
+      "step2": "Wyszukaj miejscowość lub adres, użyj swojej lokalizacji albo przesuń obrys ręcznie. Niezależnie od miejsca jest on rysowany w rzeczywistej wielkości, bez zniekształceń wynikających z odwzorowania mapy.",
+      "step3Title": "Przeczytaj o każdej warstwie",
+      "step3": "Obiekty można pokazywać i ukrywać. Przycisk <span class=\"info-inline\" aria-hidden=\"true\">i</span> obok każdej warstwy wyjaśnia, czym były i co się tam wydarzyło."
+    },
+    "camps": {
+      "title": "Obozy na mapie",
+      "intro": "Poniższe obrysy są narysowane w tej samej skali. Wybierz obóz, aby zobaczyć go na mapie.",
+      "fineprint": "Obrysy odpowiadają temu, co jest dziś naniesione na mapę. Tam, gdzie pierwotna granica się nie zachowała, obrys obejmuje teren miejsca pamięci, który może być mniejszy niż dawny obóz. Informacja o tym znajduje się na stronie każdego obozu.",
+      "pitches": "ok. {n} boisk piłkarskich",
+      "walk": "{n} min marszu dookoła",
+      "cta": "Pokaż na mapie",
+      "error": "Nie udało się wczytać listy obozów."
+    },
+    "numbers": {
+      "title": "Skala w liczbach",
+      "intro": "Obok obszaru obozów kilka udokumentowanych liczb zestawionych z tym, co znasz: Twoim miastem, upływem czasu, ciężarówką.",
+      "cityStat": "7,5×",
+      "city": "Zamordowano sześć milionów Żydów: siedem i pół raza tyle, ile wynosi cała ludność Krakowa. Porównaj ze swoim miastem.",
+      "cityCta": "Porównaj ze swoim miastem",
+      "timeStat": "208 dni",
+      "time": "Tyle trwałoby odczytanie na głos sześciu milionów imion i nazwisk, po trzy sekundy każde, bez przerwy w dzień i w nocy.",
+      "timeCta": "Imię po imieniu",
+      "poison": "Cyklonu B na osobę w komorach gazowych Auschwitz, mniej więcej tyle, ile waży kostka cukru.",
+      "poisonCta": "Trucizna"
+    },
+    "layers": {
+      "title": "Co pokazują warstwy",
+      "intro": "Elementy każdego obozu są pogrupowane w te same rodzaje warstw. Na mapie każda warstwa ma też opis swojej roli w danym obozie."
+    },
+    "about": {
+      "title": "Cel",
+      "purpose": "Liczbę taką jak 1,69 km² czy 236 boisk piłkarskich łatwo przeczytać, ale trudno sobie wyobrazić. Obrys obozu na tle znajomych ulic może pomóc zrozumieć jego wielkość i skalę popełnionych tam zbrodni. Projekt służy edukacji i pamięci, na przykład w szkole lub w przygotowaniu do wizyty w miejscu pamięci.",
+      "scope": "Skala nie opisze ludzkiej straty. Ta mapa jest edukacyjnym porównaniem przestrzennym i nie może przedstawić życia, cierpienia i losów ludzi prześladowanych i zamordowanych przez nazistowskie Niemcy. Historię każdego miejsca przedstawiają miejsca pamięci i muzea, do których prowadzą odnośniki przy każdym obozie.",
+      "dataTitle": "Dane i metoda",
+      "data": "Geometria © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">autorzy OpenStreetMap</a>, ODbL. Każdy kształt jest zapisany w metrach od środka obozu i odwzorowywany na nowo w miejscu, w którym go umieścisz. Na tym samym pomyśle opiera się <a href=\"https://thetruesize.com\" target=\"_blank\" rel=\"noopener\">thetruesize.com</a> w przypadku państw. Liczby ofiar pochodzą z miejsca pamięci lub muzeum opiekującego się danym terenem. Kod źródłowy jest otwarty i dostępny w serwisie <a href=\"https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
+      "creditsTitle": "Autorzy",
+      "credits": "Projekt opracował <a href=\"https://valencia-hub-global-shapers.github.io/?lang=en\" target=\"_blank\" rel=\"noopener\">Hub Walencja</a> we współpracy z Hubem Kraków. Oba należą do <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a>, inicjatywy Światowego Forum Ekonomicznego."
+    }
+  },
+  "map": {
+    "description": "Umieść udokumentowany obszar niemieckiego nazistowskiego obozu koncentracyjnego lub zagłady na tle dowolnego miasta, aby zrozumieć jego fizyczną skalę.",
+    "title": "Mapa | Size of Pain",
+    "mapLabel": "Mapa. Obrys obozu można przesuwać za pomocą uchwytu.",
+    "back": "Powrót do wprowadzenia",
+    "camp": "Obóz",
+    "search": {
+      "label": "Wyszukaj miejsce",
+      "results": "Wyniki wyszukiwania",
+      "placeholder": "Wpisz miasto lub adres",
+      "searching": "Wyszukiwanie: {query}…",
+      "none": "Brak wyników. Wpisz miasto, adres lub kod pocztowy.",
+      "failed": "Wyszukiwanie nie powiodło się. Spróbuj ponownie."
+    },
+    "actions": {
+      "label": "Działania na mapie",
+      "placeTitle": "Przenieś obóz na środek ekranu",
+      "place": "Umieść tutaj",
+      "nearTitle": "Umieść obóz tam, gdzie jesteś",
+      "near": "Blisko mnie",
+      "resetTitle": "Przywróć obóz do rzeczywistego położenia",
+      "reset": "Miejsce obozu"
+    },
+    "panel": "Informacje o obozie",
+    "grip": "Rozwiń lub zwiń panel informacyjny",
+    "tabs": {
+      "label": "Sekcje panelu",
+      "overview": "Opis",
+      "layers": "Warstwy",
+      "method": "O danych"
+    },
+    "stats": {
+      "area": "Powierzchnia",
+      "pitches": "Boiska piłkarskie",
+      "perimeter": "Obwód",
+      "walk": "Obejście pieszo"
+    },
+    "compare": "Porównaj tę liczbę z ludnością miasta",
+    "scope": "Skala nie opisze ludzkiej straty. Ta mapa jest edukacyjnym porównaniem przestrzennym i nie może przedstawić życia, cierpienia i losów ludzi prześladowanych i zamordowanych przez nazistowskie Niemcy.",
+    "layers": {
+      "intro": "Włączaj i wyłączaj warstwy. Naciśnij <span class=\"info-inline\" aria-hidden=\"true\">i</span>, aby dowiedzieć się, co każda z nich pokazuje w tym obozie.",
+      "legend": "Warstwy mapy",
+      "learnMore": "Więcej informacji: {layer}",
+      "atCamp": "W tym obozie ({camp})",
+      "general": "Informacje ogólne",
+      "shows": "Co pokazuje ta warstwa",
+      "count": "Liczba obiektów w tej warstwie: {n}.",
+      "countOne": "Liczba obiektów w tej warstwie: {n}.",
+      "names": "Wskaż lub dotknij kształtu na mapie, aby zobaczyć jego nazwę, jeśli została zapisana.",
+      "references": "Źródła"
+    },
+    "method": {
+      "title": "Jak powstała ta mapa",
+      "intro": "Obrys i obiekty pochodzą z OpenStreetMap, gdzie wolontariusze i pracownicy miejsc pamięci odwzorowali zachowane pozostałości, ruiny i ogrodzenia każdego miejsca. Każdy punkt jest zapisany jako odległość w metrach od środka obozu, a następnie rysowany na nowo w miejscu, w którym go umieścisz. Dzięki temu kształt zachowuje rzeczywistą wielkość na każdej szerokości geograficznej i nie jest rozciągany przez odwzorowanie mapy.",
+      "area": "<strong>Powierzchnia i obwód:</strong> zmierzone na podstawie obrysu narysowanego dla tego obozu. Tam, gdzie historyczna granica nie jest naniesiona na mapę, obrys obejmuje obecny teren miejsca pamięci, który może być mniejszy lub większy niż dawny obóz. Opis każdego obozu wyjaśnia, co pokazuje obrys.",
+      "pitches": "<strong>Boiska piłkarskie:</strong> standardowe boisko ma 105 m × 68 m (7140 m²).",
+      "walk": "<strong>Czas marszu:</strong> obwód przy prędkości 5 km/h.",
+      "victims": "<strong>Liczby ofiar:</strong> podane przez miejsce pamięci lub muzeum opiekujące się danym terenem albo zaczerpnięte z przywoływanych przez nie szacunków naukowych. Sprawcy zniszczyli wiele dokumentów, dlatego większość liczb to szacunki.",
+      "credits": "Geometria © autorzy OpenStreetMap, ODbL. Podkład mapowy: OpenStreetMap. Geokodowanie: Nominatim.",
+      "developed": "Opracowanie: <a href=\"https://valencia-hub-global-shapers.github.io/?lang=en\" target=\"_blank\" rel=\"noopener\">Hub Walencja</a> i Hub Kraków, <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a>."
+    },
+    "picker": {
+      "title": "Wybierz obóz",
+      "intro": "Obrys pozostaje w bieżącym położeniu, więc możesz porównywać obozy w tym samym miejscu."
+    },
+    "zoomIn": "Przybliż",
+    "zoomOut": "Oddal",
+    "handle": "Przeciągnij, aby przesunąć obrys obozu",
+    "primaryStat": "{area} km², około {pitches} boisk piłkarskich.",
+    "loadError": "Nie udało się wczytać danych mapy. Spróbuj ponownie później.",
+    "location": {
+      "custom": "wybrane miejsce",
+      "locating": "Ustalanie położenia…",
+      "over": "Pokazano w miejscu: {place}",
+      "at": "Pokazano w punkcie: {lat}°, {lng}°",
+      "actual": "Rzeczywiste położenie: {place}",
+      "failed": "Nie udało się ustalić Twojej lokalizacji. Skorzystaj z wyszukiwarki."
+    },
+    "hint": {
+      "touch": "Przeciągnij uchwyt <span class=\"hint-dot\" aria-hidden=\"true\"></span>, aby przesunąć obóz, przytrzymaj palec na mapie, aby go tam umieścić, lub wyszukaj miejscowość.",
+      "mouse": "Przeciągnij obrys lub jego uchwyt <span class=\"hint-dot\" aria-hidden=\"true\"></span>, kliknij mapę, aby umieścić tam obóz, lub wyszukaj miejscowość.",
+      "dismiss": "Zamknij wskazówkę"
+    }
+  },
+  "numbers": {
+    "description": "Skala Holokaustu w porównaniach, które można sobie wyobrazić: liczba ofiar zestawiona z ludnością Twojego miasta, czas potrzebny na odczytanie wszystkich imion i nazwisk i inne.",
+    "title": "W liczbach | Size of Pain",
+    "kicker": "Size of Pain · W liczbach",
+    "heading": "Skala, którą można sobie wyobrazić",
+    "lede": "Liczby idące w miliony trudno ogarnąć myślą. Każde z poniższych porównań zestawia jedną udokumentowaną liczbę z czymś znajomym: Twoim miastem, upływem czasu, ciężarówką, rozkładem jazdy pociągów.",
+    "notice": "Za każdą liczbą stoją konkretni ludzie, z których każdy miał imię, rodzinę i swoje życie. Porównania mają pomóc zrozumieć, nigdy nie są miarą straty. Źródła podano pod każdą sekcją.",
+    "index": {
+      "label": "Porównania na tej stronie",
+      "city": "<span>01</span> Twoje miasto",
+      "time": "<span>02</span> Imię po imieniu",
+      "poison": "<span>03</span> Trucizna",
+      "trains": "<span>04</span> Pociągi",
+      "camps": "<span>05</span> Wielkość i liczba ofiar"
+    },
+    "city": {
+      "title": "Gdyby to było Twoje miasto",
+      "intro": "Wybierz liczbę i miasto. Kwadraty pokazują liczbę ofiar w stosunku do wszystkich, którzy dziś tam mieszkają.",
+      "figure": "Liczba",
+      "city": "Miasto lub miejscowość",
+      "placeholder": "Wyszukaj miasto",
+      "submit": "Porównaj",
+      "population": "Ludność",
+      "populationPlaceholder": "np. 800 000",
+      "examples": "Przykładowe miasta",
+      "source": "Źródło: <span id=\"citySource\"></span>. Liczby ludności miast są przybliżone; dane wyszukiwane pochodzą z OpenStreetMap i mogą być nieaktualne. Możesz poprawić liczbę ręcznie.",
+      "byCamp": "Według obozu",
+      "murderedAt": "Ofiary obozu {camp}",
+      "murderedAuschwitz": "Zamordowani w Auschwitz",
+      "people": "{n} osób",
+      "peopleMillions": "{n} osób",
+      "same": "{people}. Tyle, ile wynosi cała ludność miasta {city}.",
+      "times": "{people}. Cała ludność miasta {city} pomnożona przez {times}.",
+      "share": "{people}: {percent}% ludności miasta {city}.",
+      "oneIn": "Jedna osoba na każde {n} mieszkających tam osób.",
+      "squares": "Każdy kwadrat to cała ludność miasta {city}.",
+      "squaresCut": "Narysowano tylko pierwsze {shown}; liczba niepokazanych: {rest}.",
+      "grid": "Siatka to ludność miasta {city}; każdy mały kwadrat to jej 1%.",
+      "gridSmall": "Zaznaczony kwadrat jest większy niż rzeczywisty udział.",
+      "seeCamp": "zob. stronę obozu",
+      "approx": "Przybliżona liczba ludności miasta {city}: {n}.",
+      "found": "Ludność miasta {city} według OpenStreetMap: {n}.",
+      "lookingUp": "Wyszukiwanie liczby ludności…",
+      "notFound": "Nie znaleziono miejsca. Spróbuj innej pisowni lub wpisz liczbę ludności.",
+      "noPopulation": "Brak danych o ludności miasta {city}. Wpisz liczbę w polu Ludność.",
+      "lookupFailed": "Nie udało się sprawdzić liczby ludności. Wpisz ją w polu Ludność.",
+      "yourTown": "„Twoje miasto”"
+    },
+    "time": {
+      "title": "Imię po imieniu",
+      "intro": "Sześć milionów to liczba. Wypowiedzenie na głos każdego imienia i nazwiska wymaga czasu.",
+      "source": "Obliczono na podstawie liczby około sześciu milionów żydowskich ofiar (<a href=\"https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution\" target=\"_blank\" rel=\"noopener\">USHMM</a>). W <a href=\"https://collections.yadvashem.org/en/names\" target=\"_blank\" rel=\"noopener\">bazie nazwisk</a> Yad Vashem udało się odtworzyć większość nazwisk, ale ponad milion ofiar wciąż pozostaje bezimiennych.",
+      "readDays": "{n} dni",
+      "readText": "tyle trwałoby odczytanie na głos sześciu milionów imion i nazwisk, po {seconds} sekundy każde, bez przerwy w dzień i w nocy. Prawie siedem miesięcy.",
+      "readStrip": "{n} z 365 dni roku",
+      "silenceYears": "{n} roku",
+      "silenceText": "tyle trwałoby uczczenie każdej ofiary minutą ciszy, jednej po drugiej.",
+      "silenceStrip": "{years}, przedstawione jako paski, z których każdy oznacza jeden rok"
+    },
+    "poison": {
+      "title": "Trucizna",
+      "intro": "Cyklon B był handlowym środkiem owadobójczym: cyjanowodorem nasączonym w granulkach i sprzedawanym w szczelnych puszkach. W Auschwitz używano go także do mordowania ludzi w komorach gazowych.",
+      "perPerson": "Cyklonu B na każdą osobę. Według komendanta obozu do zabicia {people} osób w jednej komorze gazowej zużywano około {kg} kg, czyli {kg} kilogramowych puszek. Na osobę przypada mniej więcej tyle, ile waży kostka cukru.",
+      "dots": "Puszki Cyklonu B ({kg}) obok kropek ({people}), po jednej na każdą osobę",
+      "legend": "Sześć puszek i {people} kropek: po jednej na każdą osobę.",
+      "delivered": "Cyklonu B dostarczono do Auschwitz w latach 1942-1944. Pod względem wagi całość zmieściłaby się na jednej ciężarówce z naczepą.",
+      "lorry": "Ciężarówka załadowana w {percent}% swojej ładowności, wynoszącej około {tonnes} ton",
+      "capacity": "Ładowność: ok. {tonnes} t",
+      "deliveredNote": "Część zużyto do odwszawiania odzieży i baraków, ponieważ wszy przenosiły tyfus; resztę zużyto w komorach gazowych. Podana waga dotyczy zawartości cyjanowodoru."
+    },
+    "trains": {
+      "title": "Pociągi",
+      "intro": "Wiosną 1944 roku, gdy wojna była już przegrana, deportację Żydów z Węgier przeprowadzono szybciej niż jakąkolwiek inną.",
+      "people": "deportowanych osób",
+      "days": "dni",
+      "trains": "pociągów",
+      "perDay": "osób dziennie, średnio",
+      "legend": "Każdy znak to jeden dzień między 15 maja a 9 lipca 1944 roku.",
+      "strip": "{n} dni",
+      "sentence": "Każdego dnia przez osiem tygodni do pociągów wpędzano średnio około {perDay} osób, tyle, ilu mieszkańców ma małe miasto, po mniej więcej {perTrain} osób do każdego pociągu. Większość zamordowano zaraz po przybyciu do Auschwitz."
+    },
+    "camps": {
+      "title": "Wielkość i liczba ofiar",
+      "intro": "Największe obozy nie pochłonęły najwięcej ofiar. Obozy zbudowane wyłącznie po to, by zabijać, były małe, ponieważ prawie nikogo nie utrzymywano tam przy życiu.",
+      "note": "Słupki: ofiary, według niższej liczby, jeśli miejsce pamięci podaje przedział. Powierzchnia: obrys narysowany na mapie, który w przypadku niektórych obozów obejmuje dzisiejszy teren miejsca pamięci, a nie historyczny obóz. Auschwitz pokazano raz, z powierzchnią Birkenau; pominięto obozy bez jednej udokumentowanej liczby.",
+      "source": "Źródła: miejsce pamięci lub muzeum każdego obozu, wymienione na <a href=\"index.html#camps\">stronach obozów</a>.",
+      "camp": "Obóz",
+      "victims": "Ofiary",
+      "area": "Obszar",
+      "rowTitle": "{victims}. Powierzchnia obrysu: {area} km², około {pitches} boisk piłkarskich.",
+      "legendKilling": "Obozy zbudowane wyłącznie po to, by zabijać",
+      "legendOther": "Obozy koncentracyjne, niektóre z komorami gazowymi",
+      "callout": "W Bełżcu zamordowano co najmniej {victims} osób na terenie, który dziś zajmuje {area} km², czyli około {pitches} boisk piłkarskich. Sam obrys Birkenau jest około {times} razy większy."
+    },
+    "cta": {
+      "title": "Zobacz obszar obozu",
+      "text": "Umieść obóz w rzeczywistej wielkości na tle miasta, z którym właśnie porównujesz liczby.",
+      "button": "Otwórz mapę"
+    },
+    "sources": "Źródła:",
+    "loadError": "Nie udało się wczytać danych tej strony."
+  },
+  "figures": {
+    "jews": {
+      "label": "Żydzi zamordowani w czasie Holokaustu",
+      "caption": "Zamordowano około sześciu milionów żydowskich mężczyzn, kobiet i dzieci."
+    },
+    "children": {
+      "label": "Zamordowane dzieci",
+      "caption": "Zamordowano nawet 1,5 miliona dzieci, w tym ponad milion dzieci żydowskich."
+    },
+    "hungary": {
+      "label": "Żydzi deportowani z Węgier w ciągu ośmiu tygodni, 1944",
+      "caption": "Między 15 maja a 9 lipca 1944 roku deportowano z Węgier około 440 000 Żydów, większość do Auschwitz."
+    }
+  },
+  "cities": {
+    "valencia": "Walencja",
+    "krakow": "Kraków",
+    "madrid": "Madryt",
+    "barcelona": "Barcelona",
+    "berlin": "Berlin",
+    "paris": "Paryż",
+    "amsterdam": "Amsterdam",
+    "london": "Londyn",
+    "newYork": "Nowy Jork"
+  },
+  "layers": {
+    "boundary": {
+      "label": "Granica obozu",
+      "general": "Zewnętrzna granica miejsca według dzisiejszej mapy. Powierzchnia, obwód i czas marszu są mierzone na podstawie tego obrysu. Więźniowie byli zamknięci w jego obrębie, zwykle za drutem kolczastym pod napięciem, rowem lub murem."
+    },
+    "sector": {
+      "label": "Odcinki obozu",
+      "general": "Wewnętrzne ogrodzenia dzielące obóz na osobno strzeżone części. SS wykorzystywało je do rozdzielania więźniów według płci, pochodzenia lub przeznaczenia oraz do kontrolowania ruchu między częściami obozu."
+    },
+    "fence": {
+      "label": "Ogrodzenia i mury",
+      "general": "Zachowane lub odtworzone linie ogrodzeń i murów. Większość ogrodzeń obozowych stanowiły podwójne rzędy drutu kolczastego, często pod napięciem, nad którymi górowały wieże strażnicze."
+    },
+    "barracks": {
+      "label": "Baraki i bloki",
+      "general": "Budynki lub ich fundamenty, w których zmuszano więźniów do życia. Wiele z nich zaprojektowano dla ułamka liczby osób, które ostatecznie w nich stłoczono, niemal bez ogrzewania, urządzeń sanitarnych i miejsca."
+    },
+    "watchtower": {
+      "label": "Wieże strażnicze",
+      "general": "Posterunki wzdłuż granicy obozu, z których strażnicy SS mogli strzelać do każdego, kto zbliżył się do ogrodzenia."
+    },
+    "crematoria": {
+      "label": "Komory gazowe i krematoria",
+      "general": "Miejsca masowego mordu i niszczenia zwłok. Większość z nich SS wysadziło lub rozebrało, aby ukryć zbrodnie, dlatego widoczne są głównie ruiny lub odtworzone obrysy."
+    },
+    "railway": {
+      "label": "Kolej i miejsce przybycia transportów",
+      "general": "Tory i bocznice, którymi do obozu docierały pociągi z deportowanymi. Przybycie było często chwilą, w której rozdzielano rodziny i kierowano ludzi do pracy przymusowej albo na natychmiastową śmierć."
+    },
+    "memorial": {
+      "label": "Upamiętnienia",
+      "general": "Pomniki, oznaczenia masowych grobów i symboliczne instalacje, które powstały po wojnie, aby upamiętnić ofiary. Nie są częścią pierwotnego obozu."
+    },
+    "other": {
+      "label": "Inne obiekty",
+      "general": "Inne udokumentowane budynki i ruiny: administracja, kuchnie, umywalnie, magazyny, warsztaty, wartownie i obiekty SS, które służyły funkcjonowaniu obozu."
+    }
+  }
+}

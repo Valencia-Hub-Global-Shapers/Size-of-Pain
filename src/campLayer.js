@@ -72,6 +72,7 @@ function polygonCentroid(points) {
  * @param {L.Map} map
  * @param {object} data   parsed camp dataset
  * @param {object} [opts]
+ * @param {string} [opts.handleTitle]  tooltip of the drag handle
  * @param {(lat:number, lng:number) => void} [opts.onMoveEnd]  called after a drag ends
  */
 export function createCampLayer(map, data, opts = {}) {
@@ -104,7 +105,7 @@ export function createCampLayer(map, data, opts = {}) {
   const handle = L.marker(metersToLatLng(current.lat, current.lng, handleEast, handleNorth), {
     draggable: true,
     keyboard: true,
-    title: 'Drag to move the camp outline',
+    title: opts.handleTitle || '',
     alt: 'Drag handle',
     zIndexOffset: 1000,
     icon: L.divIcon({
@@ -199,6 +200,11 @@ export function createCampLayer(map, data, opts = {}) {
     return L.latLngBounds(boundaries.flatMap((b) => b.poly.getLatLngs().flat(2)));
   }
 
+  function setHandleTitle(title) {
+    handle.options.title = title;
+    handle.getElement().title = title;
+  }
+
   function destroy() {
     map.off('mousemove', onMapMove);
     map.off('mouseup', onMapUp);
@@ -215,6 +221,7 @@ export function createCampLayer(map, data, opts = {}) {
     getBounds,
     getCounts,
     setLayerVisibility,
+    setHandleTitle,
     destroy,
   };
 }

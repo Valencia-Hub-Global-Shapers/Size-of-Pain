@@ -37,42 +37,42 @@ export const SOURCES = {
   },
 };
 
-/** Figures that are not tied to a single camp. */
+/**
+ * Figures that are not tied to a single camp. Their label and caption are
+ * in i18n/<lang>.json, under "figures".
+ */
 export const GENERAL_FIGURES = [
   {
     id: 'jews',
     value: 6000000,
-    label: 'Jews murdered in the Holocaust',
-    caption: 'About six million Jewish men, women and children were murdered.',
     source: SOURCES.ushmmNumbers,
   },
   {
     id: 'children',
     value: 1500000,
-    label: 'Children murdered',
-    caption: 'As many as 1.5 million children were murdered, more than one million of them Jewish.',
     source: SOURCES.ushmmChildren,
   },
   {
     id: 'hungary',
     value: 440000,
-    label: 'Jews deported from Hungary in eight weeks, 1944',
-    caption: 'About 440,000 Jews were deported from Hungary between 15 May and 9 July 1944, most of them to Auschwitz.',
     source: SOURCES.ushmmHungaryTimeline,
   },
 ];
 
-/** Cities with a built-in population, so the comparison works offline. */
+/**
+ * Cities with a built-in population, so the comparison works offline.
+ * Their translated names are in i18n/<lang>.json, under "cities".
+ */
 export const PRESET_CITIES = [
-  { name: 'Valencia', population: 800000 },
-  { name: 'Kraków', population: 800000 },
-  { name: 'Madrid', population: 3300000 },
-  { name: 'Barcelona', population: 1660000 },
-  { name: 'Berlin', population: 3780000 },
-  { name: 'Paris', population: 2100000 },
-  { name: 'Amsterdam', population: 930000 },
-  { name: 'London', population: 8800000 },
-  { name: 'New York', population: 8300000 },
+  { id: 'valencia', name: 'Valencia', population: 800000 },
+  { id: 'krakow', name: 'Kraków', population: 800000 },
+  { id: 'madrid', name: 'Madrid', population: 3300000 },
+  { id: 'barcelona', name: 'Barcelona', population: 1660000 },
+  { id: 'berlin', name: 'Berlin', population: 3780000 },
+  { id: 'paris', name: 'Paris', population: 2100000 },
+  { id: 'amsterdam', name: 'Amsterdam', population: 930000 },
+  { id: 'london', name: 'London', population: 8800000 },
+  { id: 'newYork', name: 'New York', population: 8300000 },
 ];
 
 /** Plain arithmetic used in the "one name at a time" section. */

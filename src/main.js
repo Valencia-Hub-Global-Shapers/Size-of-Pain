@@ -1,6 +1,9 @@
 import { createCampLayer, styleFor } from './campLayer.js';
 import { loadManifest, loadCamp } from './camps.js';
 import { reverseGeocode, searchPlaces } from './geocode.js';
+import {
+  formatNumber, initI18n, onLanguageChange, pageUrl, t, translateCamp,
+} from './i18n.js';
 import { LAYER_INFO, LAYER_ORDER } from './layers.js';
 import { load, save } from './storage.js';
 
@@ -30,6 +33,7 @@ function writeUrl(campId, pos, zoom) {
 }
 
 async function main() {
+  await initI18n();
   const manifest = await loadManifest();
   const params = new URLSearchParams(location.search);
   const requested = params.get('camp') || load('camp', null);
@@ -37,7 +41,19 @@ async function main() {
 
   // --- Map setup ---
   const map = L.map('map', { zoomControl: false, tapTolerance: 20 });
-  if (!isTouch) L.control.zoom({ position: 'topright' }).addTo(map);
+  if (!isTouch) {
+    let zoom = null;
+    const addZoom = () => {
+      if (zoom) zoom.remove();
+      zoom = L.control.zoom({
+        position: 'topright',
+        zoomInTitle: t('map.zoomIn'),
+        zoomOutTitle: t('map.zoomOut'),
+      }).addTo(map);
+    };
+    addZoom();
+    onLanguageChange(addZoom);
+  }
   L.control.scale({ position: 'bottomright', imperial: false }).addTo(map);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
@@ -63,28 +79,28 @@ async function main() {
     link.hidden = !entry.victims_count;
     const params = new URLSearchParams({ figure: entry.id });
     if (currentPlace) params.set('place', currentPlace);
-    link.href = `numbers.html?${params}#city`;
+    link.href = pageUrl(`numbers.html?${params}#city`);
   }
   async function updateLocationLabel(lat, lng) {
     const req = ++labelRequest;
-    locationLabel.textContent = 'Locating…';
+    locationLabel.textContent = t('map.location.locating');
     let text;
     try {
       const place = await reverseGeocode(lat, lng);
-      text = `Shown over ${place}`;
+      text = t('map.location.over', { place });
       if (req === labelRequest) {
         currentPlace = place;
         updateCompareLink();
       }
     } catch {
-      text = `Shown at ${lat.toFixed(3)}°, ${lng.toFixed(3)}°`;
+      text = t('map.location.at', { lat: lat.toFixed(3), lng: lng.toFixed(3) });
     }
     if (req === labelRequest) locationLabel.textContent = text;
   }
 
   function showRealSiteLabel() {
     labelRequest += 1;
-    locationLabel.textContent = `Actual location: ${entry.place}`;
+    locationLabel.textContent = t('map.location.actual', { place: translateCamp(entry).place });
     currentPlace = '';
     updateCompareLink();
   }
@@ -125,6 +141,7 @@ async function main() {
     data = await loadCamp(entry);
     if (camp) camp.destroy();
     camp = createCampLayer(map, data, {
+      handleTitle: t('map.handle'),
       onMoveEnd: (lat, lng) => {
         atRealSite = false;
         writeUrl(entry.id, { lat, lng }, map.getZoom());
@@ -141,25 +158,28 @@ async function main() {
       writeUrl(entry.id, null);
       showRealSiteLabel();
     }
-    document.title = `${entry.name} | Size of Pain`;
   }
 
   // --- Info panel content ---
   function renderCampInfo() {
     const s = data.stats;
-    $('campBtnName').textContent = entry.short || entry.name;
-    $('campTitle').textContent = entry.name;
-    $('primaryStat').textContent = `${s.area_km2} km², about ${s.pitches.toLocaleString('en')} football pitches.`;
-    $('statArea').textContent = `${s.area_km2} km²`;
-    $('statPitches').textContent = s.pitches.toLocaleString('en');
-    $('statPerimeter').textContent = `${s.perimeter_km} km`;
+    const c = translateCamp(entry);
+    const area = formatNumber(s.area_km2);
+    const pitches = formatNumber(s.pitches);
+    document.title = `${c.name} | Size of Pain`;
+    $('campBtnName').textContent = c.short || c.name;
+    $('campTitle').textContent = c.name;
+    $('primaryStat').textContent = t('map.primaryStat', { area, pitches });
+    $('statArea').textContent = `${area} km²`;
+    $('statPitches').textContent = pitches;
+    $('statPerimeter').textContent = `${formatNumber(s.perimeter_km)} km`;
     $('statWalk').textContent = `${s.walk_min} min`;
-    $('campVictims').textContent = entry.victims || '';
+    $('campVictims').textContent = c.victims || '';
     updateCompareLink();
-    $('campSummary').textContent = `${entry.years}. ${entry.summary}`;
-    $('campBoundaryNote').textContent = entry.boundary_note || '';
-    $('campBoundaryNote').hidden = !entry.boundary_note;
-    $('campSources').innerHTML = (entry.sources || [])
+    $('campSummary').textContent = `${c.years}. ${c.summary}`;
+    $('campBoundaryNote').textContent = c.boundary_note || '';
+    $('campBoundaryNote').hidden = !c.boundary_note;
+    $('campSources').innerHTML = (c.sources || [])
       .map((src) => `<li><a href="${escapeHtml(src.url)}" target="_blank" rel="noopener">${escapeHtml(src.label)}</a></li>`)
       .join('');
   }
@@ -176,9 +196,9 @@ async function main() {
     const counts = camp.getCounts();
     const kinds = LAYER_ORDER.filter((k) => counts[k]);
     const fs = $('layerControls');
-    fs.innerHTML = '<legend class="sr-only">Map layers</legend>';
+    fs.innerHTML = `<legend class="sr-only">${t('map.layers.legend')}</legend>`;
     kinds.forEach((k) => {
-      const info = LAYER_INFO[k];
+      const label = t(`layers.${k}.label`);
       const row = document.createElement('div');
       row.className = 'layer-row';
       const n = counts[k];
@@ -186,10 +206,10 @@ async function main() {
         <label>
           <input type="checkbox" data-layer="${k}" ${hidden.has(k) ? '' : 'checked'}>
           ${swatch(k)}
-          <span class="layer-name">${info.label}</span>
+          <span class="layer-name">${label}</span>
           <span class="layer-count">${k === 'boundary' ? '' : n}</span>
         </label>
-        <button type="button" class="info-btn" data-learn="${k}" aria-label="Learn more about ${info.label}">i</button>`;
+        <button type="button" class="info-btn" data-learn="${k}" aria-label="${escapeHtml(t('map.layers.learnMore', { layer: label }))}">i</button>`;
       fs.appendChild(row);
       camp.setLayerVisibility(k, !hidden.has(k));
     });
@@ -210,17 +230,19 @@ async function main() {
   function openLayerInfo(kind) {
     const info = LAYER_INFO[kind];
     // A camp's layer note is either plain text or { text, sources }.
-    const raw = entry.layers && entry.layers[kind];
+    const c = translateCamp(entry);
+    const raw = c.layers && c.layers[kind];
     const specific = raw && typeof raw === 'object' ? raw.text : raw;
     const count = camp.getCounts()[kind] || 0;
-    $('layerDialogTitle').innerHTML = `${swatch(kind)} ${escapeHtml(info.label)}`;
+    $('layerDialogTitle').innerHTML = `${swatch(kind)} ${escapeHtml(t(`layers.${kind}.label`))}`;
     let html = '';
     if (specific) {
-      html += `<h3>At ${escapeHtml(entry.short || entry.name)}</h3><p>${escapeHtml(specific)}</p>`;
+      html += `<h3>${escapeHtml(t('map.layers.atCamp', { camp: c.short || c.name }))}</h3><p>${escapeHtml(specific)}</p>`;
     }
-    html += `<h3>${specific ? 'In general' : 'What this layer shows'}</h3><p>${escapeHtml(info.general)}</p>`;
+    html += `<h3>${t(specific ? 'map.layers.general' : 'map.layers.shows')}</h3><p>${escapeHtml(t(`layers.${kind}.general`))}</p>`;
     if (kind !== 'boundary') {
-      html += `<p class="note">${count} mapped ${count === 1 ? 'feature' : 'features'} in this layer. Hover or tap a shape on the map to see its name, where one is recorded.</p>`;
+      const text = t(count === 1 ? 'map.layers.countOne' : 'map.layers.count', { n: formatNumber(count) });
+      html += `<p class="note">${text} ${t('map.layers.names')}</p>`;
     }
     const refs = [
       ...((raw && typeof raw === 'object' && raw.sources) || []),
@@ -228,7 +250,7 @@ async function main() {
       ...(info.sources || []),
     ].filter((src, i, all) => all.findIndex((o) => o.url === src.url) === i);
     if (refs.length) {
-      html += '<h3>References</h3><ol class="ref-list">';
+      html += `<h3>${t('map.layers.references')}</h3><ol class="ref-list">`;
       html += refs
         .map((src) => `<li><a href="${escapeHtml(src.url)}" target="_blank" rel="noopener">${escapeHtml(src.label)}</a></li>`)
         .join('');
@@ -242,7 +264,8 @@ async function main() {
   function renderCampList() {
     const list = $('campList');
     list.innerHTML = '';
-    manifest.camps.forEach((c) => {
+    manifest.camps.forEach((item) => {
+      const c = translateCamp(item);
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'camp-option';
@@ -254,7 +277,7 @@ async function main() {
       btn.addEventListener('click', async () => {
         closeDialog($('campDialog'));
         if (c.id === entry.id) return;
-        await showCamp(c, { keepPosition: true });
+        await showCamp(item, { keepPosition: true });
         map.flyToBounds(camp.getBounds(), { padding: fitPadding(), maxZoom: 17, duration: 1.1 });
       });
       list.appendChild(btn);
@@ -379,18 +402,20 @@ async function main() {
   // --- Hint bubble ---
   const hint = (() => {
     const el = $('mapHint');
-    const seen = load('hintSeen', false);
-    el.innerHTML = isTouch
-      ? 'Drag the <span class="hint-dot" aria-hidden="true"></span> handle to move the camp, long-press the map to place it there, or search for a town.'
-      : 'Drag the outline or its <span class="hint-dot" aria-hidden="true"></span> handle, click the map to place the camp there, or search for a town.';
-    el.hidden = seen;
+    el.hidden = load('hintSeen', false);
+    const text = document.createElement('span');
     const close = document.createElement('button');
     close.type = 'button';
     close.className = 'hint-close';
-    close.setAttribute('aria-label', 'Dismiss hint');
     close.textContent = '×';
     close.addEventListener('click', () => dismiss());
-    el.appendChild(close);
+    el.append(text, close);
+    function render() {
+      text.innerHTML = t(isTouch ? 'map.hint.touch' : 'map.hint.mouse');
+      close.setAttribute('aria-label', t('map.hint.dismiss'));
+    }
+    render();
+    onLanguageChange(render);
     function dismiss() {
       if (el.hidden) return;
       el.hidden = true;
@@ -457,12 +482,12 @@ async function main() {
 
   async function doSearch(query) {
     const seq = ++searchSeq;
-    searchStatus.textContent = `Searching for ${query}…`;
+    searchStatus.textContent = t('map.search.searching', { query });
     searchResults.innerHTML = '';
     try {
       const results = await searchPlaces(query, 5);
       if (seq !== searchSeq) return null;
-      searchStatus.textContent = results.length ? '' : 'No results. Try a city, address or postcode.';
+      searchStatus.textContent = results.length ? '' : t('map.search.none');
       results.forEach((r) => {
         const btn = document.createElement('button');
         btn.type = 'button';
@@ -474,7 +499,7 @@ async function main() {
       });
       return results;
     } catch {
-      if (seq === searchSeq) searchStatus.textContent = 'Search failed. Please try again.';
+      if (seq === searchSeq) searchStatus.textContent = t('map.search.failed');
       return null;
     }
   }
@@ -506,7 +531,7 @@ async function main() {
       () => {
         locateBtn.disabled = false;
         locateBtn.classList.remove('busy');
-        locationLabel.textContent = 'Could not get your location. Try searching instead.';
+        locationLabel.textContent = t('map.location.failed');
       },
       { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 }
     );
@@ -533,6 +558,20 @@ async function main() {
   // --- Initial view ---
   const hash = readHash();
   await showCamp(entry);
+
+  onLanguageChange(() => {
+    renderCampInfo();
+    renderLayers();
+    clearSearch();
+    camp.setHandleTitle(t('map.handle'));
+    if (atRealSite) {
+      showRealSiteLabel();
+    } else {
+      const { lat, lng } = camp.getCurrent();
+      updateLocationLabel(lat, lng);
+    }
+  });
+
   const q = params.get('q');
   if (hash) {
     camp.moveAllTo(hash.lat, hash.lng);
@@ -554,5 +593,5 @@ async function main() {
 main().catch((err) => {
   console.error(err);
   const status = document.getElementById('searchStatus');
-  if (status) status.textContent = 'Failed to load map data. Please try again later.';
+  if (status) status.textContent = t('map.loadError');
 });
