@@ -13,11 +13,21 @@ on:
 permissions:
   contents: write
 
+# One run at a time per branch, so two runs never race to push. A queued
+# run waits instead of cancelling the one in progress.
+concurrency:
+  group: fetch-camp-data-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Start from the branch tip, not the commit that triggered the
+          # run: a queued run must see what the previous run committed.
+          ref: ${{ github.ref }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -30,5 +40,43 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/raw
-          git diff --cached --quiet || git commit -m "Update camp data from OpenStreetMap"
-          git push
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git commit -m "Update camp data from OpenStreetMap"
+
+          # The fetch takes over half an hour, so the branch may have moved
+          # on. Replay the data commit on the latest tip before each push,
+          # and never force: other people's commits must survive.
+          target="refs/heads/$GITHUB_REF_NAME"
+          for attempt in 1 2 3 4 5; do
+            if git fetch origin "$target"; then
+              if ! git rebase --onto FETCH_HEAD HEAD~1; then
+                git rebase --abort
+                echo "::error::Someone else changed the same data files." \
+                  "Nothing was pushed; the fetched data is attached to" \
+                  "this run as the camp-data-raw artifact."
+                exit 1
+              fi
+              if [ "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)" ]; then
+                echo "The branch already has this data."
+                exit 0
+              fi
+              if git push origin "HEAD:$target"; then
+                exit 0
+              fi
+            fi
+            echo "Attempt $attempt to push failed."
+            sleep $((attempt * 5))
+          done
+          echo "::error::Could not push after 5 attempts. The fetched data" \
+            "is attached to this run as the camp-data-raw artifact."
+          exit 1
+      - name: Keep the fetched data if the run failed
+        if: failure()
+        uses: actions/upload-artifact@v6
+        with:
+          name: camp-data-raw
+          path: data/raw
+          retention-days: 90
