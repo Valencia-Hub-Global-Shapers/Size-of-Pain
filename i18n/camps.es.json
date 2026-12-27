@@ -5,13 +5,13 @@
     "summary": "Construido por la Alemania nazi en la Polonia ocupada, Birkenau llegó a ser el mayor de los campos de Auschwitz y el principal lugar del asesinato de los judíos de Europa. La mayoría de los deportados fueron enviados directamente de los trenes a las cámaras de gas; otros fueron sometidos a trabajo esclavo en condiciones pensadas para matar.",
     "victims": "Al menos 1,1 millones de personas fueron asesinadas en Auschwitz, cerca de 1 millón de ellas judías, la mayoría aquí, en Birkenau. También fueron asesinados polacos, romaníes y sinti, prisioneros de guerra soviéticos y personas de otras nacionalidades.",
     "victims_short": "Al menos 1,1 millones de personas asesinadas en Auschwitz",
-    "boundary_note": "Contorno: el perímetro vallado de los sectores BI y BII. El sector inacabado BIII («México»), al oeste, haría el campo aún mayor.",
+    "boundary_note": "Contorno: el recinto actual del memorial en Birkenau. Incluye los sectores BI y BII, los crematorios y terrenos situados más allá de los sectores vallados. El sector inacabado BIII («México») estaba al norte de BII.",
     "layers": {
-      "boundary": "El perímetro de los sectores BI y BII, el núcleo construido de Birkenau, cercado con alambre de púas electrificado. Las SS planeaban un campo aún mayor: el tercer sector, BIII, estaba en construcción cuando se evacuó el campo y no se dibuja aquí.",
-      "sector": "Birkenau estaba dividido en subcampos vallados. BIa y BIb albergaron al principio a hombres y después pasaron a ser el campo de mujeres. En BII: BIIa era el campo de cuarentena, BIIb el «campo de familias» para judíos de Theresienstadt, BIIc un campo para judías húngaras, BIId el campo de hombres, BIIe el campo para familias romaníes y sinti, y BIIf el hospital de prisioneros.",
+      "boundary": "El recinto actual del memorial, que incluye los sectores BI y BII, los crematorios y terrenos situados más allá de los sectores vallados. Los sectores de los prisioneros estaban cercados con alambre de púas electrificado. Las SS planeaban un campo aún mayor: el tercer sector, BIII, al norte de BII, nunca se terminó.",
+      "sector": "Birkenau estaba dividido en subcampos vallados. BIb fue el campo de hombres desde marzo de 1942. BIa fue el campo de mujeres desde agosto de 1942, y en julio de 1943 pasó a ocupar también BIb. En BII: BIIa era el campo de cuarentena, BIIb el «campo de familias» para judíos de Theresienstadt, BIIc un campo para judías húngaras, BIId el campo de hombres, BIIe el campo para familias romaníes y sinti, y BIIf el hospital de prisioneros.",
       "barracks": "La mayoría de los prisioneros vivía en barracones de madera basados en un modelo estándar de establo militar, con varios cientos de personas hacinadas en cada uno, o en bloques de ladrillo del sector BI con literas de tres niveles. Muchos barracones de madera se desmontaron después de la guerra; a menudo solo quedan las chimeneas y los cimientos.",
       "watchtower": "Torres de vigilancia de madera bordeaban el perímetro y las vallas interiores. Los guardias podían ver y disparar a cualquiera que se acercara a la alambrada.",
-      "crematoria": "Cuatro grandes edificios con cámaras de gas y crematorio (del II al V) funcionaron desde 1943. Antes se usaron como cámaras de gas dos casas de labranza adaptadas. A finales de 1944 y en enero de 1945 las SS volaron los crematorios para destruir las pruebas; sus ruinas se conservan tal como quedaron.",
+      "crematoria": "Cuatro grandes edificios con cámaras de gas y crematorio (del II al V) funcionaron desde 1943. Antes se usaron como cámaras de gas dos casas de labranza adaptadas. Los prisioneros del Sonderkommando, obligados a trabajar allí, incendiaron el crematorio IV durante su sublevación del 7 de octubre de 1944, y después fue desmantelado. Las SS volaron los otros tres en enero de 1945 para destruir las pruebas. Sus ruinas se conservan.",
       "railway": "En la primavera de 1944 la vía férrea se prolongó a través de la puerta principal hasta una rampa dentro del campo, entre los sectores BI y BII y cerca de los crematorios II y III. Aquí llegaron cientos de miles de judíos húngaros deportados ese año, y médicos de las SS seleccionaban a los pocos que consideraban aptos para el trabajo. Los demás eran enviados directamente a las cámaras de gas.",
       "other": "Edificios que mantenían el campo en funcionamiento: la «Sauna», donde se rapaba, desinfectaba y registraba a los recién llegados; los almacenes «Kanada», donde se clasificaban las pertenencias robadas; cocinas, letrinas, lavabos y edificios de la guardia.",
       "memorial": "El Monumento Internacional a las Víctimas del campo, inaugurado en 1967, se encuentra al final de la rampa ferroviaria, entre las ruinas de los crematorios II y III."
@@ -39,7 +39,7 @@
     "summary": "Construido en las afueras de Lublin, Majdanek encerró a prisioneros de unos 30 países y se usó también para asesinar a judíos durante la «Aktion Reinhardt». El 3 de noviembre de 1943, en la operación que las SS llamaron «Fiesta de la Cosecha», unos 18.000 judíos fueron fusilados aquí en un solo día. El Ejército Rojo llegó al campo en julio de 1944, y este se conserva en gran parte.",
     "victims": "Al menos 78.000 personas fueron asesinadas en Majdanek, unas 60.000 de ellas judías, según el Museo Estatal de Majdanek.",
     "victims_short": "Al menos 78.000 personas asesinadas",
-    "boundary_note": "Contorno: el recinto actual del memorial, que abarca la mayor parte del campo histórico.",
+    "boundary_note": "Contorno: el recinto actual del memorial, que abarca solo una parte del campo histórico.",
     "layers": {
       "boundary": "El recinto del memorial, que incluye los campos de prisioneros, la zona de las SS y el lugar de los fusilamientos masivos.",
       "fence": "El campo estaba dividido en cinco «campos» de prisioneros, cada uno cercado con alambre de púas y separado por pasillos de guardia. Partes de las vallas se han reconstruido.",
@@ -54,8 +54,8 @@
     "place": "cerca de Małkinia, Polonia",
     "type": "Campo de exterminio",
     "summary": "Treblinka II se construyó con un solo propósito: asesinar a judíos, sobre todo del gueto de Varsovia, como parte de la «Aktion Reinhardt». Casi todas las personas que llegaban eran asesinadas en pocas horas. Los prisioneros se sublevaron el 2 de agosto de 1943. Después, las SS desmantelaron el campo, araron el terreno y construyeron en él una granja para ocultar lo ocurrido.",
-    "victims": "Entre unos 870.000 y 925.000 judíos fueron asesinados en Treblinka, así como un número desconocido de romaníes y sinti.",
-    "victims_short": "Entre unas 870.000 y 925.000 personas asesinadas",
+    "victims": "Entre unos 800.000 (la cifra que utiliza el Museo de Treblinka) y 925.000 (la estimación del Museo Memorial del Holocausto de los Estados Unidos) judíos fueron asesinados en Treblinka, así como un número desconocido de romaníes y sinti.",
+    "victims_short": "Entre unas 800.000 y 925.000 personas asesinadas",
     "boundary_note": "Contorno: el memorial situado sobre el antiguo campo de exterminio. Casi nada del campo original se conserva; el memorial señala su trazado de forma simbólica.",
     "layers": {
       "boundary": "La superficie del campo de exterminio según la señala el memorial. El campo era pequeño: las SS necesitaban poco espacio porque no se mantenía a las personas con vida.",
@@ -124,6 +124,9 @@
       "railway": "Una línea de vía estrecha usada para transportar piedra y materiales.",
       "memorial": "El mausoleo de los prisioneros y otros monumentos.",
       "other": "Ruinas de almacenes, los baños, talleres de la empresa Siemens y otros edificios del campo."
+    },
+    "layer_labels": {
+      "crematoria": "Crematorio"
     }
   },
   "dachau": {
@@ -174,6 +177,9 @@
       "railway": "La vía férrea construida por prisioneros en 1943 para unir el campo con Weimar; los trenes de deportación llegaban a la estación del campo.",
       "memorial": "Memoriales a las víctimas, entre ellos el dedicado a los sinti y romaníes y el situado en el lugar del Campo Pequeño.",
       "other": "El edificio de la puerta, el depósito donde se guardaban las pertenencias de los prisioneros, el edificio de desinfección, la cantina y ruinas de instalaciones de las SS."
+    },
+    "layer_labels": {
+      "crematoria": "Crematorio"
     }
   },
   "ravensbrueck": {
@@ -236,14 +242,17 @@
       "railway": "Apartaderos y la conexión con el puerto del canal, usados para mover ladrillos y materiales.",
       "memorial": "La Casa del Recuerdo, con los nombres de los muertos, y otros memoriales.",
       "other": "La fábrica de ladrillos, las naves de la fábrica de armas Walther, los garajes de las SS y otros edificios."
+    },
+    "layer_labels": {
+      "crematoria": "Crematorio"
     }
   },
   "natzweiler": {
     "place": "Natzwiller, Francia",
     "type": "Campo de concentración",
     "summary": "Natzweiler-Struthof, en los Vosgos de la Alsacia anexionada, fue el único campo de concentración en el actual territorio francés. Muchos de sus prisioneros eran miembros de la resistencia de toda Europa detenidos en virtud del decreto «Noche y Niebla». En su cámara de gas, 86 hombres y mujeres judíos fueron asesinados en 1943 para una colección de esqueletos de la Universidad de Estrasburgo.",
-    "victims": "Unas 52.000 personas fueron deportadas a Natzweiler y sus subcampos; alrededor de 20.000 murieron.",
-    "victims_short": "Murieron alrededor de 20.000 prisioneros",
+    "victims": "Más de 50.000 personas estuvieron presas en Natzweiler y sus subcampos. Murieron entre unas 17.000 (según el memorial) y 20.000 (según el Museo Memorial del Holocausto de los Estados Unidos).",
+    "victims_short": "Murieron entre unos 17.000 y 20.000 prisioneros",
     "boundary_note": "Contorno: el memorial actual sobre el campo principal. Los subcampos a ambos lados del Rin no están incluidos.",
     "layers": {
       "boundary": "El memorial, en la ladera de la montaña.",
@@ -269,14 +278,17 @@
       "railway": "Apartaderos hacia las entradas de los túneles, usados para mover piezas de cohetes y material.",
       "memorial": "La plaza conmemorativa con su escultura.",
       "other": "Otros edificios, entre ellos el parque de bomberos, la prisión y la estación del campo."
+    },
+    "layer_labels": {
+      "crematoria": "Crematorio"
     }
   },
   "westerbork": {
     "place": "Hooghalen, Países Bajos",
     "type": "Campo de tránsito",
     "summary": "Westerbork había sido un campo para refugiados judíos de Alemania antes de que las autoridades de ocupación lo convirtieran en el principal campo de tránsito de los Países Bajos. Cada semana, normalmente los martes, salía un tren hacia Auschwitz, Sobibór, Theresienstadt o Bergen-Belsen. Anne Frank y su familia fueron deportados desde aquí en septiembre de 1944.",
-    "victims": "Casi 107.000 judíos y alrededor de 250 sinti y romaníes fueron deportados desde Westerbork. Solo sobrevivieron unos 5000.",
-    "victims_short": "Casi 107.000 personas deportadas",
+    "victims": "Más de 100.000 judíos y 245 sinti y romaníes fueron deportados desde Westerbork. Solo sobrevivieron unos 5000 de los deportados.",
+    "victims_short": "Más de 100.000 personas deportadas",
     "boundary_note": "Contorno: el recinto del antiguo campo tal como está cartografiado hoy.",
     "layers": {
       "boundary": "El recinto del antiguo campo.",

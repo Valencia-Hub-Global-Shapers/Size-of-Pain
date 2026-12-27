@@ -40,9 +40,8 @@ explaining what it was at that camp.
 
 A third page, **In numbers** (`numbers.html`), sets documented figures
 beside familiar things: the victims compared with the population of your
-own city, the time it would take to read every name, the quantity of
-Zyklon B compared with a lorry load, the pace of the 1944 deportations
-from Hungary, and each camp's death toll against its size. Every figure
+own city, the time it would take to read every name, the pace of the
+1944 deportations from Hungary, and each camp's death toll against its size. Every figure
 lives in `src/figures.js` or `data/camps.json` (`victims_count`) with its
 source, and the landing page and map link to it. See [Adding another camp](#adding-another-camp)
 to add more.
@@ -71,6 +70,7 @@ Vercel at the root — nothing to build.
 ```
 index.html             landing page: what the tool is, the camps, the layers, credits
 map.html               the map itself
+i18n/                  the texts in English, Spanish, Valencian and Polish
 assets/                logo (original and dark-background version) and favicon
 src/
   landing.js / .css     landing page (same-scale camp outlines, layer glossary)
@@ -78,7 +78,8 @@ src/
   style.css             map page styling (sidebar on desktop, bottom sheet on phones)
   camps.js              loads data/camps.json and each camp dataset
   campLayer.js          builds the draggable Leaflet layers from a camp dataset
-  layers.js             layer names and general "Learn more" explanations
+  i18n.js               picks the language, fills in the texts, runs the switch
+  layers.js             layer kinds and their general sources
   geo.js                meters <-> lat/lng conversion (the true-size math)
   geocode.js            search + reverse-geocode via Nominatim
   storage.js            small localStorage helpers (remembered camp, layers, hint)
@@ -90,11 +91,35 @@ scripts/
   camp_sources.json     per camp: approximate centre and OSM boundary id(s)
   fetch_osm.py          Overpass API -> data/raw/<camp>-overpass-export.geojson
   build_data.py         raw export -> data/<camp>.geojson with stats
+  check_i18n.py         checks that the four languages stay in step
   filter_data.py        the hand-tuned filter used for the original Birkenau export
   make_dark_logo.py     derives the dark-background logo from the original
 .github/workflows/
   fetch-camp-data.yml   runs fetch_osm.py on GitHub Actions and commits the result
 ```
+
+### Languages
+
+The site is in Spanish, English, Valencian and Polish. It opens in the
+language of the browser, or in English if that is none of the four, and
+the switch in the header changes it. The conventions are those of the
+Valencia Hub site: codes `es`, `en`, `val` (plus `pl`), a `?lang=` value
+in the address, one dictionary per language and `data-i18n` attributes
+in the HTML. In Polish the city comparison starts with Kraków; in the
+other languages, with Valencia.
+
+- `i18n/<lang>.json` holds the interface and page texts, with the same
+  keys in every file. The English text is also written in the HTML pages,
+  so that they can be read before the script runs. Change both.
+- `data/camps.json` holds the English camp texts, and
+  `i18n/camps.<lang>.json` their translations. A camp without a
+  translation is shown in English.
+- Source titles and the names of structures recorded on OpenStreetMap
+  are not translated.
+
+After any change of text, run `python3 scripts/check_i18n.py`. It reports
+missing translations and any figure or link that differs between
+languages.
 
 ### Map page URLs
 
@@ -171,11 +196,14 @@ map only shows kinds a camp actually has.
    years, summary, victim figure, sources, a `boundary_note` explaining
    what the outline represents, and one `layers` text per kind the camp
    has. Those texts are what the **Learn more** buttons show, above the
-   general explanation from `src/layers.js`. A layer text can also be an
+   general explanation from `i18n/<lang>.json`. A layer text can also be an
    object, `{"text": "...", "sources": [{"label": "...", "url": "..."}]}`,
    when a note needs its own references. Each **Learn more** ends with a
    References list: the layer's own sources, then the camp's `sources`,
    then the general sources defined in `src/layers.js`.
+
+5. **Translate it.** Add the same texts to each `i18n/camps.<lang>.json`
+   and run `python3 scripts/check_i18n.py`.
 
 Nothing else needs to change: the landing page and the map both read the
 camp list from `data/camps.json`.

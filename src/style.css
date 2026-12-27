@@ -220,6 +220,7 @@ a { color: var(--accent-hover); }
   left: 50%;
   transform: translateX(-50%);
   z-index: 450;
+  width: max-content;
   max-width: min(460px, calc(100vw - 2 * var(--gutter)));
   padding: 10px 40px 10px 14px;
   background: var(--panel-solid);
@@ -402,7 +403,7 @@ a { color: var(--accent-hover); }
   .brand { order: 1; }
   .chip { order: 2; flex: 1 0 calc(100% - 160px); max-width: calc(100% - 160px); }
   #campBtnName { flex: 1; text-align: left; }
-  #searchForm { order: 3; flex: 1 1 0; }
+  #searchForm { order: 3; flex: 1 1 150px; }
   .lang-switch { order: 4; }
   .lang-switch button { padding: 0 7px; letter-spacing: 0.04em; }
   .brand-name { font-size: 15px; }
@@ -469,6 +470,10 @@ a { color: var(--accent-hover); }
   }
 }
 
+@media (max-width: 430px) {
+  #mapActions { gap: 6px; }
+  .fab { gap: 5px; padding: 0 10px 0 8px; font-size: 12px; white-space: nowrap; }
+}
 @media (max-width: 380px) {
   .fab span { display: none; }
   .fab { padding: 0 12px; }

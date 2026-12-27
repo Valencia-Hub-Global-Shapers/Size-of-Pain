@@ -192,13 +192,17 @@ async function main() {
     return `<svg class="swatch" viewBox="0 0 24 16" aria-hidden="true"><rect x="2" y="2" width="20" height="12" rx="2" fill="${fill}" fill-opacity="${isLine ? 0 : st.fillOpacity}" stroke="${st.color}" stroke-width="${Math.max(st.weight, 1.5)}" ${dash}/></svg>`;
   }
 
+  // A camp can name a layer more precisely than the general label.
+  const layerLabel = (kind) => translateCamp(entry).layer_labels?.[kind]
+    || t(`layers.${kind}.label`);
+
   function renderLayers() {
     const counts = camp.getCounts();
     const kinds = LAYER_ORDER.filter((k) => counts[k]);
     const fs = $('layerControls');
     fs.innerHTML = `<legend class="sr-only">${t('map.layers.legend')}</legend>`;
     kinds.forEach((k) => {
-      const label = t(`layers.${k}.label`);
+      const label = layerLabel(k);
       const row = document.createElement('div');
       row.className = 'layer-row';
       const n = counts[k];
@@ -234,7 +238,7 @@ async function main() {
     const raw = c.layers && c.layers[kind];
     const specific = raw && typeof raw === 'object' ? raw.text : raw;
     const count = camp.getCounts()[kind] || 0;
-    $('layerDialogTitle').innerHTML = `${swatch(kind)} ${escapeHtml(t(`layers.${kind}.label`))}`;
+    $('layerDialogTitle').innerHTML = `${swatch(kind)} ${escapeHtml(layerLabel(kind))}`;
     let html = '';
     if (specific) {
       html += `<h3>${escapeHtml(t('map.layers.atCamp', { camp: c.short || c.name }))}</h3><p>${escapeHtml(specific)}</p>`;

@@ -53,15 +53,13 @@
     },
     "numbers": {
       "title": "La escala en cifras",
-      "intro": "Junto a la huella de los campos, algunas cifras documentadas puestas al lado de cosas que conoces: tu ciudad, un período de tiempo, un camión.",
+      "intro": "Junto a la huella de los campos, algunas cifras documentadas puestas al lado de cosas que conoces: tu ciudad y un período de tiempo.",
       "cityStat": "7,5×",
       "city": "Seis millones de judíos fueron asesinados: siete veces y media toda la población de Valencia. Compara con tu propia ciudad.",
       "cityCta": "Comparar con tu ciudad",
       "timeStat": "208 días",
       "time": "Para leer en voz alta seis millones de nombres, a tres segundos cada uno, sin parar ni de día ni de noche.",
-      "timeCta": "Un nombre tras otro",
-      "poison": "De Zyklon B por persona en las cámaras de gas de Auschwitz, aproximadamente el peso de un terrón de azúcar.",
-      "poisonCta": "El veneno"
+      "timeCta": "Un nombre tras otro"
     },
     "layers": {
       "title": "Qué muestran las capas",
@@ -72,7 +70,7 @@
       "purpose": "Una cifra como 1,69 km², o 236 campos de fútbol, es fácil de leer pero difícil de imaginar. Ver el contorno de un campo sobre calles conocidas puede ayudar a comprender su tamaño y la magnitud de los crímenes cometidos en él. El proyecto está pensado para la educación y el recuerdo, por ejemplo en las aulas y como preparación para la visita a un memorial.",
       "scope": "La escala no puede describir la pérdida humana. Este mapa es una comparación espacial con fines educativos y no puede representar las vidas, el sufrimiento y las historias de las personas perseguidas y asesinadas por la Alemania nazi. Para conocer la historia de cada lugar, consulta los memoriales y museos enlazados en cada campo.",
       "dataTitle": "Datos y método",
-      "data": "Geometría © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">colaboradores de OpenStreetMap</a>, ODbL. Cada forma se guarda en metros desde el centro del campo y se vuelve a proyectar alrededor del lugar donde la coloques, la misma idea que <a href=\"https://thetruesize.com\" target=\"_blank\" rel=\"noopener\">thetruesize.com</a> aplica a los países. Las cifras de víctimas proceden del memorial o museo responsable de cada lugar. El código es abierto y está en <a href=\"https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
+      "data": "Geometría © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">colaboradores de OpenStreetMap</a>, ODbL. Cada forma se guarda en metros desde el centro del campo y se vuelve a proyectar alrededor del lugar donde la coloques, la misma idea que <a href=\"https://thetruesize.com\" target=\"_blank\" rel=\"noopener\">thetruesize.com</a> aplica a los países. Las cifras de víctimas proceden de los memoriales y del Museo Memorial del Holocausto de los Estados Unidos, enumerados en cada campo. El código es abierto y está en <a href=\"https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
       "creditsTitle": "Créditos",
       "credits": "Desarrollado por el <a href=\"https://valencia-hub-global-shapers.github.io/?lang=es\" target=\"_blank\" rel=\"noopener\">Hub Valencia</a> en colaboración con el Hub Cracovia, ambos parte de la <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a> del Foro Económico Mundial."
     }
@@ -134,7 +132,7 @@
       "area": "<strong>Superficie y perímetro:</strong> medidos sobre el contorno dibujado para este campo. Cuando el límite histórico no está cartografiado, el contorno es el recinto actual del memorial, que puede ser menor o mayor de lo que fue el campo. El resumen de cada campo indica cuál estás viendo.",
       "pitches": "<strong>Campos de fútbol:</strong> un campo estándar mide 105 m × 68 m (7140 m²).",
       "walk": "<strong>Tiempo a pie:</strong> el perímetro a 5 km/h.",
-      "victims": "<strong>Cifras de víctimas:</strong> tomadas del memorial o museo responsable de cada lugar, o de las estimaciones académicas que estos citan. Los perpetradores destruyeron muchos registros, por lo que la mayoría de las cifras son estimaciones.",
+      "victims": "<strong>Cifras de víctimas:</strong> tomadas de los memoriales y del Museo Memorial del Holocausto de los Estados Unidos, según se indica en cada campo. Los perpetradores destruyeron muchos registros, por lo que la mayoría de las cifras son estimaciones.",
       "credits": "Geometría © colaboradores de OpenStreetMap, ODbL. Mapa base: OpenStreetMap. Geocodificación: Nominatim.",
       "developed": "Desarrollado por el <a href=\"https://valencia-hub-global-shapers.github.io/?lang=es\" target=\"_blank\" rel=\"noopener\">Hub Valencia</a> y el Hub Cracovia, <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a>."
     },
@@ -166,15 +164,14 @@
     "title": "En cifras | Size of Pain",
     "kicker": "Size of Pain · En cifras",
     "heading": "La escala, en términos que puedes imaginar",
-    "lede": "Las cifras en millones son difíciles de abarcar. Cada una de estas comparaciones pone un número documentado junto a algo conocido: tu propia ciudad, un período de tiempo, un camión, un horario de trenes.",
+    "lede": "Las cifras en millones son difíciles de abarcar. Cada una de estas comparaciones pone un número documentado junto a algo conocido: tu propia ciudad, un período de tiempo, un horario de trenes.",
     "notice": "Cada número representa a personas concretas, cada una con un nombre, una familia y una vida. Las comparaciones son una ayuda para comprender, nunca una medida de la pérdida. Las fuentes figuran al pie de cada sección.",
     "index": {
       "label": "Comparaciones de esta página",
       "city": "<span>01</span> Tu ciudad",
       "time": "<span>02</span> Un nombre tras otro",
-      "poison": "<span>03</span> El veneno",
-      "trains": "<span>04</span> Los trenes",
-      "camps": "<span>05</span> Tamaño y número de víctimas"
+      "trains": "<span>03</span> Los trenes",
+      "camps": "<span>04</span> Tamaño y número de víctimas"
     },
     "city": {
       "title": "Si fuera tu ciudad",
@@ -188,8 +185,8 @@
       "examples": "Ciudades de ejemplo",
       "source": "Fuente: <span id=\"citySource\"></span>. Las poblaciones de las ciudades son aproximadas; las que se buscan proceden de OpenStreetMap y pueden estar desactualizadas. Puedes corregir el número a mano.",
       "byCamp": "Por campo",
-      "murderedAt": "Víctimas en {camp}",
-      "murderedAuschwitz": "Personas asesinadas en Auschwitz",
+      "murderedAt": "Personas asesinadas en {camp}",
+      "deathsAt": "Muertes en {camp}",
       "people": "{n} personas",
       "peopleMillions": "{n} de personas",
       "same": "{people}. Tantas como toda la población {ofCity}.",
@@ -220,17 +217,6 @@
       "silenceText": "para guardar un minuto de silencio por cada víctima, una tras otra.",
       "silenceStrip": "{years}, representados en barras de un año cada una"
     },
-    "poison": {
-      "title": "El veneno",
-      "intro": "El Zyklon B era un pesticida comercial: cianuro de hidrógeno absorbido en gránulos y vendido en latas herméticas. En Auschwitz se usó también para asesinar a personas en las cámaras de gas.",
-      "perPerson": "de Zyklon B por cada persona. Según el comandante del campo, se usaban unos {kg} kg, {kg} latas de un kilo, para matar a {people} personas en una cámara de gas. Es aproximadamente el peso de un terrón de azúcar por persona.",
-      "dots": "{kg} latas de Zyklon B junto a {people} puntos, uno por cada persona",
-      "legend": "Seis latas y {people} puntos: uno por cada persona.",
-      "delivered": "de Zyklon B se suministraron a Auschwitz entre 1942 y 1944. Por peso, todo cabría en un solo camión articulado.",
-      "lorry": "Un camión cargado al {percent} % de su capacidad, de unas {tonnes} toneladas",
-      "capacity": "Capacidad: unas {tonnes} t",
-      "deliveredNote": "Una parte se utilizó para desinsectar ropa y barracones contra los piojos que transmitían el tifus; el resto se usó en las cámaras de gas. Los pesos corresponden al contenido de cianuro."
-    },
     "trains": {
       "title": "Los trenes",
       "intro": "En la primavera de 1944, con la guerra ya perdida, la deportación de los judíos de Hungría se llevó a cabo más deprisa que ninguna otra.",
@@ -244,9 +230,9 @@
     },
     "camps": {
       "title": "Tamaño y número de víctimas",
-      "intro": "Los campos más grandes no fueron los más mortíferos. Los campos construidos solo para matar eran pequeños, porque en ellos no se mantenía con vida a casi nadie.",
-      "note": "Barras: víctimas, con la cifra más baja cuando el memorial da un intervalo. Superficie: el contorno dibujado en el mapa, que en algunos campos es el recinto actual del memorial y no el campo histórico. Auschwitz aparece una sola vez, con la superficie de Birkenau; no se incluyen los campos sin una cifra única documentada.",
-      "source": "Fuentes: el memorial o museo de cada campo, enumerados en las <a href=\"index.html#camps\">páginas de los campos</a>.",
+      "intro": "El tamaño de un campo dice poco sobre cuántas personas fueron asesinadas en él. Los campos construidos solo para matar eran pequeños, porque no se mantenía con vida a casi nadie.",
+      "note": "Barras: víctimas, con la cifra más baja cuando las fuentes dan un intervalo. Superficie: el contorno dibujado en el mapa, que en algunos campos es el recinto actual del memorial y no el campo histórico. Auschwitz aparece una sola vez, con la superficie de Birkenau; no se incluyen los campos sin una cifra única documentada.",
+      "source": "Fuentes: los memoriales y el Museo Memorial del Holocausto de los Estados Unidos, enumerados para cada campo en las <a href=\"index.html#camps\">páginas de los campos</a>.",
       "camp": "Campo",
       "victims": "Víctimas",
       "area": "Superficie",
@@ -269,8 +255,8 @@
       "caption": "Unos seis millones de hombres, mujeres y niños judíos fueron asesinados."
     },
     "children": {
-      "label": "Niños y niñas asesinados",
-      "caption": "Hasta 1,5 millones de niños y niñas fueron asesinados, más de un millón de ellos judíos."
+      "label": "Niños y niñas judíos asesinados",
+      "caption": "Alrededor de 1,5 millones de niños y niñas judíos fueron asesinados, junto con decenas de miles de niños y niñas romaníes y muchos otros."
     },
     "hungary": {
       "label": "Judíos deportados de Hungría en ocho semanas, 1944",
@@ -311,7 +297,7 @@
     },
     "crematoria": {
       "label": "Cámaras de gas y crematorios",
-      "general": "Lugares de asesinato masivo y de destrucción de los cuerpos. La mayoría fueron volados o desmantelados por las SS para ocultar los crímenes, por lo que lo que se ve son sobre todo ruinas o contornos reconstruidos."
+      "general": "Lugares de asesinato masivo y de destrucción de los cuerpos. No todos los campos tenían una cámara de gas. En los centros de exterminio, las SS destruyeron la mayoría de estos edificios para ocultar los crímenes, por lo que allí se ven ruinas o contornos señalados. En varios campos de concentración se conservan."
     },
     "railway": {
       "label": "Vía férrea y zona de llegada",

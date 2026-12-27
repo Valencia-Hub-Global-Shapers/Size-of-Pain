@@ -115,6 +115,8 @@ def camp_texts(camp, fields):
     for kind, note in camp.get('layers', {}).items():
         text = note['text'] if isinstance(note, dict) else note
         texts[f'layers.{kind}'] = text
+    for kind, label in camp.get('layer_labels', {}).items():
+        texts[f'layer_labels.{kind}'] = label
     return texts
 
 
@@ -152,18 +154,19 @@ class PageTexts(HTMLParser):
         self._open = []
 
     def handle_starttag(self, tag, attrs):
+        self.handle_startendtag(tag, attrs)
+        if tag not in VOID_TAGS:
+            values = dict(attrs)
+            key = values.get('data-i18n') or values.get('data-i18n-html')
+            self._open.append((tag, key, []))
+
+    def handle_startendtag(self, tag, attrs):
         self._append(self.get_starttag_text())
         values = dict(attrs)
         for pair in (values.get('data-i18n-attr') or '').split(','):
             if pair:
                 name, key = pair.split(':')
                 self.texts.append((key, values[name]))
-        if tag not in VOID_TAGS:
-            key = values.get('data-i18n') or values.get('data-i18n-html')
-            self._open.append((tag, key, []))
-
-    def handle_startendtag(self, tag, attrs):
-        self._append(self.get_starttag_text())
 
     def handle_endtag(self, tag):
         name, key, parts = self._open.pop()

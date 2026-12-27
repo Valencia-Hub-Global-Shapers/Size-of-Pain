@@ -1,10 +1,10 @@
 // numbers.js - fills the "In numbers" page: the city comparison, the
-// time, poison and train sections, and the camp size / death toll chart.
+// time and train sections, and the camp size / death toll chart.
 
 import { loadCamp, loadManifest } from './camps.js';
 import { nominatimHeaders, shortName } from './geocode.js';
 import {
-  GENERAL_FIGURES, HUNGARY, PRESET_CITIES, SOURCES, TIME, ZYKLON,
+  GENERAL_FIGURES, HUNGARY, PRESET_CITIES, SOURCES, TIME,
 } from './figures.js';
 import {
   formatNumber, homeCity, initI18n, ofPlace, onLanguageChange, pageUrl, t, translateCamp,
@@ -15,7 +15,6 @@ const fmt = (n) => formatNumber(Math.round(n));
 const fixed = (n, digits) => formatNumber(n, {
   minimumFractionDigits: digits, maximumFractionDigits: digits,
 });
-const SVG_NS = 'http://www.w3.org/2000/svg';
 const MAX_TILES = 300;
 
 function el(tag, attrs = {}, text = '') {
@@ -52,20 +51,23 @@ function buildFigures(manifest) {
   }));
   const camps = manifest.camps
     .filter((c) => c.victims_count && c.id !== 'auschwitz-i')
-    .map((c) => campFigure(translateCamp(c)));
+    .map(campFigure);
   return { general, camps };
 }
 
-function campFigure(c) {
+function campFigure(original) {
+  const c = translateCamp(original);
+  // Concentration camp totals also count deaths from hunger, disease and
+  // exhaustion, so only camps used for extermination say "Murdered". The
+  // test reads the original English type.
+  const murdered = /extermination/i.test(original.type);
   const victimSource = (c.sources || []).find((s) => /victim|number/i.test(s.label))
     || (c.sources || [])[0];
-  const isAuschwitz = c.id === 'birkenau';
+  const name = c.id === 'birkenau' ? 'Auschwitz' : (c.short || c.name);
   return {
     id: c.id,
     value: c.victims_count,
-    label: isAuschwitz
-      ? t('numbers.city.murderedAuschwitz')
-      : t('numbers.city.murderedAt', { camp: c.short || c.name }),
+    label: t(murdered ? 'numbers.city.murderedAt' : 'numbers.city.deathsAt', { camp: name }),
     caption: c.victims,
     source: victimSource,
     campId: c.id,
@@ -363,53 +365,7 @@ function renderTime() {
 }
 
 // ---------------------------------------------------------------------------
-// 03 Poison
-// ---------------------------------------------------------------------------
-
-function renderPoison() {
-  const grams = (ZYKLON.kgPerGassing * 1000) / ZYKLON.peoplePerGassing;
-  const params = { kg: ZYKLON.kgPerGassing, people: fmt(ZYKLON.peoplePerGassing) };
-  $('perPerson').textContent = `${formatNumber(grams)} g`;
-  $('perPersonText').textContent = t('numbers.poison.perPerson', params);
-  $('tins').replaceChildren(
-    ...Array.from({ length: ZYKLON.kgPerGassing }, () => el('span', { class: 'tin' }))
-  );
-  $('people').replaceChildren(
-    ...Array.from({ length: ZYKLON.peoplePerGassing }, () => el('span', { class: 'dot' }))
-  );
-  $('people').setAttribute('aria-label', t('numbers.poison.dots', params));
-  $('poisonLegend').textContent = t('numbers.poison.legend', params);
-
-  const share = ZYKLON.deliveredTonnes / ZYKLON.lorryPayloadTonnes;
-  $('delivered').textContent = `${formatNumber(ZYKLON.deliveredTonnes)} t`;
-  $('deliveredText').textContent = t('numbers.poison.delivered');
-  drawLorry($('lorry'), share);
-  $('lorry').setAttribute('aria-label', t('numbers.poison.lorry', {
-    percent: Math.round(share * 100),
-    tonnes: ZYKLON.lorryPayloadTonnes,
-  }));
-  $('deliveredNote').textContent = t('numbers.poison.deliveredNote');
-  setSources($('poisonSources'), [SOURCES.auschwitzZyklon, SOURCES.hoess, SOURCES.hayes, SOURCES.lorry]);
-}
-
-function drawLorry(svg, share) {
-  const loadW = 210 * Math.min(share, 1);
-  svg.innerHTML = `
-    <rect class="lorry-body" x="8" y="14" width="214" height="62" rx="4"/>
-    <rect class="lorry-load" x="10" y="16" width="${loadW.toFixed(1)}" height="58" rx="2"/>
-    <path class="lorry-cab" d="M230 34h44l26 22v20h-70z"/>
-    <path class="lorry-window" d="M276 40l18 16h-18z"/>
-    <circle class="lorry-wheel" cx="44" cy="84" r="11"/>
-    <circle class="lorry-wheel" cx="72" cy="84" r="11"/>
-    <circle class="lorry-wheel" cx="186" cy="84" r="11"/>
-    <circle class="lorry-wheel" cx="272" cy="84" r="11"/>
-    <text class="lorry-label" x="${(10 + loadW / 2).toFixed(1)}" y="50" text-anchor="middle">${formatNumber(ZYKLON.deliveredTonnes)} t</text>
-    <text class="lorry-cap" x="8" y="108">${t('numbers.poison.capacity', { tonnes: ZYKLON.lorryPayloadTonnes })}</text>`;
-  svg.setAttribute('xmlns', SVG_NS);
-}
-
-// ---------------------------------------------------------------------------
-// 04 Trains
+// 03 Trains
 // ---------------------------------------------------------------------------
 
 function renderTrains() {
@@ -429,7 +385,7 @@ function renderTrains() {
 }
 
 // ---------------------------------------------------------------------------
-// 05 Camps: size and death toll
+// 04 Camps: size and death toll
 // ---------------------------------------------------------------------------
 
 /** Camps built only for killing; read from the original English type. */
@@ -500,7 +456,6 @@ function renderCampChart(rows) {
 
 function renderFixedSections() {
   renderTime();
-  renderPoison();
   renderTrains();
 }
 

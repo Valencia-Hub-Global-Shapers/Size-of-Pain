@@ -5,13 +5,13 @@
     "summary": "Zbudowany przez nazistowskie Niemcy w okupowanej Polsce, Birkenau stał się największym z obozów Auschwitz i głównym miejscem mordowania Żydów z całej Europy. Większość deportowanych kierowano prosto z pociągów do komór gazowych; innych zmuszano do niewolniczej pracy w warunkach obliczonych na śmierć.",
     "victims": "W Auschwitz zamordowano co najmniej 1,1 miliona ludzi, w tym około 1 miliona Żydów, większość z nich tutaj, w Birkenau. Zabijano także Polaków, Romów i Sinti, jeńców sowieckich oraz ludzi innych narodowości.",
     "victims_short": "Co najmniej 1,1 miliona zamordowanych w Auschwitz",
-    "boundary_note": "Obrys: ogrodzony teren odcinków BI i BII. Nieukończony odcinek BIII („Meksyk”) jeszcze powiększyłby obóz.",
+    "boundary_note": "Obrys: obecny teren miejsca pamięci w Birkenau. Obejmuje odcinki BI i BII, krematoria oraz teren poza ogrodzonymi odcinkami. Nieukończony odcinek BIII („Meksyk”) leżał na północ od BII.",
     "layers": {
-      "boundary": "Granica odcinków BI i BII, zabudowanej głównej części Birkenau, otoczonej drutem kolczastym pod napięciem. SS planowało jeszcze większy obóz: trzeci odcinek, BIII, był w budowie w chwili ewakuacji obozu i nie został tu narysowany.",
-      "sector": "Birkenau było podzielone na ogrodzone podobozy wewnętrzne. W BIa i BIb początkowo przetrzymywano mężczyzn, później był to obóz kobiecy. Na odcinku BII: BIIa był obozem kwarantanny, BIIb „obozem rodzinnym” dla Żydów z Theresienstadt, BIIc obozem dla Żydówek z Węgier, BIId obozem męskim, BIIe obozem dla rodzin Romów i Sinti, a BIIf szpitalem dla więźniów.",
+      "boundary": "Obecny teren miejsca pamięci, obejmujący odcinki BI i BII, krematoria oraz teren poza ogrodzonymi odcinkami. Odcinki więźniarskie otaczał drut kolczasty pod napięciem. SS planowało jeszcze większy obóz: trzeciego odcinka, BIII, na północ od BII, nigdy nie ukończono.",
+      "sector": "Birkenau było podzielone na ogrodzone podobozy wewnętrzne. BIb był obozem męskim od marca 1942 roku. BIa był obozem kobiecym od sierpnia 1942 roku, a w lipcu 1943 roku obóz kobiecy objął także BIb. Na odcinku BII: BIIa był obozem kwarantanny, BIIb „obozem rodzinnym” dla Żydów z Theresienstadt, BIIc obozem dla Żydówek z Węgier, BIId obozem męskim, BIIe obozem dla rodzin Romów i Sinti, a BIIf szpitalem dla więźniów.",
       "barracks": "Większość więźniów mieszkała w drewnianych barakach opartych na typowym projekcie stajni wojskowej, w których stłaczano po kilkaset osób, albo w murowanych blokach na odcinku BI z trzypoziomowymi pryczami. Wiele drewnianych baraków rozebrano po wojnie; często pozostały tylko kominy i fundamenty.",
       "watchtower": "Drewniane wieże strażnicze stały wzdłuż granicy obozu i ogrodzeń wewnętrznych. Strażnicy widzieli każdego, kto zbliżał się do drutów, i mogli do niego strzelać.",
-      "crematoria": "Cztery duże budynki z komorami gazowymi i krematoriami (od II do V) działały od 1943 roku. Wcześniej jako komór gazowych używano dwóch przebudowanych domów wiejskich. Pod koniec 1944 roku i w styczniu 1945 roku SS wysadziło krematoria, aby zniszczyć dowody; ruiny zachowano w takim stanie, w jakim je pozostawiono.",
+      "crematoria": "Cztery duże budynki z komorami gazowymi i krematoriami (od II do V) działały od 1943 roku. Wcześniej jako komór gazowych używano dwóch przebudowanych domów wiejskich. Więźniowie Sonderkommando, zmuszani do pracy w tym miejscu, podpalili krematorium IV podczas buntu 7 października 1944 roku; później je rozebrano. Pozostałe trzy SS wysadziło w styczniu 1945 roku, aby zniszczyć dowody. Ich ruiny się zachowały.",
       "railway": "Wiosną 1944 roku linię kolejową przedłużono przez bramę główną do rampy wewnątrz obozu, między odcinkami BI i BII, w pobliżu krematoriów II i III. Dotarły tu setki tysięcy Żydów deportowanych w tym roku z Węgier. Lekarze SS wybierali nielicznych, których uznali za zdolnych do pracy. Pozostałych kierowano prosto do komór gazowych.",
       "other": "Budynki służące funkcjonowaniu obozu: „Sauna”, w której nowo przybyłych golono, dezynfekowano i rejestrowano, magazyny „Kanada”, w których sortowano zrabowane mienie, kuchnie, latryny, umywalnie i budynki straży.",
       "memorial": "Międzynarodowy Pomnik Ofiar Obozu, odsłonięty w 1967 roku, stoi na końcu rampy kolejowej, między ruinami krematoriów II i III."
@@ -39,7 +39,7 @@
     "summary": "Na Majdanku, zbudowanym na obrzeżach Lublina, więziono ludzi z około 30 krajów; obóz służył także do mordowania Żydów w ramach „Aktion Reinhardt”. 3 listopada 1943 roku, w operacji nazwanej przez SS „Dożynkami” („Erntefest”), jednego dnia rozstrzelano tu około 18 000 Żydów. Armia Czerwona dotarła do obozu w lipcu 1944 roku. Obóz w dużej części się zachował.",
     "victims": "Według Państwowego Muzeum na Majdanku zginęło tu co najmniej 78 000 osób, w tym około 60 000 Żydów.",
     "victims_short": "Zginęło co najmniej 78 000 osób",
-    "boundary_note": "Obrys: obecny teren miejsca pamięci, obejmujący większość historycznego obozu.",
+    "boundary_note": "Obrys: obecny teren miejsca pamięci, obejmujący tylko część historycznego obozu.",
     "layers": {
       "boundary": "Teren miejsca pamięci, obejmujący pola więźniarskie, część SS i miejsce masowych egzekucji.",
       "fence": "Obóz był podzielony na pięć „pól” więźniarskich, z których każde otaczał drut kolczasty; oddzielały je pasy patrolowane przez strażników. Część ogrodzeń zrekonstruowano.",
@@ -54,8 +54,8 @@
     "place": "w pobliżu Małkini, Polska",
     "type": "Obóz zagłady",
     "summary": "Treblinkę II zbudowano w jednym celu: aby w ramach „Aktion Reinhardt” mordować Żydów, przede wszystkim z getta warszawskiego. Prawie wszystkich, którzy tu przybyli, zabijano w ciągu kilku godzin. 2 sierpnia 1943 roku więźniowie wzniecili bunt. Następnie SS rozebrało obóz, zaorało teren i zbudowało na nim gospodarstwo, aby ukryć to, co się wydarzyło.",
-    "victims": "W Treblince zamordowano od około 870 000 do 925 000 Żydów, a także nieznaną liczbę Romów i Sinti.",
-    "victims_short": "Zamordowano od około 870 000 do 925 000 osób",
+    "victims": "W Treblince zamordowano od około 800 000 (liczba podawana przez Muzeum Treblinka) do 925 000 (szacunek Muzeum Pamięci Holokaustu Stanów Zjednoczonych) Żydów, a także nieznaną liczbę Romów i Sinti.",
+    "victims_short": "Zamordowano od około 800 000 do 925 000 osób",
     "boundary_note": "Obrys: miejsce pamięci na terenie dawnego obozu zagłady. Z pierwotnego obozu nie zachowało się prawie nic; upamiętnienie symbolicznie oznacza jego układ.",
     "layers": {
       "boundary": "Teren obozu zagłady wyznaczony przez miejsce pamięci. Sam obóz był mały: SS potrzebowało niewiele miejsca, ponieważ nie utrzymywano ludzi przy życiu.",
@@ -124,6 +124,9 @@
       "railway": "Kolej wąskotorowa używana do przewozu kamienia i materiałów.",
       "memorial": "Mauzoleum więźniów i inne upamiętnienia.",
       "other": "Ruiny magazynów, łaźni, warsztatów firmy Siemens i innych budynków obozowych."
+    },
+    "layer_labels": {
+      "crematoria": "Krematorium"
     }
   },
   "dachau": {
@@ -174,6 +177,9 @@
       "railway": "Linia kolejowa zbudowana przez więźniów w 1943 roku, łącząca obóz z Weimarem; pociągi z deportowanymi przyjeżdżały na stację obozową.",
       "memorial": "Upamiętnienia ofiar, w tym pomnik Sinti i Romów oraz pomnik w miejscu Małego Obozu.",
       "other": "Budynek bramy, magazyn, w którym przechowywano rzeczy więźniów, budynek dezynfekcji, kantyna i ruiny obiektów SS."
+    },
+    "layer_labels": {
+      "crematoria": "Krematorium"
     }
   },
   "ravensbrueck": {
@@ -236,14 +242,17 @@
       "railway": "Bocznice i połączenie z portem na kanale, używane do przewozu cegieł i materiałów.",
       "memorial": "Dom Pamięci z nazwiskami zmarłych i inne upamiętnienia.",
       "other": "Cegielnia, hale fabryki broni Walther, garaże SS i inne budynki."
+    },
+    "layer_labels": {
+      "crematoria": "Krematorium"
     }
   },
   "natzweiler": {
     "place": "Natzwiller, Francja",
     "type": "Obóz koncentracyjny",
     "summary": "Natzweiler-Struthof, w Wogezach w zaanektowanej Alzacji, był jedynym obozem koncentracyjnym na obecnym terytorium Francji. Wielu więźniów było członkami ruchu oporu z całej Europy, przetrzymywanymi na podstawie dekretu „Noc i mgła”. W 1943 roku w komorze gazowej obozu zamordowano 86 żydowskich mężczyzn i kobiet na potrzeby kolekcji szkieletów uniwersytetu w Strasburgu.",
-    "victims": "Do Natzweiler i jego podobozów deportowano około 52 000 osób; około 20 000 z nich zmarło.",
-    "victims_short": "Zmarło około 20 000 więźniów",
+    "victims": "W Natzweiler i jego podobozach więziono ponad 50 000 osób. Zmarło od około 17 000 (według miejsca pamięci) do 20 000 (według Muzeum Pamięci Holokaustu Stanów Zjednoczonych) z nich.",
+    "victims_short": "Zmarło od około 17 000 do 20 000 więźniów",
     "boundary_note": "Obrys: obecne miejsce pamięci na terenie obozu głównego. Nie obejmuje podobozów po obu stronach Renu.",
     "layers": {
       "boundary": "Miejsce pamięci na zboczu góry.",
@@ -269,14 +278,17 @@
       "railway": "Bocznice prowadzące do wejść do tuneli, używane do przewozu części rakiet i materiałów.",
       "memorial": "Plac pamięci z rzeźbą.",
       "other": "Inne budynki, w tym remiza strażacka, więzienie obozowe i stacja obozowa."
+    },
+    "layer_labels": {
+      "crematoria": "Krematorium"
     }
   },
   "westerbork": {
     "place": "Hooghalen, Holandia",
     "type": "Obóz przejściowy",
     "summary": "Westerbork był obozem dla żydowskich uchodźców z Niemiec, zanim władze okupacyjne przekształciły go w główny obóz przejściowy w Holandii. Co tydzień, zwykle we wtorek, odjeżdżał stąd pociąg do Auschwitz, Sobiboru, Theresienstadt lub Bergen-Belsen. We wrześniu 1944 roku deportowano stąd Anne Frank i jej rodzinę.",
-    "victims": "Z Westerbork deportowano prawie 107 000 Żydów i około 250 Sinti i Romów. Przeżyło tylko około 5000 z nich.",
-    "victims_short": "Deportowano prawie 107 000 osób",
+    "victims": "Z Westerbork deportowano ponad 100 000 Żydów oraz 245 Sinti i Romów. Przeżyło tylko około 5000 deportowanych.",
+    "victims_short": "Deportowano ponad 100 000 osób",
     "boundary_note": "Obrys: teren dawnego obozu według dzisiejszej mapy.",
     "layers": {
       "boundary": "Teren dawnego obozu.",

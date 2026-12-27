@@ -5,13 +5,13 @@
     "summary": "Construït per l'Alemanya nazi en la Polònia ocupada, Birkenau va arribar a ser el més gran dels camps d'Auschwitz i el principal lloc de l'assassinat dels jueus d'Europa. La majoria dels deportats van ser enviats directament dels trens a les cambres de gas; altres van ser sotmesos a treball esclau en condicions pensades per a matar.",
     "victims": "Almenys 1,1 milions de persones van ser assassinades a Auschwitz, prop d'1 milió d'elles jueves, la majoria ací, a Birkenau. També van ser assassinats polonesos, romanís i sinti, presoners de guerra soviètics i persones d'altres nacionalitats.",
     "victims_short": "Almenys 1,1 milions de persones assassinades a Auschwitz",
-    "boundary_note": "Contorn: el perímetre tancat dels sectors BI i BII. El sector inacabat BIII («Mèxic»), a l'oest, faria el camp encara més gran.",
+    "boundary_note": "Contorn: el recinte actual del memorial a Birkenau. Inclou els sectors BI i BII, els crematoris i terrenys situats més enllà dels sectors tancats. El sector inacabat BIII («Mèxic») estava al nord de BII.",
     "layers": {
-      "boundary": "El perímetre dels sectors BI i BII, el nucli construït de Birkenau, tancat amb filferro de pues electrificat. Les SS planejaven un camp encara més gran: el tercer sector, BIII, estava en construcció quan es va evacuar el camp i no es dibuixa ací.",
-      "sector": "Birkenau estava dividit en subcamps tancats. BIa i BIb van albergar al principi homes i després van passar a ser el camp de dones. En BII: BIIa era el camp de quarantena, BIIb el «camp de famílies» per a jueus de Theresienstadt, BIIc un camp per a jueves hongareses, BIId el camp d'homes, BIIe el camp per a famílies romanís i sinti, i BIIf l'hospital de presoners.",
+      "boundary": "El recinte actual del memorial, que inclou els sectors BI i BII, els crematoris i terrenys situats més enllà dels sectors tancats. Els sectors dels presoners estaven envoltats de filferro de pues electrificat. Les SS planejaven un camp encara més gran: el tercer sector, BIII, al nord de BII, no es va acabar mai.",
+      "sector": "Birkenau estava dividit en subcamps tancats. BIb va ser el camp d'homes des de març de 1942. BIa va ser el camp de dones des d'agost de 1942, i al juliol de 1943 va passar a ocupar també BIb. En BII: BIIa era el camp de quarantena, BIIb el «camp de famílies» per a jueus de Theresienstadt, BIIc un camp per a jueves hongareses, BIId el camp d'homes, BIIe el camp per a famílies romanís i sinti, i BIIf l'hospital de presoners.",
       "barracks": "La majoria dels presoners vivia en barracots de fusta basats en un model estàndard d'estable militar, amb diversos centenars de persones amuntegades en cada un, o en blocs de rajola del sector BI amb lliteres de tres nivells. Molts barracots de fusta es van desmuntar després de la guerra; sovint només queden les xemeneies i els fonaments.",
       "watchtower": "Torres de vigilància de fusta vorejaven el perímetre i les tanques interiors. Els guardes podien veure i disparar a qualsevol persona que s'acostara al filferro.",
-      "crematoria": "Quatre grans edificis amb cambres de gas i crematori (del II al V) van funcionar des de 1943. Abans es van usar com a cambres de gas dues cases de camp adaptades. A finals de 1944 i al gener de 1945 les SS van volar els crematoris per a destruir les proves; les ruïnes es conserven tal com van quedar.",
+      "crematoria": "Quatre grans edificis amb cambres de gas i crematori (del II al V) van funcionar des de 1943. Abans es van usar com a cambres de gas dues cases de camp adaptades. Els presoners del Sonderkommando, obligats a treballar-hi, van incendiar el crematori IV durant la seua revolta del 7 d'octubre de 1944, i després va ser desmantellat. Les SS van volar els altres tres al gener de 1945 per a destruir les proves. Les ruïnes es conserven.",
       "railway": "En la primavera de 1944 la via fèrria es va prolongar a través de la porta principal fins a una rampa dins del camp, entre els sectors BI i BII i prop dels crematoris II i III. Ací van arribar centenars de milers de jueus hongaresos deportats aquell any, i metges de les SS seleccionaven els pocs que consideraven aptes per al treball. La resta eren enviats directament a les cambres de gas.",
       "other": "Edificis que mantenien el camp en funcionament: la «Sauna», on es rapava, desinfectava i registrava els acabats d'arribar; els magatzems «Kanada», on es classificaven les pertinences robades; cuines, latrines, lavabos i edificis de la guàrdia.",
       "memorial": "El Monument Internacional a les Víctimes del camp, inaugurat en 1967, es troba al final de la rampa ferroviària, entre les ruïnes dels crematoris II i III."
@@ -39,7 +39,7 @@
     "summary": "Construït als afores de Lublin, Majdanek va tancar presoners d'uns 30 països i es va usar també per a assassinar jueus durant l'«Aktion Reinhardt». El 3 de novembre de 1943, en l'operació que les SS van anomenar «Festa de la Collita», uns 18.000 jueus van ser afusellats ací en un sol dia. L'Exèrcit Roig va arribar al camp al juliol de 1944, i aquest es conserva en gran part.",
     "victims": "Almenys 78.000 persones van ser assassinades a Majdanek, unes 60.000 d'elles jueves, segons el Museu Estatal de Majdanek.",
     "victims_short": "Almenys 78.000 persones assassinades",
-    "boundary_note": "Contorn: el recinte actual del memorial, que comprén la major part del camp històric.",
+    "boundary_note": "Contorn: el recinte actual del memorial, que comprén només una part del camp històric.",
     "layers": {
       "boundary": "El recinte del memorial, que inclou els camps de presoners, la zona de les SS i el lloc dels afusellaments massius.",
       "fence": "El camp estava dividit en cinc «camps» de presoners, cada un tancat amb filferro de pues i separat per corredors de guàrdia. Parts de les tanques s'han reconstruït.",
@@ -54,8 +54,8 @@
     "place": "prop de Małkinia, Polònia",
     "type": "Camp d'extermini",
     "summary": "Treblinka II es va construir amb un sol propòsit: assassinar jueus, sobretot del gueto de Varsòvia, com a part de l'«Aktion Reinhardt». Quasi totes les persones que hi arribaven eren assassinades en poques hores. Els presoners es van sublevar el 2 d'agost de 1943. Després, les SS van desmantellar el camp, van llaurar el terreny i hi van construir una granja per a amagar el que havia passat.",
-    "victims": "Entre uns 870.000 i 925.000 jueus van ser assassinats a Treblinka, així com un nombre desconegut de romanís i sinti.",
-    "victims_short": "Entre unes 870.000 i 925.000 persones assassinades",
+    "victims": "Entre uns 800.000 (la xifra que utilitza el Museu de Treblinka) i 925.000 (l'estimació del Museu Memorial de l'Holocaust dels Estats Units) jueus van ser assassinats a Treblinka, així com un nombre desconegut de romanís i sinti.",
+    "victims_short": "Entre unes 800.000 i 925.000 persones assassinades",
     "boundary_note": "Contorn: el memorial situat sobre l'antic camp d'extermini. Quasi res del camp original es conserva; el memorial n'assenyala el traçat de manera simbòlica.",
     "layers": {
       "boundary": "La superfície del camp d'extermini segons l'assenyala el memorial. El camp era menut: les SS necessitaven poc d'espai perquè no es mantenia les persones amb vida.",
@@ -124,6 +124,9 @@
       "railway": "Una línia de via estreta usada per a transportar pedra i materials.",
       "memorial": "El mausoleu dels presoners i altres monuments.",
       "other": "Ruïnes de magatzems, els banys, tallers de l'empresa Siemens i altres edificis del camp."
+    },
+    "layer_labels": {
+      "crematoria": "Crematori"
     }
   },
   "dachau": {
@@ -174,6 +177,9 @@
       "railway": "La via fèrria construïda per presoners en 1943 per a unir el camp amb Weimar; els trens de deportació arribaven a l'estació del camp.",
       "memorial": "Memorials a les víctimes, entre ells el dedicat als sinti i romanís i el situat en el lloc del Camp Menut.",
       "other": "L'edifici de la porta, el depòsit on es guardaven les pertinences dels presoners, l'edifici de desinfecció, la cantina i ruïnes d'instal·lacions de les SS."
+    },
+    "layer_labels": {
+      "crematoria": "Crematori"
     }
   },
   "ravensbrueck": {
@@ -236,14 +242,17 @@
       "railway": "Apartadors i la connexió amb el port del canal, usats per a moure rajoles i materials.",
       "memorial": "La Casa del Record, amb els noms dels morts, i altres memorials.",
       "other": "La fàbrica de rajoles, les naus de la fàbrica d'armes Walther, els garatges de les SS i altres edificis."
+    },
+    "layer_labels": {
+      "crematoria": "Crematori"
     }
   },
   "natzweiler": {
     "place": "Natzwiller, França",
     "type": "Camp de concentració",
     "summary": "Natzweiler-Struthof, en els Vosges de l'Alsàcia annexionada, va ser l'únic camp de concentració en l'actual territori francés. Molts dels seus presoners eren membres de la resistència de tot Europa detinguts en virtut del decret «Nit i Boira». En la seua cambra de gas, 86 homes i dones jueus van ser assassinats en 1943 per a una col·lecció d'esquelets de la Universitat d'Estrasburg.",
-    "victims": "Unes 52.000 persones van ser deportades a Natzweiler i els seus subcamps; al voltant de 20.000 van morir.",
-    "victims_short": "Van morir al voltant de 20.000 presoners",
+    "victims": "Més de 50.000 persones van estar preses a Natzweiler i els seus subcamps. En van morir entre unes 17.000 (segons el memorial) i 20.000 (segons el Museu Memorial de l'Holocaust dels Estats Units).",
+    "victims_short": "Van morir entre uns 17.000 i 20.000 presoners",
     "boundary_note": "Contorn: el memorial actual sobre el camp principal. Els subcamps a les dues vores del Rin no hi estan inclosos.",
     "layers": {
       "boundary": "El memorial, en el vessant de la muntanya.",
@@ -269,14 +278,17 @@
       "railway": "Apartadors cap a les entrades dels túnels, usats per a moure peces de coets i material.",
       "memorial": "La plaça commemorativa amb la seua escultura.",
       "other": "Altres edificis, entre ells el parc de bombers, la presó i l'estació del camp."
+    },
+    "layer_labels": {
+      "crematoria": "Crematori"
     }
   },
   "westerbork": {
     "place": "Hooghalen, Països Baixos",
     "type": "Camp de trànsit",
     "summary": "Westerbork havia sigut un camp per a refugiats jueus d'Alemanya abans que les autoritats d'ocupació el convertiren en el principal camp de trànsit dels Països Baixos. Cada setmana, normalment els dimarts, eixia un tren cap a Auschwitz, Sobibór, Theresienstadt o Bergen-Belsen. Anne Frank i la seua família van ser deportats des d'ací al setembre de 1944.",
-    "victims": "Quasi 107.000 jueus i al voltant de 250 sinti i romanís van ser deportats des de Westerbork. Només en van sobreviure uns 5.000.",
-    "victims_short": "Quasi 107.000 persones deportades",
+    "victims": "Més de 100.000 jueus i 245 sinti i romanís van ser deportats des de Westerbork. Només van sobreviure uns 5.000 dels deportats.",
+    "victims_short": "Més de 100.000 persones deportades",
     "boundary_note": "Contorn: el recinte de l'antic camp tal com està cartografiat hui.",
     "layers": {
       "boundary": "El recinte de l'antic camp.",

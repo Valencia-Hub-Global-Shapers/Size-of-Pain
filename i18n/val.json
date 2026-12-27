@@ -53,15 +53,13 @@
     },
     "numbers": {
       "title": "L'escala en xifres",
-      "intro": "Junt amb la petjada dels camps, algunes xifres documentades posades al costat de coses que coneixes: la teua ciutat, un període de temps, un camió.",
+      "intro": "Junt amb la petjada dels camps, algunes xifres documentades posades al costat de coses que coneixes: la teua ciutat i un període de temps.",
       "cityStat": "7,5×",
       "city": "Sis milions de jueus van ser assassinats: set vegades i mitja tota la població de València. Compara amb la teua pròpia ciutat.",
       "cityCta": "Comparar amb la teua ciutat",
       "timeStat": "208 dies",
       "time": "Per a llegir en veu alta sis milions de noms, a tres segons cada un, sense parar ni de dia ni de nit.",
-      "timeCta": "Un nom darrere d'un altre",
-      "poison": "De Zyklon B per persona en les cambres de gas d'Auschwitz, aproximadament el pes d'un terròs de sucre.",
-      "poisonCta": "El verí"
+      "timeCta": "Un nom darrere d'un altre"
     },
     "layers": {
       "title": "Què mostren les capes",
@@ -72,7 +70,7 @@
       "purpose": "Una xifra com 1,69 km², o 236 camps de futbol, és fàcil de llegir però difícil d'imaginar. Veure el contorn d'un camp sobre carrers coneguts pot ajudar a comprendre la seua grandària i la magnitud dels crims que s'hi van cometre. El projecte està pensat per a l'educació i el record, per exemple a les aules i com a preparació per a la visita a un memorial.",
       "scope": "L'escala no pot descriure la pèrdua humana. Aquest mapa és una comparació espacial amb finalitat educativa i no pot representar les vides, el patiment i les històries de les persones perseguides i assassinades per l'Alemanya nazi. Per a conéixer la història de cada lloc, consulta els memorials i museus enllaçats en cada camp.",
       "dataTitle": "Dades i mètode",
-      "data": "Geometria © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">col·laboradors d'OpenStreetMap</a>, ODbL. Cada forma es guarda en metres des del centre del camp i es torna a projectar al voltant del lloc on la col·loques, la mateixa idea que <a href=\"https://thetruesize.com\" target=\"_blank\" rel=\"noopener\">thetruesize.com</a> aplica als països. Les xifres de víctimes procedixen del memorial o museu responsable de cada lloc. El codi és obert i està en <a href=\"https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
+      "data": "Geometria © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">col·laboradors d'OpenStreetMap</a>, ODbL. Cada forma es guarda en metres des del centre del camp i es torna a projectar al voltant del lloc on la col·loques, la mateixa idea que <a href=\"https://thetruesize.com\" target=\"_blank\" rel=\"noopener\">thetruesize.com</a> aplica als països. Les xifres de víctimes procedixen dels memorials i del Museu Memorial de l'Holocaust dels Estats Units, enumerats en cada camp. El codi és obert i està en <a href=\"https://github.com/Valencia-Hub-Global-Shapers/Size-of-Pain\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
       "creditsTitle": "Crèdits",
       "credits": "Desenvolupat pel <a href=\"https://valencia-hub-global-shapers.github.io/?lang=val\" target=\"_blank\" rel=\"noopener\">Hub València</a> en col·laboració amb el Hub Cracòvia, tots dos part de la <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a> del Fòrum Econòmic Mundial."
     }
@@ -134,7 +132,7 @@
       "area": "<strong>Superfície i perímetre:</strong> mesurats sobre el contorn dibuixat per a aquest camp. Quan el límit històric no està cartografiat, el contorn és el recinte actual del memorial, que pot ser més menut o més gran que el camp original. El resum de cada camp indica quin estàs veient.",
       "pitches": "<strong>Camps de futbol:</strong> un camp estàndard fa 105 m × 68 m (7.140 m²).",
       "walk": "<strong>Temps a peu:</strong> el perímetre a 5 km/h.",
-      "victims": "<strong>Xifres de víctimes:</strong> preses del memorial o museu responsable de cada lloc, o de les estimacions acadèmiques que aquests citen. Els perpetradors van destruir molts registres, i per això la majoria de les xifres són estimacions.",
+      "victims": "<strong>Xifres de víctimes:</strong> preses dels memorials i del Museu Memorial de l'Holocaust dels Estats Units, segons s'indica en cada camp. Els perpetradors van destruir molts registres, i per això la majoria de les xifres són estimacions.",
       "credits": "Geometria © col·laboradors d'OpenStreetMap, ODbL. Mapa base: OpenStreetMap. Geocodificació: Nominatim.",
       "developed": "Desenvolupat pel <a href=\"https://valencia-hub-global-shapers.github.io/?lang=val\" target=\"_blank\" rel=\"noopener\">Hub València</a> i el Hub Cracòvia, <a href=\"https://www.globalshapers.org/\" target=\"_blank\" rel=\"noopener\">Global Shapers Community</a>."
     },
@@ -166,15 +164,14 @@
     "title": "En xifres | Size of Pain",
     "kicker": "Size of Pain · En xifres",
     "heading": "L'escala, en termes que pots imaginar",
-    "lede": "Les xifres en milions són difícils d'abastar. Cada una d'aquestes comparacions posa un número documentat al costat d'alguna cosa coneguda: la teua pròpia ciutat, un període de temps, un camió, un horari de trens.",
+    "lede": "Les xifres en milions són difícils d'abastar. Cada una d'aquestes comparacions posa un número documentat al costat d'alguna cosa coneguda: la teua pròpia ciutat, un període de temps, un horari de trens.",
     "notice": "Cada número representa persones concretes, cada una amb un nom, una família i una vida. Les comparacions són una ajuda per a comprendre, mai una mesura de la pèrdua. Les fonts figuren al peu de cada secció.",
     "index": {
       "label": "Comparacions d'aquesta pàgina",
       "city": "<span>01</span> La teua ciutat",
       "time": "<span>02</span> Un nom darrere d'un altre",
-      "poison": "<span>03</span> El verí",
-      "trains": "<span>04</span> Els trens",
-      "camps": "<span>05</span> Grandària i nombre de víctimes"
+      "trains": "<span>03</span> Els trens",
+      "camps": "<span>04</span> Grandària i nombre de víctimes"
     },
     "city": {
       "title": "Si fora la teua ciutat",
@@ -188,8 +185,8 @@
       "examples": "Ciutats d'exemple",
       "source": "Font: <span id=\"citySource\"></span>. Les poblacions de les ciutats són aproximades; les que es busquen procedixen d'OpenStreetMap i poden estar desactualitzades. Pots corregir el número a mà.",
       "byCamp": "Per camp",
-      "murderedAt": "Víctimes a {camp}",
-      "murderedAuschwitz": "Persones assassinades a Auschwitz",
+      "murderedAt": "Persones assassinades a {camp}",
+      "deathsAt": "Morts a {camp}",
       "people": "{n} persones",
       "peopleMillions": "{n} de persones",
       "same": "{people}. Tantes com tota la població {ofCity}.",
@@ -220,17 +217,6 @@
       "silenceText": "per a guardar un minut de silenci per cada víctima, una darrere d'una altra.",
       "silenceStrip": "{years}, representats en barres d'un any cada una"
     },
-    "poison": {
-      "title": "El verí",
-      "intro": "El Zyklon B era un pesticida comercial: cianur d'hidrogen absorbit en grànuls i venut en llandes hermètiques. A Auschwitz es va usar també per a assassinar persones en les cambres de gas.",
-      "perPerson": "de Zyklon B per cada persona. Segons el comandant del camp, s'usaven uns {kg} kg, {kg} llandes d'un quilo, per a matar {people} persones en una cambra de gas. És aproximadament el pes d'un terròs de sucre per persona.",
-      "dots": "{kg} llandes de Zyklon B al costat de {people} punts, un per cada persona",
-      "legend": "Sis llandes i {people} punts: un per cada persona.",
-      "delivered": "de Zyklon B es van subministrar a Auschwitz entre 1942 i 1944. Per pes, tot cabria en un sol camió articulat.",
-      "lorry": "Un camió carregat al {percent} % de la seua capacitat, d'unes {tonnes} tones",
-      "capacity": "Capacitat: unes {tonnes} t",
-      "deliveredNote": "Una part es va utilitzar per a desinsectar roba i barracots contra els polls que transmetien el tifus; la resta es va usar en les cambres de gas. Els pesos corresponen al contingut de cianur."
-    },
     "trains": {
       "title": "Els trens",
       "intro": "En la primavera de 1944, amb la guerra ja perduda, la deportació dels jueus d'Hongria es va dur a terme més de pressa que cap altra.",
@@ -244,9 +230,9 @@
     },
     "camps": {
       "title": "Grandària i nombre de víctimes",
-      "intro": "Els camps més grans no van ser els més mortífers. Els camps construïts només per a matar eren menuts, perquè no s'hi mantenia amb vida quasi ningú.",
-      "note": "Barres: víctimes, amb la xifra més baixa quan el memorial dona un interval. Superfície: el contorn dibuixat en el mapa, que en alguns camps és el recinte actual del memorial i no el camp històric. Auschwitz apareix una sola vegada, amb la superfície de Birkenau; no s'inclouen els camps sense una xifra única documentada.",
-      "source": "Fonts: el memorial o museu de cada camp, enumerats en les <a href=\"index.html#camps\">pàgines dels camps</a>.",
+      "intro": "La grandària d'un camp diu poc sobre quantes persones hi van ser assassinades. Els camps construïts només per a matar eren menuts, perquè no s'hi mantenia amb vida quasi ningú.",
+      "note": "Barres: víctimes, amb la xifra més baixa quan les fonts donen un interval. Superfície: el contorn dibuixat en el mapa, que en alguns camps és el recinte actual del memorial i no el camp històric. Auschwitz apareix una sola vegada, amb la superfície de Birkenau; no s'inclouen els camps sense una xifra única documentada.",
+      "source": "Fonts: els memorials i el Museu Memorial de l'Holocaust dels Estats Units, enumerats per a cada camp en les <a href=\"index.html#camps\">pàgines dels camps</a>.",
       "camp": "Camp",
       "victims": "Víctimes",
       "area": "Superfície",
@@ -269,8 +255,8 @@
       "caption": "Uns sis milions d'homes, dones i xiquets jueus van ser assassinats."
     },
     "children": {
-      "label": "Xiquets i xiquetes assassinats",
-      "caption": "Fins a 1,5 milions de xiquets i xiquetes van ser assassinats, més d'un milió d'ells jueus."
+      "label": "Xiquets i xiquetes jueus assassinats",
+      "caption": "Al voltant d'1,5 milions de xiquets i xiquetes jueus van ser assassinats, junt amb desenes de milers de xiquets i xiquetes romanís i molts altres."
     },
     "hungary": {
       "label": "Jueus deportats d'Hongria en huit setmanes, 1944",
@@ -311,7 +297,7 @@
     },
     "crematoria": {
       "label": "Cambres de gas i crematoris",
-      "general": "Llocs d'assassinat massiu i de destrucció dels cossos. La majoria van ser volats o desmantellats per les SS per a amagar els crims, i per això el que es veu són sobretot ruïnes o contorns reconstruïts."
+      "general": "Llocs d'assassinat massiu i de destrucció dels cossos. No tots els camps tenien una cambra de gas. En els centres d'extermini, les SS van destruir la majoria d'aquests edificis per a amagar els crims, i per això allí es veuen ruïnes o contorns assenyalats. En diversos camps de concentració es conserven."
     },
     "railway": {
       "label": "Via fèrria i zona d'arribada",
